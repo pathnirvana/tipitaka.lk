@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 TEXT = os.path.join(ROOT, '..', '..', '..', 'public', 'static', 'text')
 OCR = os.path.join(ROOT, '..', '..', 'ocr')
 # bookId -> (scan file prefix, scan page of printed page 0)
-BOOK = {1: ('VP01_Page_', 23), 2: ('VP02_Page_', 17), 3: ('VP03_Page_', 29), 4: ('VP04_Page_', 75), 5: ('VP05_Page_', -509), 6: ('VP06_Page_', 15), 7: ('VP07_Page_', 21), 8: ('VP08_Page_', 19), 9: ('VP09_Page_', 11), 10: ('DN1_Page_', 13), 11: ('DN2_Page_', 13), 12: ('DN3_Page_', 13), 28: ('KN1_Page_', 25), 29: ('KN2_Page_', 17), 30: ('KN3_Page_', 17), 31: ('KN4_Page_', 31), 32: ('KN5_Page_', 27), 33: ('KN6_Page_', 11), 34: ('KN7_Page_', 19), 35: ('KN8_Page_', 23), 36: ('KN9_Page_', 15), 37: ('KN10_Page_', 21), 38: ('KN11_Page_', 11), 39: ('KN12_Page_', 27), 40: ('KN13_Page_', 17), 41: ('KN14_Page_', 11), 42: ('KN15_Page_', 25), 43: ('KN16_Page_', 17), 44: ('KN17_Page_', 21)}
+BOOK = {1: ('VP01_Page_', 23), 2: ('VP02_Page_', 17), 3: ('VP03_Page_', 29), 4: ('VP04_Page_', 75), 5: ('VP05_Page_', -509), 6: ('VP06_Page_', 15), 7: ('VP07_Page_', 21), 8: ('VP08_Page_', 19), 9: ('VP09_Page_', 11), 10: ('DN1_Page_', 13), 11: ('DN2_Page_', 13), 12: ('DN3_Page_', 13), 13: ('MN1_Page_', 17), 14: ('MN2_Page_', 13), 15: ('MN3_Page_', 13), 28: ('KN1_Page_', 25), 29: ('KN2_Page_', 17), 30: ('KN3_Page_', 17), 31: ('KN4_Page_', 31), 32: ('KN5_Page_', 27), 33: ('KN6_Page_', 11), 34: ('KN7_Page_', 19), 35: ('KN8_Page_', 23), 36: ('KN9_Page_', 15), 37: ('KN10_Page_', 21), 38: ('KN11_Page_', 11), 39: ('KN12_Page_', 27), 40: ('KN13_Page_', 17), 41: ('KN14_Page_', 11), 42: ('KN15_Page_', 25), 43: ('KN16_Page_', 17), 44: ('KN17_Page_', 21)}
 SI = re.compile(r'[඀-෿]')
 PUNCT = '.,:;?!\'"‘’“”()[]{}-–—…*_¹²³⁴⁵⁶⁷⁸⁹⁰'
 
