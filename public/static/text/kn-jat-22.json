@@ -8,7 +8,8 @@
                     {
                         "type": "centered",
                         "text": "සුත්තන්තපිටකෙ ",
-                        "level": 3
+                        "level": 3,
+                        "noAudio": true
                     },
                     {
                         "type": "centered",
@@ -19,17 +20,20 @@
                     {
                         "type": "centered",
                         "text": "ජාතකපාළි",
-                        "level": 4
+                        "level": 4,
+                        "noAudio": true
                     },
                     {
                         "type": "centered",
                         "text": "(තතියො භාගො)",
-                        "level": 2
+                        "level": 2,
+                        "noAudio": true
                     },
                     {
                         "type": "centered",
                         "text": "නමො තස්ස භගවතො අරහතො සම්මා සම්බුද්ධස්ස.",
-                        "level": 1
+                        "level": 1,
+                        "noAudio": true
                     },
                     {
                         "type": "heading",
@@ -1806,7 +1810,8 @@
                     {
                         "type": "gatha",
                         "text": "4455. ආසිංසෙථෙව පුරිසො{1} න නිබ්බින්දෙය්ය පණ්ඩිතො,\nපස්සාමි වොහං අත්තානං යථා ඉච්ඡිං තථා අහු.",
-                        "level": 1
+                        "level": 1,
+                        "noAudio": true
                     },
                     {
                         "type": "gatha",

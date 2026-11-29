@@ -719,10 +719,12 @@
         "ap-yam-10-4"
     ],
     "kn-dhp": [
-        "kn-dhp-1"
+        "kn-dhp-1",
+        "kn-dhp-11"
     ],
     "kn-thig": [
         "kn-thig-1",
+        "kn-thig-3",
         "kn-thig-6",
         "kn-thig-14"
     ],
@@ -784,6 +786,7 @@
     "kn-thag-11": [
         "kn-thag-11",
         "kn-thag-16-8",
+        "kn-thag-20",
         "kn-thag-21"
     ],
     "kn-cp": [
@@ -832,6 +835,9 @@
         "kn-mn-13-6"
     ],
     "kn-mn-14": [
+        "kn-mn-14-1",
+        "kn-mn-14-8",
+        "kn-mn-14-14",
         "kn-mn-15-1",
         "kn-mn-15-8",
         "kn-mn-16-1",
@@ -851,6 +857,7 @@
         "kn-nc-9",
         "kn-nc-12",
         "kn-nc-14",
+        "kn-nc-15-4",
         "kn-nc-16",
         "kn-nc-17-11"
     ],
@@ -912,6 +919,7 @@
     "kn-jat-5": [
         "kn-jat-5",
         "kn-jat-6",
+        "kn-jat-7-2",
         "kn-jat-8",
         "kn-jat-10"
     ],
@@ -1183,5 +1191,25 @@
     "ap-pat-2-83": [
         "ap-pat-2-83",
         "ap-pat-2-85"
+    ],
+    "kn-khp": [
+        "kn-khp"
+    ],
+    "kn-jat-22-6": [
+        "kn-jat-22-6",
+        "kn-jat-22-7",
+        "kn-jat-22-8-3",
+        "kn-jat-22-8-8",
+        "kn-jat-22-9"
+    ],
+    "kn-jat-22": [
+        "kn-jat-22-1",
+        "kn-jat-22-3",
+        "kn-jat-22-5"
+    ],
+    "kn-jat-22-10": [
+        "kn-jat-22-10-1",
+        "kn-jat-22-10-5",
+        "kn-jat-22-10-9"
     ]
 }
