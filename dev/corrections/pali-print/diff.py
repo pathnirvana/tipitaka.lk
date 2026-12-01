@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 TEXT = os.path.join(ROOT, '..', '..', '..', 'public', 'static', 'text')
 OCR = os.path.join(ROOT, '..', '..', 'ocr')
 # bookId -> (scan file prefix, scan page of printed page 0)
-BOOK = {1: ('VP01_Page_', 23), 2: ('VP02_Page_', 17), 3: ('VP03_Page_', 29), 4: ('VP04_Page_', 75), 5: ('VP05_Page_', -509), 6: ('VP06_Page_', 15), 7: ('VP07_Page_', 21), 8: ('VP08_Page_', 19), 9: ('VP09_Page_', 11), 10: ('DN1_Page_', 13), 11: ('DN2_Page_', 13), 12: ('DN3_Page_', 13), 13: ('MN1_Page_', 17), 14: ('MN2_Page_', 13), 15: ('MN3_Page_', 13), 16: ('SN1_Page_', 23), 17: ('SN2_Page_', 19), 18: ('SN3_Page_', 25), 19: ('SN4_Page_', 23), 20: ('SN5_Page_', 25), 21: ('SN6_Page_', 21), 28: ('KN1_Page_', 25), 29: ('KN2_Page_', 17), 30: ('KN3_Page_', 17), 31: ('KN4_Page_', 31), 32: ('KN5_Page_', 27), 33: ('KN6_Page_', 11), 34: ('KN7_Page_', 19), 35: ('KN8_Page_', 23), 36: ('KN9_Page_', 15), 37: ('KN10_Page_', 21), 38: ('KN11_Page_', 11), 39: ('KN12_Page_', 27), 40: ('KN13_Page_', 17), 41: ('KN14_Page_', 11), 42: ('KN15_Page_', 25), 43: ('KN16_Page_', 17), 44: ('KN17_Page_', 21)}
+BOOK = {1: ('VP01_Page_', 23), 2: ('VP02_Page_', 17), 3: ('VP03_Page_', 29), 4: ('VP04_Page_', 75), 5: ('VP05_Page_', -509), 6: ('VP06_Page_', 15), 7: ('VP07_Page_', 21), 8: ('VP08_Page_', 19), 9: ('VP09_Page_', 11), 10: ('DN1_Page_', 13), 11: ('DN2_Page_', 13), 12: ('DN3_Page_', 13), 13: ('MN1_Page_', 17), 14: ('MN2_Page_', 13), 15: ('MN3_Page_', 13), 16: ('SN1_Page_', 23), 17: ('SN2_Page_', 19), 18: ('SN3_Page_', 25), 19: ('SN4_Page_', 23), 20: ('SN5_Page_', 25), 21: ('SN6_Page_', 21), 22: ('AN1_Page_', 35), 23: ('AN2_Page_', 19), 24: ('AN3_Page_', 19), 25: ('AN4_Page_', 17), 26: ('AN5_Page_', 19), 27: ('AN6_Page_', 25), 28: ('KN1_Page_', 25), 29: ('KN2_Page_', 17), 30: ('KN3_Page_', 17), 31: ('KN4_Page_', 31), 32: ('KN5_Page_', 27), 33: ('KN6_Page_', 11), 34: ('KN7_Page_', 19), 35: ('KN8_Page_', 23), 36: ('KN9_Page_', 15), 37: ('KN10_Page_', 21), 38: ('KN11_Page_', 11), 39: ('KN12_Page_', 27), 40: ('KN13_Page_', 17), 41: ('KN14_Page_', 11), 42: ('KN15_Page_', 25), 43: ('KN16_Page_', 17), 44: ('KN17_Page_', 21)}
 SI = re.compile(r'[඀-෿]')
 PUNCT = '.,:;?!\'"‘’“”()[]{}-–—…*_¹²³⁴⁵⁶⁷⁸⁹⁰'
 
@@ -103,7 +103,7 @@ def kind(tw, ow, i1, i2, nt):
 def main():
     book = sys.argv[1]
     freq = collections.Counter()
-    files = sorted(glob.glob(os.path.join(TEXT, f'{book}*.json')))
+    files = sorted(f for f in glob.glob(os.path.join(TEXT, f'{book}*.json')) if re.fullmatch(re.escape(book) + r'(-[\d-]+)?\.json', os.path.basename(f)) or not book.startswith('an-'))   # an-1 must not take an-10, an-11
     if book == 'kn-jat': files = [f for f in files if 'kn-jat-22' not in f]   # the Mahānipāta is a book of its own: jat-22
     data = {os.path.basename(f)[:-5]: json.load(open(f)) for f in files}
     for d in data.values():
