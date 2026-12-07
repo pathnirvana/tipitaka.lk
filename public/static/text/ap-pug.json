@@ -1893,7 +1893,8 @@
                     {
                         "type": "heading",
                         "text": "$$නිද්දෙසවාරො$$",
-                        "level": 2
+                        "level": 2,
+                        "noAudio": true
                     },
                     {
                         "type": "heading",

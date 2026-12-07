@@ -641,7 +641,9 @@
         "ap-dhs-2-1",
         "ap-dhs-2-2",
         "ap-dhs-2-3",
-        "ap-dhs-2-6"
+        "ap-dhs-2-6",
+        "ap-dhs-2-7-4",
+        "ap-dhs-2-7-15"
     ],
     "ap-yam": [
         "ap-yam-1",
@@ -1088,6 +1090,7 @@
         "ap-kvu-4-4"
     ],
     "ap-dhk": [
+        "ap-dhk-1",
         "ap-dhk-2",
         "ap-dhk-3",
         "ap-dhk-7",
@@ -1095,6 +1098,7 @@
         "ap-dhk-14"
     ],
     "ap-pug": [
+        "ap-pug-1",
         "ap-pug-2-1",
         "ap-pug-2-3",
         "ap-pug-2-4-b"
@@ -1128,6 +1132,7 @@
         "ap-pat-4-1",
         "ap-pat-4-6",
         "ap-pat-4-12",
+        "ap-pat-4-23",
         "ap-pat-4-24",
         "ap-pat-4-29",
         "ap-pat-5",
@@ -1149,6 +1154,8 @@
         "ap-pat-1-12-b",
         "ap-pat-1-13",
         "ap-pat-1-14",
+        "ap-pat-1-15-a",
+        "ap-pat-1-15-b",
         "ap-pat-1-16",
         "ap-pat-1-18",
         "ap-pat-1-19",
@@ -1199,6 +1206,7 @@
         "kn-jat-22-6",
         "kn-jat-22-7",
         "kn-jat-22-8-3",
+        "kn-jat-22-8-7",
         "kn-jat-22-8-8",
         "kn-jat-22-9"
     ],
