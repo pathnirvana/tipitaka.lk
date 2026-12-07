@@ -1,0 +1,980 @@
+file	entry	ph	paras	src	note
+an-1	39:9	133b737a4471	s0401m.mul#355	opus-5.5	same second-jhana-to-upekkha sequence in aparaaccharāsaṅghātavagga
+an-1	40:3	4de0210aceda	s0401m.mul#358	opus-5.5	four iddhipādas in same vagga
+an-1	40:5	411359957633	s0401m.mul#369	opus-5.5	five indriyas listed in 369 (within jhāna-sahagata sequence)
+an-1	40:7	ef3b61283c47	s0401m.mul#369	opus-5.5	five balas listed in 369
+an-1	41:5	e1b0035bdf01	s0401m.mul#365	opus-5.5	kasiṇa list; CST lacks āloka
+an-1	42:5	a409ed227fa6	s0401m.mul#368	opus-5.5	ten anussatis
+an-1	42:11	34254df86f47	-	opus-5.5	BJT editorial note on sutta count
+an-10	2:5	9a0bbaadac41	s0404m3.mul#19	opus-5.5	closing iti kho dhammā dhamme abhisandenti at end of #19
+an-10	12:5	3f258af56080	s0404m3.mul#52 s0404m3.mul#53	opus-5.5	uddāna verse
+an-10	42:7	5968dd40f244	s0404m3.mul#206	opus-5.5	kasiṇa list in #206
+an-10	66:7	f04258d4b088	s0404m3.mul#305	opus-5.5	kappaṭṭhikaṃ kibbisaṃ pasavati
+an-10-2	0:5	828ec78e4c0a	s0404m3.mul#388	opus-5.5	same sentence in Sacitta sutta
+an-10-2	18:1	07fc591d6f9f	s0203m.mul#448	opus-5.5	parallel: CST #457 abbreviates the anicca–paṭinissagga steps with pe; written out in s0203m #448
+an-10-2	50:14	6e627d13aea7	s0404m3.mul#634 s0404m3.mul#635	opus-5.5	uddāna verses of Ākaṅkhavagga; wording differs
+an-10-2	70:5	7ecb9480672f	s0404m3.mul#772	opus-5.5	'ahaṃ turū paccekabrahmā' sits inside #772
+an-10-2	74:6	b07c9a62dfb8	s0404m3.mul#807 s0404m3.mul#808	opus-5.5	uddāna of Theravagga; wording differs
+an-10-2	82:4	3e566c4e9bfc	-	opus-5.5	CST #840 abbreviates the cessation chain with pe; candidate parallels are abbreviated too
+an-10-2	93:0	a16a5e65cf20	s0404m3.mul#889	opus-5.5	'kvettha āvuso' inside #889
+an-10-2	105:13	7941717bdbd0	s0404m3.mul#961 s0404m3.mul#962	opus-5.5	uddāna of Upālivagga
+an-10-3	4:0	3ee2ed98229b	s0404m3.mul#981	opus-5.5	vijjā counterpart in same sutta, full sequence to sammāvimutti
+an-10-3	9:5	e7d84778520a	s0404m3.mul#1015	opus-5.5	opening of niddhamanīya sutta
+an-10-4	23:0	ac52a36e58c2	s0404m3.mul#1384	opus-5.5	same passage, CST abbreviates precepts with pe; manussānaṃ sahabyataṃ
+an-10-4	32:9	8f8896e7a624	s0404m3.mul#1463	opus-5.5	na pujjo hoti pujjo hoti in aparapuggala list
+an-10-4	32:13	66e3da1b872e	s0404m3.mul#1463	opus-5.5	na ārādhako hoti ārādhako hoti in same list
+an-10-4	32:14	1c810a8a26d0	s0404m3.mul#1463	opus-5.5	na visujjhati visujjhati in same list
+an-10-4	32:15	f61788ad2327	s0404m3.mul#1463	opus-5.5	mānaṃ nādhibhoti mānaṃ adhibhoti in same list
+an-10-5	3:5	e13d70f6492f	s0404m3.mul#1490 s0404m3.mul#1491	opus-5.5	same sutta; 1490 first precept, 1491 rest abbreviated
+an-10-5	4:0	96e15c6ee1fd	s0404m3.mul#1492 s0404m3.mul#1493	opus-5.5	same sutta sagge list split over two paras
+an-10-5	9:3	055150c06a85	s0404m3.mul#1514	opus-5.5	closing saṃsappanīyapariyāyo sentence
+an-10-5	10:6	abfe89bbf8c2	s0404m3.mul#1521	opus-5.5	opening of vacīkammanta section
+an-10-5	28:1	473daaf0ea97	s0404m3.mul#1593	opus-5.5	same abbreviated apāya/sugati sutta
+an-10-5	28:9	23c16fe4fbea	s0404m3.mul#1594	opus-5.5	bālo/paṇḍito veditabbo sutta
+an-10-5	29:8	8f8c0669596f	s0404m3.mul#1600	opus-5.5	rāgapeyyāla pariññāya line
+an-10-5	29:12	7dc6c58c305a	s0404m3.mul#1600	opus-5.5	AN10 rāga peyyāla; pahānāya is in the CST pariññāya…paṭinissaggāya para
+an-10-5	30:1	98872a658444	s0404m3.mul#1600	opus-5.5	AN10 rāga peyyāla; khayāya is in the CST combined para
+an-10-5	30:5	01794b5f8f4d	s0404m3.mul#1600	opus-5.5	AN10 rāga peyyāla; virāgāya is in the CST combined para
+an-10-5	30:7	858fe6177636	s0404m3.mul#1600	opus-5.5	AN10 rāga peyyāla; nirodhāya is in the CST combined para
+an-10-5	30:12	6bae42d3fdca	s0404m3.mul#1600	opus-5.5	paṭinissaggāya … ime dasa dhammā bhāvetabbā, AN10 rāga peyyāla
+an-10-5	30:14	b1c45ccfc865	s0404m3.mul#1601	opus-5.5	dosassa begins the CST combined dosa…pamāda para
+an-10-5	30:16	bc4d1449f8cb	s0404m3.mul#1601	opus-5.5	mohassa is in the CST combined dosa…pamāda para
+an-11	12:3	ed7fc702ed41	s0404m4.mul#68	opus-5.5	opening of ājānīyajhāyitaṃ passage, Saddha sutta
+an-11	25:6	54cf3213bc59	s0404m4.mul#122	opus-5.5	ko nāmāyaṃ subhūti bhikkhū question in Subhūti sutta
+an-11	45:7	d5548dc848ef	s0404m4.mul#220 s0404m4.mul#221	opus-5.5	uddāna verses of anussativagga
+an-11	46:6	2bcc755b82d7	s0404m4.mul#225	opus-5.5	sotasmiṃ…manasmiṃ series
+an-11	46:8	f66c6a8add60	s0404m4.mul#226	opus-5.5	rūpesu…dhammesu series
+an-11	47:3	628b5edb964d	s0404m4.mul#228	opus-5.5	cakkhusamphasse…manosamphasse series
+an-11	47:11	8669aa7c881b	s0404m4.mul#232	opus-5.5	rūpataṇhāya…dhammataṇhāya series
+an-11	48:4	336050184fff	-	opus-5.5	CST abbreviates the positive (bhabbo) version; no written-out parallel
+an-11	49:6	2dd57b9945f9	s0404m4.mul#238	opus-5.5	same dosassa…pamādassa ekādasa peyyāla in AN 11 rāgapeyyāla
+an-11	49:9	d50006b13a33	s0404m4.mul#241 s0404m4.mul#242	opus-5.5	closing summary verse split over two CST paragraphs
+an-2	17:5	c51772a56d5b	s0402m1.mul#92	opus-5.5	diṭṭhirāga… samaṇāpi samaṇehi vivadanti answer, same sutta
+an-2	17:7	86741b8011e2	s0402m1.mul#93	opus-5.5	question 'atthi pana bho kaccāna koci lokasmiṃ' opens #93
+an-2	49:7	3cee0e35863a	s0402m1.mul#314	opus-5.5	dosassa…pamādassa peyyāla with 'dve dhammā bhāvetabbā', duka rāgapeyyāla
+an-3	23:7	6f4c044d5792	s0402m2.mul#190 s0402m2.mul#191	opus-5.5	same verse lines, spelling variants
+an-3	32:3	730939e41a18	s0402m2.mul#281 s0402m2.mul#282	opus-5.5	same closing verse of sutta
+an-3-2	29:7	56578a40a559	s0402m2.mul#607 s0402m2.mul#608	opus-5.5	question and answer viññugarahitā, same sutta
+an-3-2	82:9	d83f98f4b951	s0402m2.mul#994	opus-5.5	aduñhi bhante parittaṃ udakakapallake inside #994
+an-3-3	12:3	3cf318ae8d1d	s0402m2.mul#1089	opus-5.5	apaṇṇako maṇi simile in the vipatti sutta paragraph
+an-3-3	22:3	15b30716809b	s0402m2.mul#1148 s0402m2.mul#1149	opus-5.5	final verse lines of the Hatthaka sutta
+an-3-3	34:10	9e7522da3778	s0402m2.mul#1240	opus-5.5	visama sutta, niraye half
+an-3-3	34:12	83bcf48bb015	s0402m2.mul#1241	opus-5.5	visama sutta, sagge half
+an-3-3	34:16	39f82590ee71	s0402m2.mul#1243	opus-5.5	asuci sutta, niraye half
+an-3-3	38:3	27b38c75d60c	-	opus-5.5	BJT bracketed pe insertion; CST has no counterpart
+an-3-3	38:6	27b38c75d60c	-	opus-5.5	BJT bracketed pe insertion; CST has no counterpart
+an-3-3	38:9	27b38c75d60c	-	opus-5.5	BJT bracketed pe insertion; CST has no counterpart
+an-3-3	39:1	27b38c75d60c	-	opus-5.5	BJT sutta header abbreviated with pe; CST runs these suttas together with no separate counterpart
+an-3-3	39:4	27b38c75d60c	-	opus-5.5	BJT sutta header abbreviated with pe; CST runs these suttas together with no separate counterpart
+an-3-3	40:1	57942df78148	-	opus-5.5	BJT sutta opening abbreviated with pe; CST runs the kammapatha suttas together with no separate counterpart
+an-3-3	40:4	57942df78148	-	opus-5.5	BJT sutta opening abbreviated with pe; CST runs the kammapatha suttas together with no separate counterpart
+an-3-3	40:7	57942df78148	-	opus-5.5	BJT sutta opening abbreviated with pe; CST runs the kammapatha suttas together with no separate counterpart
+an-3-3	40:13	57942df78148	-	opus-5.5	BJT sutta opening abbreviated with pe; CST runs the kammapatha suttas together with no separate counterpart
+an-3-3	40:16	57942df78148	-	opus-5.5	BJT sutta opening abbreviated with pe; CST runs the kammapatha suttas together with no separate counterpart
+an-3-3	40:19	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	40:22	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	41:1	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	41:4	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	41:7	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	41:10	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	41:13	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	41:16	57942df78148	-	opus-5.5	BJT opening formula abbreviated with pe; the following entry holds the content
+an-3-3	41:19	57942df78148	-	opus-5.5	BJT bracketed abbreviated opening; CST has no separate paragraph
+an-3-3	41:20	42c242ac96a8	s0402m2.mul#1310	opus-5.5	byāpannacitto paragraph, spelling vy/by
+an-3-3	41:22	57942df78148	-	opus-5.5	BJT bracketed abbreviated opening; CST has no separate paragraph
+an-3-3	41:23	2c55cb0228fd	s0402m2.mul#1311	opus-5.5	abyāpannacitto paragraph
+an-3-3	42:1	57942df78148	-	opus-5.5	BJT bracketed abbreviated opening; CST has no separate paragraph
+an-3-3	42:4	57942df78148	-	opus-5.5	BJT bracketed abbreviated opening; CST has no separate paragraph
+an-3-3	43:1	c0468b141d8e	-	opus-5.5	BJT closing uddāna verse for the whole nikāya; not in CST
+an-3-3	43:3	0e4edf304081	-	opus-5.5	BJT summary uddāna verse; not in CST
+an-3-3	43:4	4b1195f7a9b2	-	opus-5.5	BJT summary verse (uddāna) of AN Ones; CST has no counterpart
+an-3-3	43:5	dc136b135987	-	opus-5.5	BJT uddāna verse; not in CST
+an-3-3	43:7	3623eab749cf	-	opus-5.5	BJT uddāna verse; not in CST
+an-3-3	43:8	093a6dbe86a2	-	opus-5.5	BJT uddāna verse; not in CST
+an-3-3	44:0	e14221a73b3e	-	opus-5.5	BJT uddāna verse; not in CST
+an-3-3	44:1	782df6774ce4	-	opus-5.5	BJT uddāna verse; not in CST
+an-3-3	44:2	57678e1f94e2	-	opus-5.5	BJT uddāna verse; not in CST
+an-3-3	44:4	0fa666509052	-	opus-5.5	uddāna verse; s0401m#350 is sutta text not the uddāna; no counterpart
+an-3-3	44:5	6164fa02a4a5	-	opus-5.5	uddāna verse; no CST counterpart among candidates
+an-3-3	44:6	dc7ff8f8b135	-	opus-5.5	uddāna verse; no CST counterpart among candidates
+an-3-3	44:7	db418aaaaf8f	s0305m.mul#2391	opus-5.5	second half of uddāna matches 'caturo phalā paṭilābho vuddhi vepullatāya'
+an-3-3	44:8	8d25138a7f9e	s0305m.mul#2421 s0305m.mul#2422	opus-5.5	mahāpaññā uddāna: mahā puthu vipula gambhīra … nibbedhika
+an-3-3	44:9	ef3acc21c774	-	opus-5.5	uddāna verse; no CST counterpart
+an-3-3	45:2	b320daa0521d	s0402m1.mul#32 s0402m1.mul#33	opus-5.5	AN2 uddāna vajjā padhānā … vassūpanāyikena
+an-3-3	45:3	fc9762d657f7	-	opus-5.5	adhikaraṇavagga uddāna; not in CST candidates
+an-3-3	45:4	e978e3af6653	-	opus-5.5	uddāna verse; CST counterpart not among candidates
+an-3-3	45:5	4b025622b348	-	opus-5.5	uddāna verse; CST counterpart not among candidates
+an-3-3	45:6	9ea979ba2c5f	s0402m1.mul#131 s0402m1.mul#132	opus-5.5	same uddāna verse, spelling variants
+an-3-3	45:7	7a2713a308bf	-	opus-5.5	uddāna verse; CST counterpart not among candidates
+an-3-3	45:8	b7cf4e28cb90	-	opus-5.5	uddāna verse; CST counterpart not among candidates
+an-3-3	45:9	7c162159d2cd	-	opus-5.5	uddāna verse; CST counterpart not among candidates
+an-3-3	45:10	94adf3ba1cf5	-	opus-5.5	uddāna verse; CST counterpart not among candidates
+an-3-3	45:11	b837de96fb37	-	opus-5.5	uddāna verse; CST counterpart not among candidates
+an-3-3	45:12	c4618a52f758	-	opus-5.5	BJT uddāna verse; no CST counterpart among candidates
+an-3-3	45:13	66d8903b3f04	-	opus-5.5	BJT uddāna verse; no CST counterpart among candidates
+an-3-3	45:14	a4b7f898c785	-	opus-5.5	BJT uddāna verse; no CST counterpart among candidates
+an-3-3	46:0	77f3fd29fa30	-	opus-5.5	BJT uddāna verse; no CST counterpart among candidates
+an-3-3	46:1	4e98a0cf7467	-	opus-5.5	BJT uddāna verse; no CST counterpart among candidates
+an-3-3	46:2	d7cdc5952774	-	opus-5.5	BJT uddāna verse; no CST counterpart among candidates
+an-3-3	46:3	c2bf1e37e010	-	opus-5.5	BJT uddāna verse; no CST counterpart among candidates
+an-3-3	46:7	ed956ec2ad13	s0402m2.mul#40	opus-5.5	uddāna second line matches akusalañca sāvajjaṃ sabyābajjhakhataṃ malanti; first line is not among the candidates
+an-3-3	46:8	cf3de43f10b6	s0402m2.mul#98 s0402m2.mul#99	opus-5.5	uddāna of the rathakāra vagga: ñāto sāraṇīyo ... pāpaṇikena
+an-3-3	46:10	8bb96ba145ce	-	opus-5.5	devadūta vagga uddāna not among the candidates
+an-3-3	46:11	0533f2b0d3f2	-	opus-5.5	uddāna not among the candidates
+an-3-3	46:12	10b949913e4a	s0402m2.mul#530 s0402m2.mul#531	opus-5.5	mahāvagga uddāna: dve brāhmaṇā ... saṅgāravena
+an-3-3	46:13	2779899f0bfb	s0402m2.mul#796 s0402m2.mul#797	opus-5.5	titthabhayañca venāgo ... uposatha uddāna
+an-3-3	46:14	cc62888912a8	-	opus-5.5	ānandavagga uddāna not among the candidates
+an-3-3	47:0	56384f782990	-	opus-5.5	samaṇavagga uddāna not among the candidates
+an-3-3	47:1	eea51f741c2c	s0402m2.mul#1025 s0402m2.mul#1026	opus-5.5	uddāna of 2nd paṇṇāsaka: accāyikaṃ pavivekaṃ ... ājānīyā potthako loṇaṃ dhovati
+an-3-3	47:2	6e0b788acf49	s0402m2.mul#1064 s0402m2.mul#1065	opus-5.5	uddāna: pubbe assādā ruṇṇa / atitti dve nidānāni apare duve
+an-3-3	47:3	9ffe40c9b17e	s0402m2.mul#1118 s0402m2.mul#1119	opus-5.5	āpāyikavagga uddāna
+an-3-3	47:4	b9f2146c1159	s0402m2.mul#1180 s0402m2.mul#1181	opus-5.5	kusināravagga uddāna
+an-3-3	47:5	1f23a5c24c56	-	opus-5.5	yodhājīvavagga uddāna not among candidates
+an-3-3	47:6	722bc565edb1	-	opus-5.5	maṅgalavagga uddāna not among candidates
+an-4	40:4	e9c6923a1b70	s0402m3.mul#415	opus-5.5	closing summary sentence at end of #415
+an-4	50:0	dff3fb84fd86	s0402m3.mul#533	opus-5.5	na-vipallāsa intro opens #533
+an-4	50:1	4f7e65e5818f	s0402m3.mul#533	opus-5.5	na-vipallāsa list in #533
+an-4-2	14:14	d8c2170409df	s0402m3.mul#763 s0402m3.mul#764	opus-5.5	same verse lines, spelling differs
+an-4-2	16:8	b6dc638a7fd7	s0402m3.mul#794	opus-5.5	list of four padhānas in padhānasutta
+an-4-2	18:6	e4c55d3ed5d7	s0402m3.mul#816 s0402m3.mul#817	opus-5.5	uddāna of pattakammavagga
+an-4-2	21:5	ddd60ec331de	s0402m3.mul#834	opus-5.5	list of four aggas
+an-4-2	25:8	6d679c104559	s0402m3.mul#862 s0402m3.mul#863	opus-5.5	uddāna of apaṇṇakavagga
+an-4-2	29:5	8ee842adfa4f	-	opus-5.5	CST uses tamo/joti wording, not onata/unnata; no counterpart
+an-4-2	44:7	85d6013e0183	s0402m3.mul#970 s0402m3.mul#971	opus-5.5	uddāna of asuravagga
+an-4-3	7:6	b593bde94a4b	s0402m3.mul#1015	opus-5.5	opening of balībadda sutta
+an-4-3	10:2	05dabcabe09e	s0402m3.mul#1027	opus-5.5	opening of āsīvisa sutta
+an-4-3	11:5	2aea53c56daa	s0402m3.mul#1038	opus-5.5	Buddha's question to Kesi within same paragraph
+an-4-3	32:5	2655eee6ea70	s0402m3.mul#1153	opus-5.5	list of four in paṭibhāna sutta
+an-4-3	32:15	b37c9cfa6362	s0402m3.mul#1157	opus-5.5	list of four in uṭṭhānaphala sutta
+an-4-3	38:15	4af9dcdee0c3	s0402m3.mul#1210	opus-5.5	list of vacīsucaritas in sucarita sutta
+an-4-4	11:12	db7bd9ebc989	s0402m3.mul#1296	opus-5.5	list of four paṭipadā in same sutta; shares para with 11:11
+an-4-5	9:8	d35713d9b683	s0402m3.mul#1708	opus-5.5	CST sutta 4 (pāṇātipātī) opens with pe for this formula
+an-4-5	9:9	3c3eba5600bf	s0402m3.mul#1708	opus-5.5	same sutta, akusala part
+an-4-5	9:10	1131764763a2	s0402m3.mul#1708	opus-5.5	kusala half of same sutta, abbreviated
+an-4-5	9:14	a0b8e1d2ee0e	s0402m3.mul#1710	opus-5.5	paṭhamamagga sutta opening, abbreviated
+an-4-5	9:16	1131764763a2	s0402m3.mul#1710	opus-5.5	kusala half of paṭhamamagga sutta
+an-4-5	10:2	839fc8c3eabf	s0402m3.mul#1712	opus-5.5	dutiyamagga sutta opening, abbreviated
+an-4-5	10:4	cb2d6f13a9a7	s0402m3.mul#1712	opus-5.5	kusala half of dutiyamagga sutta
+an-4-5	10:8	5f2c43d4b2e7	s0402m3.mul#1714	opus-5.5	paṭhamavohārapatha sutta opening, abbreviated
+an-4-5	10:10	cb2d6f13a9a7	s0402m3.mul#1714	opus-5.5	same sutta (vohārapatha 1); CST's leading pe stands for this opening formula
+an-4-5	10:14	c0c05a02fb90	s0402m3.mul#1716	opus-5.5	same sutta (vohārapatha 2); CST abbreviates the opening with pe
+an-4-5	10:16	1131764763a2	s0402m3.mul#1716	opus-5.5	second half of vohārapatha 2; CST's second pe
+an-4-5	11:2	423d76025e6b	s0402m3.mul#1718	opus-5.5	ahirika sutta opening; CST abbreviates with pe
+an-4-5	11:4	cb2d6f13a9a7	s0402m3.mul#1718	opus-5.5	second half of ahirika sutta; CST's second pe
+an-4-5	12:7	bc8851df9006	s0402m3.mul#1728	opus-5.5	vacīsucarita list in duccaritasutta
+an-4-5	13:4	80e0d8fea317	s0402m3.mul#1733	opus-5.5	akataññutā sutta, paṇḍita/sappurisa half
+an-4-5	13:8	11ac3c9fe025	s0402m3.mul#1735	opus-5.5	pāṇātipātī sutta opening; CST abbreviates
+an-4-5	13:9	e4894dde9645	s0402m3.mul#1735	opus-5.5	same sutta: pāṇātipātī list in CST pāṇātipātīsuttaṃ
+an-4-5	13:10	80e0d8fea317	s0402m3.mul#1735	opus-5.5	sappuriso half abbreviated within same CST para
+an-4-5	13:14	6b81d664c9b0	s0402m3.mul#1737	opus-5.5	asappuriso frame of paṭhamamaggasutta, CST abbreviates in pe
+an-4-5	13:16	80e0d8fea317	s0402m3.mul#1737	opus-5.5	sappuriso frame of paṭhamamaggasutta in same para
+an-4-5	14:2	ef290d549fee	s0402m3.mul#1739	opus-5.5	asappuriso frame of dutiyamaggasutta
+an-4-5	14:4	80e0d8fea317	s0402m3.mul#1739	opus-5.5	sappuriso frame of dutiyamaggasutta
+an-4-5	14:5	01543bab7a95	s0402m3.mul#1739	opus-5.5	sammāājīvo... list in dutiyamaggasutta
+an-4-5	14:8	aa2219a203a0	s0402m3.mul#1741	opus-5.5	asappuriso frame of paṭhamavohārapathasutta
+an-4-5	14:10	80e0d8fea317	s0402m3.mul#1741	opus-5.5	sappurisa frame of 1st vohārapatha sutta, abbreviated inside the same para
+an-4-5	14:14	4cbf46015b46	s0402m3.mul#1743	opus-5.5	asappurisa frame of 2nd vohārapatha sutta, abbreviated as pe
+an-4-5	14:16	80e0d8fea317	s0402m3.mul#1743	opus-5.5	sappurisa frame of 2nd vohārapatha sutta, in the same para
+an-4-5	15:2	41fc5a4aa157	s0402m3.mul#1745	opus-5.5	asappurisa frame of ahirika sutta, abbreviated in the para
+an-4-5	15:4	1e5c08601de2	s0402m3.mul#1745	opus-5.5	sappurisa frame of ahirika sutta, in the same para
+an-4-5	15:8	5e55356edc8b	s0402m3.mul#1747	opus-5.5	asappurisa frame of duppañña sutta
+an-4-5	15:10	80e0d8fea317	s0402m3.mul#1747	opus-5.5	sappurisa frame of duppañña sutta; CST spells it out at the end
+an-4-5	22:7	3de0130ac9f5	s0402m3.mul#1797	opus-5.5	sabyābajjha list, spelling variant
+an-4-5	22:10	7b149becb046	s0402m3.mul#1798	opus-5.5	abyābajjha list in sagge paragraph of same sutta
+an-4-5	28:18	927e64971563	s0402m3.mul#1841	opus-5.5	list inside paññāvuddhi sutta paragraph
+an-4-5	29:3	927e64971563	s0402m3.mul#1843	opus-5.5	list inside bahukāra sutta paragraph
+an-4-5	36:14	1131764763a2	s0402m3.mul#1911	opus-5.5	sagge half of adinnādāyī sutta, opening abbreviated
+an-4-5	37:3	7390c7fe4caf	s0402m3.mul#1913	opus-5.5	micchācārī sutta niraye paragraph
+an-4-5	37:8	098928c5f2f4	s0402m3.mul#1916	opus-5.5	intro of musāvādī sutta, merged in CST para
+an-4-5	37:10	cb2d6f13a9a7	s0402m3.mul#1917	opus-5.5	intro of sagge half of musāvādī sutta
+an-4-5	38:8	3d9ecdbe385a	s0402m3.mul#1925	opus-5.5	intro of samphappalāpa sutta niraye half
+an-4-5	38:10	1131764763a2	-	opus-5.5	CST omits this abbreviated intro line; #1926 starts at attanā ca
+an-4-5	38:14	abbda6a6ec71	-	opus-5.5	CST omits this abbreviated intro line; #1928 starts at attanā ca
+an-4-5	38:16	1131764763a2	-	opus-5.5	CST omits this abbreviated intro line; #1929 starts at attanā ca
+an-4-5	39:2	d02fb32c1846	-	opus-5.5	CST omits this abbreviated intro line; #1931 starts at attanā ca
+an-4-5	39:4	1131764763a2	-	opus-5.5	CST omits this abbreviated intro line; #1932 starts at attanā ca
+an-4-5	39:8	5f6d0f160104	-	opus-5.5	CST omits this abbreviated intro line; #1934 starts at attanā ca
+an-4-5	39:10	1131764763a2	-	opus-5.5	CST omits this abbreviated intro line; #1935 starts at attanā ca
+an-4-5	41:1	9fc25fb78bd3	s0402m3.mul#1945	opus-5.5	rāga pariññāya…paṭinissaggāya, cattāro dhammā, AN4 rāgapeyyāla
+an-4-5	41:3	fce7177616fa	s0402m3.mul#1947	opus-5.5	AN4 rāgapeyyāla dosa abhiññā/pariññā etc., four dhammas
+an-4-5	41:5	222f190eadde	s0402m3.mul#1947	opus-5.5	AN4 rāgapeyyāla moha…pamāda series, cattāro dhammā; same CST para
+an-5	14:7	04c9589bbcc7	s0403m1.mul#96	opus-5.5	simile of tree inside dussīla paragraph
+an-5	23:6	a351fc94e82b	s0403m1.mul#137 s0403m1.mul#138	opus-5.5	uddāna verses
+an-5	25:8	366dcbcfce5c	s0403m1.mul#155 s0403m1.mul#156	opus-5.5	verse lines match
+an-5	26:4	eeafefd02057	s0403m1.mul#161	opus-5.5	question contained in end of para 161
+an-5	47:8	d014e1c7a97b	s0403m1.mul#424	opus-5.5	end of para 424
+an-5-2	12:18	0de86b1563fd	s0403m1.mul#526 s0403m1.mul#527	opus-5.5	uddāna verses of nīvaraṇavagga
+an-5-2	15:10	767966d36d4d	s0403m1.mul#553	opus-5.5	iddhipāda bhāvesiṃ with ussoḷhi pañcamī in dutiyaiddhipāda sutta
+an-5-2	50:10	e96eac6f6b51	s0403m1.mul#747 s0403m1.mul#748	opus-5.5	uddāna verses of kakudhavagga
+an-5-3	14:6	d3868a7a9810	s0403m1.mul#845 s0403m1.mul#846	opus-5.5	uddāna verses split over two CST paragraphs
+an-5-3	19:21	9534554bea3c	s0403m1.mul#880 s0403m1.mul#881	opus-5.5	uddāna verses; minor reading differences
+an-5-3	32:6	1beca00800d6	s0403m1.mul#965 s0403m1.mul#966	opus-5.5	uddāna verses split over two CST paragraphs
+an-5-3	36:2	0faaa8d0e94e	s0403m1.mul#991	opus-5.5	opening of Buddha's reply in same sutta
+an-5-4	8:14	bf0808b47ce9	s0403m1.mul#1086 s0403m1.mul#1087	opus-5.5	uddāna verses of saddhammavagga
+an-5-4	36:5	27aa66c40536	s0403m1.mul#1255	opus-5.5	same sutta, āraññika list within para 1255
+an-5-5	18:14	2d9bf93867f7	s0403m1.mul#1512 s0403m1.mul#1513 s0403m1.mul#1514 s0403m1.mul#1515	opus-5.5	uddāna verses of āvāsikavagga
+an-5-5	25:8	d301be2e81b7	s0403m1.mul#1567	opus-5.5	closing of bhabbo dutiyajhāna etc., macchariya set
+an-5-5	26:8	741a781e34ca	s0403m1.mul#1573	opus-5.5	bhabbo dutiyajhāna etc., akataññutā set
+an-5-5	26:12	b4fd23ac55a9	s0403m1.mul#1566	opus-5.5	abhabbo phala sutta, dhammamacchariya set
+an-5-5	26:14	9d27f54a536f	s0403m1.mul#1566	opus-5.5	closing of abhabbo phala, dhammamacchariya set
+an-5-5	26:15	f3131eb8beca	s0403m1.mul#1567	opus-5.5	bhabbo phala sutta, dhammamacchariya set
+an-5-5	26:17	245c7748dfe9	s0403m1.mul#1567	opus-5.5	closing of bhabbo phala, dhammamacchariya set
+an-5-5	27:3	1614c843d504	s0403m1.mul#1572	opus-5.5	abhabbo phala sutta, akataññutā set
+an-5-5	27:5	773d140feb1b	s0403m1.mul#1566	opus-5.5	appahāya abhabbo sotāpatti...arahatta, dutiyajhānādi sutta
+an-5-5	27:6	63c139e0e387	s0403m1.mul#1567	opus-5.5	pahāya bhabbo sotāpatti...arahatta
+an-5-5	27:8	1458ea7b9eb9	s0403m1.mul#1567	opus-5.5	closing of pahāya bhabbo sutta
+an-5-5	28:16	bc3c44f015ba	s0403m1.mul#1579	opus-5.5	akkhataṃ anupahataṃ attānaṃ pariharati in bhattuddesaka series
+an-5-5	29:14	d67fd2439901	s0403m1.mul#1583	opus-5.5	bhaṇḍāgāriko na sammannitabbo, guttāguttaṃ na jānāti
+an-5-5	29:15	125a0460ade5	s0403m1.mul#1583	opus-5.5	bhaṇḍāgāriko sammannitabbo, guttāguttaṃ jānāti
+an-5-5	30:2	955e9afb1b91	s0403m1.mul#1586	opus-5.5	yāgubhājako na sammannitabbo
+an-5-5	30:3	9d358cb73dc4	s0403m1.mul#1586	opus-5.5	yāgubhājako sammannitabbo
+an-5-5	30:4	59d823e408ed	s0403m1.mul#1587	opus-5.5	phalabhājako na sammannitabbo
+an-5-5	30:5	1ae090efa091	s0403m1.mul#1587	opus-5.5	phalabhājako sammannitabbo, same CST para
+an-5-5	30:10	523e1911960d	s0403m1.mul#1590	opus-5.5	sāṭiyaggāhāpako na sammannitabbo
+an-5-5	30:12	2667a3fec321	s0403m1.mul#1591	opus-5.5	pattaggāhāpako na sammannitabbo
+an-5-5	30:14	f8d6e9679162	s0403m1.mul#1592	opus-5.5	ārāmikapesako na sammannitabbo
+an-5-5	30:15	b48eb8ec2a65	s0403m1.mul#1592	opus-5.5	ārāmikapesako sammannitabbo, same CST para
+an-5-5	31:2	dc844682d2ba	s0403m1.mul#1595	opus-5.5	sāmaṇerapesako bālo veditabbo
+an-5-5	31:3	4133e3fe24e7	s0403m1.mul#1595	opus-5.5	sāmaṇerapesako paṇḍito veditabbo, same CST para
+an-5-5	31:4	dcf83b044227	s0403m1.mul#1595	opus-5.5	sāmaṇerapesako sutta, khataṃ upahataṃ; CST abbreviated in AN
+an-5-5	31:6	1f3d3f3489b6	s0403m1.mul#1595	opus-5.5	sāmaṇerapesako niraye/sagge sutta
+an-5-5	31:7	862ba55e1f35	s0403m1.mul#1595	opus-5.5	sāmaṇerapesako yathābhataṃ evaṃ sagge
+an-5-5	34:12	f51b53eeecba	-	opus-5.5	BJT pañca-dhamma rāga peyyāla; CST AN5 has no counterpart (candidates are AN7 satta)
+an-5-5	34:13	d90ddb459209	-	opus-5.5	indriya list not in CST candidates
+an-5-5	34:14	713ec9601aff	-	opus-5.5	pañca dhammā conclusion; CST only satta-dhamma version
+an-5-5	34:15	6cfc9c26e624	-	opus-5.5	pañca dhammā rāga peyyāla absent in candidates
+an-5-5	34:16	4adaf3367937	-	opus-5.5	bala list not in CST candidates
+an-5-5	34:17	713ec9601aff	s0403m1.mul#1614	opus-5.5	closing of the last pañcaka rāga abhiññā sutta (the balas version); which variant is uncertain
+an-5-5	35:2	b8bc479e5746	s0403m1.mul#1615	opus-5.5	pañcaka rāga pariññā…paṭinissagga, pañca dhammā
+an-5-5	35:4	53dbf5bb1bb9	s0403m1.mul#1615	opus-5.5	dosa…mada list in the pañcaka peyyāla
+an-5-5	35:5	60b491c5ff85	s0403m1.mul#1615 s0403m1.mul#1616	opus-5.5	pamāda abhiññā…paṭinissagga, katame pañca
+an-5-5	35:6	4adaf3367937	s0403m1.mul#1616	opus-5.5	five balas listed
+an-5-5	35:10	ec885adab43f	s0403m1.mul#1621	opus-5.5	peyyāla uddāna verse; only one line is among the candidates
+an-5-5	35:13	2ed1163739cd	s0403m1.mul#1627 s0403m1.mul#1628	opus-5.5	vagguddāna lines
+an-5-5	35:14	446dc09408a2	s0403m1.mul#1629 s0403m1.mul#1630	opus-5.5	vagguddāna final lines
+an-6	23:6	cde2825f7aa1	s0403m2.mul#134 s0403m2.mul#135	opus-5.5	uddāna verses of sāraṇīyavagga
+an-6	26:10	570c82a90966	s0403m2.mul#158	opus-5.5	opening of anussatiṭṭhānasutta
+an-6	36:2	88f8bb70650c	s0403m2.mul#207	opus-5.5	closing refrain iti dassanānuttariyaṃ savanānuttariyaṃ
+an-6	66:5	1bec3072dfe3	s0403m2.mul#426	opus-5.5	khattiyā question
+an-6	66:7	aa87157e119b	s0403m2.mul#427	opus-5.5	brāhmaṇā question
+an-6	66:9	e80302e121ab	s0403m2.mul#428	opus-5.5	gahapatikā question
+an-6	67:1	f566ae99bb76	s0403m2.mul#429	opus-5.5	itthī question
+an-6	67:3	4b6686915a7c	s0403m2.mul#430	opus-5.5	corā question
+an-6	70:4	c4caf81b6624	s0403m2.mul#451	opus-5.5	CST #451 holds this passage, abbreviated with pe
+an-6	74:10	5507f6975a52	s0403m2.mul#487 s0403m2.mul#488	opus-5.5	vagga uddāna verses
+an-6-2	18:5	7e4e3ac7e225	s0403m2.mul#594 s0403m2.mul#595 s0403m2.mul#596	opus-5.5	verse lines and taṃ suṇātha in same sutta
+an-6-2	32:8	f112851af536	s0403m2.mul#677 s0403m2.mul#678	opus-5.5	uddāna of mahāvagga
+an-6-2	57:18	56a8c234dbdf	s0403m2.mul#835 s0403m2.mul#836	opus-5.5	uddāna of tikavagga
+an-6-2	60:15	5c32e541838e	s0403m2.mul#853	opus-5.5	CST compresses dosassa… peyyāla in one paragraph
+an-6-2	60:16	a29aca2edb9b	s0403m2.mul#853	opus-5.5	mohassa in compressed peyyāla
+an-6-2	61:10	ea441821febf	s0403m2.mul#853	opus-5.5	pamādassa in compressed peyyāla
+an-7	6:4	04e63f9761fd	s0403m3.mul#68	opus-5.5	same sutta; seven saṃyojana abandoning list
+an-7	6:11	3aa6e706a0fc	s0403m3.mul#70	opus-5.5	same sutta; list of seven saṃyojana incl. issā, macchariya
+an-7	6:15	629e70c2c264	s0403m3.mul#73 s0403m3.mul#74	opus-5.5	dhanavagga uddāna, two verse lines
+an-7	10:12	58f8c99de32c	s0403m3.mul#101	opus-5.5	dukkhānupassī sutta, abbreviated in both
+an-7	11:4	686059dad085	s0403m3.mul#103	opus-5.5	anattānupassī sutta, sabbesu dhammesu anattānupassī
+an-7	12:9	9345604964a9	s0403m3.mul#112 s0403m3.mul#113	opus-5.5	anusayavagga uddāna; readings differ slightly
+an-7	22:12	bef414813128	s0403m3.mul#206 s0403m3.mul#207	opus-5.5	vajjisattakavagga uddāna; wording differs
+an-7	29:2	89197f59eda3	s0403m3.mul#257	opus-5.5	CST omits setting line; sutta opens at #257 with Sāriputta entering Sāvatthī
+an-7-2	1:4	2dd0713b4490	s0403m3.mul#371	opus-5.5	parallel: #373 abbreviates with pe; #371 writes out the four-fold na byākaroti
+an-7-2	13:5	56a301adb1eb	s0403m3.mul#420	opus-5.5	sattadhammasutta opening, abbreviated with pe in CST
+an-7-2	13:7	f7231b7c95d1	s0403m3.mul#420	opus-5.5	closing imehi kho sattahi... in same paragraph
+an-7-2	17:1	d9e0171f0b9d	s0403m3.mul#453 s0403m3.mul#454	opus-5.5	eso hetu mahantassa pathabyo / pahūtavittūpakaraṇo verses
+an-7-2	17:6	19440cb4b861	s0403m3.mul#460	opus-5.5	bhariyāsutta opening; CST omits the Sāvatthi setting
+an-7-2	22:4	d229fb9d3512	s0403m3.mul#551 s0403m3.mul#552	opus-5.5	uddāna of abyākatavagga
+an-7-2	30:1	288b5055ce22	s0403m3.mul#593	opus-5.5	fourth saddhamma, āvudha simile
+an-7-2	48:1	32dfe2d68a9a	s0403m3.mul#688	opus-5.5	tasmātiha... sikkhitabbaṃ conclusion
+an-7-2	50:5	3ded25dd46b8	s0403m3.mul#703 s0403m3.mul#704	opus-5.5	uddāna verses of the mahāvagga
+an-7-2	52:3	f899500b7a45	s0403m3.mul#707	opus-5.5	parallel: same opening line written out in the first vinayadhara sutta
+an-7-2	52:5	5d5fbdbfa0a4	s0403m3.mul#707	opus-5.5	parallel: same closing line written out in the first vinayadhara sutta
+an-7-2	52:11	ea167cc9ead3	s0403m3.mul#715	opus-5.5	closing line of the first vinayadharasobhana sutta
+an-7-2	53:5	1ca538d4e34c	s0403m3.mul#719	opus-5.5	closing line of the third sobhana sutta
+an-7-2	53:11	1ca538d4e34c	s0403m3.mul#721	opus-5.5	closing line of the fourth sobhana sutta
+an-7-2	54:9	1613056abc3a	s0403m3.mul#729	opus-5.5	uddāna of the vinayavagga
+an-7-2	55:18	d696881418fc	s0403m3.mul#739	opus-5.5	sottiya sutta, abbreviated in both editions
+an-7-2	55:22	9fe6caed4eef	s0403m3.mul#741	opus-5.5	nhātakasutta: nhātattā nhātako hoti pe
+an-7-2	56:3	d3e7560f8aa3	s0403m3.mul#745	opus-5.5	ariyasutta: ārakattā ariyo hoti pe
+an-7-2	56:24	a7c4d8728e03	s0403m3.mul#754 s0403m3.mul#755	opus-5.5	uddāna of samaṇavagga
+an-7-2	57:7	47c151a6923b	s0403m3.mul#759	opus-5.5	same sutta, third to seventh persons
+an-7-2	60:13	c41d2eb62cd7	s0403m3.mul#786	opus-5.5	rāgassa pariññāya etc.
+an-7-2	60:14	4d3146347756	s0403m3.mul#787	opus-5.5	dosassa abhiññāya… abbreviated series
+an-7-2	61:1	79e3127679db	s0403m3.mul#787	opus-5.5	paḷāsassa in combined series
+an-7-2	61:11	ff1e528136bb	s0403m3.mul#787	opus-5.5	pamādassa in combined series
+an-8	1:2	0d3f0f6a3979	s0404m1.mul#14 s0404m1.mul#15 s0404m1.mul#16 s0404m1.mul#17	opus-5.5	same verse in the same sutta; the line with purisamedha (#16) is not among the candidates
+an-8	21:0	b2a1f5905e60	s0404m1.mul#139	opus-5.5	jegucchī bhavaṃ gotamo paragraph
+an-8	64:2	29ceb1bc74b7	s0404m1.mul#320	opus-5.5	akkhaṇa of the long-lived devas, same sutta
+an-8	92:8	c88853e658d0	s0404m1.mul#509	opus-5.5	the paragraph begins with kīvamahapphalo
+an-8-2	5:7	c81d6bbab4d9	s0404m1.mul#706	opus-5.5	question at end of CST intro paragraph
+an-8-2	15:10	3c504a02b93f	s0404m1.mul#753	opus-5.5	abbreviated kasmā ca dukkhanti pe series within #753
+an-8-2	69:14	91024be5120f	s0404m1.mul#1026 s0404m1.mul#1027	opus-5.5	uddāna verses, variant readings
+an-9	28:6	517f6a7e2b26	s0404m2.mul#141	opus-5.5	samiddhi sutta question on samudaya
+an-9	28:7	9eaedc4f35cc	s0404m2.mul#141	opus-5.5	samiddhi sutta question on samosaraṇa
+an-9	28:8	a80104f596ac	s0404m2.mul#141	opus-5.5	samiddhi sutta question on pamukha
+an-9	28:9	4f8d7abc4240	s0404m2.mul#141	opus-5.5	samiddhi sutta question on adhipateyya
+an-9	28:11	ba887fe0f7ba	s0404m2.mul#141	opus-5.5	samiddhi sutta question on sāra
+an-9	28:12	3d93aec0adb6	s0404m2.mul#141	opus-5.5	samiddhi sutta question on ogadha
+an-9	32:2	445c4f113793	s0404m1.mul#469	opus-5.5	parallel: fifth uposatha factor written out in AN 8
+an-9	37:13	0d811f5fb69b	s0404m2.mul#180	opus-5.5	same sutta intro; parassa/sadassa spelling variant
+an-9	38:0	7371c7819174	-	opus-5.5	CST omits the evaṃ bhante reply; #180 ends at taṃ suṇātha
+an-9	48:9	1bffd7d2e610	s0404m2.mul#234	opus-5.5	opening of āghātapaṭivinaya sutta
+an-9	50:7	d3f7011c3198	-	opus-5.5	no candidate holds the AN closing line; DN 34 ends with ime nava dhammā abhiññeyyā
+an-9	55:2	df58c03a14af	s0404m2.mul#255	opus-5.5	nibbānasukha opening; CST lacks the evaṃ me sutaṃ and āvuso exchange
+an-9	64:5	822fe39a8a7a	s0404m2.mul#299	opus-5.5	the kiṃsaññī question
+an-9	86:0	b65b6982776b	s0404m2.mul#370	opus-5.5	kāyasakkhī for the arūpa states; CST abbreviates the later ones with pe
+an-9	86:7	7c6b9d46d761	-	opus-5.5	CST covers the 2nd–4th jhānas with pe in #374; no written-out parallel
+an-9	89:20	c5ff42dbbef5	s0404m2.mul#400 s0404m2.mul#401 s0404m2.mul#402	opus-5.5	uddāna of sāmaññavagga, CST splits lines
+an-9	92:10	818bc9979d06	s0404m2.mul#436 s0404m2.mul#437	opus-5.5	khemavagga uddāna, variant wording
+an-9	94:10	2ff2b4fa4ea2	s0404m2.mul#449	opus-5.5	same sutta, list of five khandhas
+an-9	98:10	57dc251ed746	s0404m2.mul#479	opus-5.5	same expansion note
+an-9	100:8	5e67307b8d16	s0404m2.mul#488	opus-5.5	same expansion note
+an-9	101:10	44da08e9de4e	s0404m2.mul#493	opus-5.5	uddāna verse, variant wording
+dn-1	28:3	bd757eb8da43	s0101m.mul#138	opus-5.5	same eight nevasaññīnāsaññī views; CST abbreviates with pe
+dn-1-11	13:3	04dc3f9a3393	s0101m.mul#333	opus-5.5	parallel: Kevaṭṭa abbreviates the jhānas; the third-jhāna formula is written out in Sāmaññaphala
+dn-1-11	15:2	b645c7af7863	s0101m.mul#897	opus-5.5	parallel: Subha sutta writes out the 'yampi ... idampissa hoti paññāya' ñāṇadassana passage
+dn-1-11	18:2	d2c3ff524eab	s0101m.mul#904	opus-5.5	parallel: Subha sutta has the 'yampi ... avimuttaṃ cittanti pajānāti idampissa hoti paññāya' passage
+dn-1-11	21:0	9157ee6a0c15	s0101m.mul#357	opus-5.5	parallel: Kevaṭṭa abbreviates; the dibbacakkhu formula is written out in Sāmaññaphala (the 'yampi' frame is absent)
+dn-1-11	47:3	ba68ecffda73	s0101m.mul#897	opus-5.5	parallel: Subha sutta writes out the 'yampi ... ettha paṭibaddhanti idampissa hoti paññāya' passage
+dn-1-11	50:3	ffe490d78a56	s0101m.mul#904	opus-5.5	parallel: Subha sutta has the cetopariya 'yampi ... idampissa hoti paññāya' passage
+dn-1-11	52:0	a3e1718a736a	s0101m.mul#354	opus-5.5	parallel: Lohicca abbreviates; the pubbenivāsa formula ending 'iti sākāraṃ...' is written out in Sāmaññaphala
+dn-1-11	54:2	731fb951a753	s0202m.mul#638	opus-5.5	parallel: Lohicca abbreviates; the 'tassa evaṃ jānato... nāparaṃ itthattāyāti' wording is written out in Sandaka
+dn-1-11	64:16	60e39c7bc7fa	s0101m.mul#1049	opus-5.5	reply 'no hidaṃ' to the sapariggahā question in 1049
+dn-1-11	65:1	60e39c7bc7fa	s0101m.mul#1050	opus-5.5	saveracittā round, which CST compresses with pe in 1050
+dn-1-11	65:4	60e39c7bc7fa	s0101m.mul#1050	opus-5.5	sabyāpajja/saṃkiliṭṭha round, which CST compresses with pe in 1050
+dn-1-11	77:6	fdebafc8bf2d	s0101m.mul#1062	opus-5.5	sabyāpajjacitto question is in 1062
+dn-1-11	78:2	023168c0a93d	s0101m.mul#1063	opus-5.5	'evaṃ bho gotama' for apariggaho bhikkhu in 1063
+dn-1-11	78:5	023168c0a93d	s0101m.mul#1064	opus-5.5	averacitto round, which CST compresses with pe in 1064
+dn-1-11	78:6	5c19f0068558	s0101m.mul#1064	opus-5.5	abyāpajjacitto conclusion falls in the pe part of 1064
+dn-1-11	78:8	023168c0a93d	s0101m.mul#1064	opus-5.5	reply in the compressed sequence of 1064
+dn-1-3	9:5	2facef0872e6	s0101m.mul#406	opus-5.5	khattiyakumāra/brāhmaṇakaññā case; same question in 406
+dn-1-3	9:17	2facef0872e6	s0101m.mul#407	opus-5.5	brāhmaṇakumāra/khattiyakaññā case; same question in 407
+dn-1-3	25:3	a735685d4fbd	s0101m.mul#428	opus-5.5	CST abbreviated vijjā section keeps 'idampissa hoti vijjāya'
+dn-1-3	27:4	4d58dd3236d6	s0101m.mul#360	opus-5.5	parallel: abbreviated in 428; written out in Sāmaññaphala 360
+dn-1-3	27:5	30c9a37ea9bb	s0101m.mul#428	opus-5.5	428 keeps 'nāparaṃ itthattāyāti pajānāti' in Ambaṭṭha
+dn-1-3	28:2	49dd21b61738	s0101m.mul#360	opus-5.5	parallel: abbreviated in 428; written out in Sāmaññaphala 360
+dn-1-3	28:3	721e00a42e50	s0101m.mul#428	opus-5.5	ends 'ayaṃ kho sā ambaṭṭha vijjā' in 428
+dn-1-3	32:3	68e6373071ea	s0101m.mul#453	opus-5.5	'yassadāni tvaṃ ambaṭṭha kālaṃ maññasī' in 453
+dn-1-3	85:0	d4bdf859bf98	s0101m.mul#360	opus-5.5	parallel: Kūṭadanta CST 650 abbreviates with pe; formula written out in Sāmaññaphala
+dn-1-6	6:4	bace677c6887	s0101m.mul#331	opus-5.5	parallel: BJT refers to Sāmaññaphala; CST #331 has the udakarahada simile written out
+dn-1-6	7:3	5e40d8033d4f	s0101m.mul#689	opus-5.5	refrain 'ahaṃ kho panetaṃ … na vadāmi' in Mahāli sutta para 689
+dn-1-6	8:3	5e40d8033d4f	s0101m.mul#689	opus-5.5	same refrain in Mahāli para 689 (CST abbreviates with pe)
+dn-1-6	9:0	5e40d8033d4f	s0101m.mul#689	opus-5.5	same refrain in Mahāli para 689
+dn-1-6	9:4	5e40d8033d4f	s0101m.mul#689	opus-5.5	same refrain in Mahāli para 689
+dn-1-6	9:8	247e83c17f6b	s0101m.mul#689	opus-5.5	same refrain in Mahāli para 689
+dn-1-6	10:7	247e83c17f6b	s0101m.mul#689	opus-5.5	same refrain in Mahāli para 689
+dn-1-6	11:1	b65808e4d6dc	s0101m.mul#361	opus-5.5	parallel: āsavakkhaya passage abbreviated in Mahāli; written out in Sāmaññaphala #361
+dn-1-6	13:0	366e49eb9a03	s0101m.mul#322	opus-5.5	parallel: Jāliya 694 abbreviates; the kantāra simile is written out in Sāmaññaphala
+dn-1-6	13:9	5e40d8033d4f	s0101m.mul#694	opus-5.5	the 'ahaṃ kho panetaṃ' refrain is in Jāliya 694
+dn-1-6	14:2	5e40d8033d4f	s0101m.mul#694	opus-5.5	the same refrain after the higher jhānas, in 694
+dn-1-6	15:1	037397e8ff48	s0101m.mul#348 s0101m.mul#349 s0101m.mul#350 s0101m.mul#351 s0101m.mul#352	opus-5.5	parallel: 694 abbreviates; dibbasota and cetopariya are written out in Sāmaññaphala
+dn-1-6	15:2	535b1d8e25fe	s0101m.mul#358	opus-5.5	parallel: cutūpapāta passage is written out in Sāmaññaphala
+dn-1-6	27:0	197f095cddbc	s0101m.mul#314	opus-5.5	parallel: 777 abbreviates; the santuṭṭha passage is in Sāmaññaphala
+dn-1-6	27:3	1e762254d67b	s0101m.mul#318 s0101m.mul#319 s0101m.mul#320 s0101m.mul#321 s0101m.mul#322	opus-5.5	parallel: 777 abbreviates; the iṇa and kantāra similes are in Sāmaññaphala
+dn-1-6	44:1	4a2d48f279af	s0101m.mul#795	opus-5.5	Poṭṭhapāda: abyākata list including taṃ jīvaṃ taṃ sarīraṃ
+dn-1-6	44:3	27c37416adab	s0101m.mul#795	opus-5.5	DN9 list abbreviated with pe, includes aññaṃ jīvaṃ; same para as neighbours
+dn-1-6	76:0	3f5e7f162e3c	s0101m.mul#904	opus-5.5	yampi māṇava… cetopariyañāṇa… idampissa hoti paññāya
+dn-1-6	77:1	eb4e7997c37e	s0101m.mul#906	opus-5.5	yampi… pubbenivāsaṃ anussarati idampissa hoti paññāya
+dn-1-6	78:1	04447f9ced70	s0101m.mul#908	opus-5.5	yampi… yathākammūpage satte pajānāti idampissa hoti paññāya
+dn-1-6	79:1	26a7865c9403	s0101m.mul#909 s0101m.mul#910	opus-5.5	tassa evaṃ jānato ends 909; yampi… idampissa hoti paññāya in 910
+dn-2	11:4	2ac7a67ff2cc	s0102m.mul#59	opus-5.5	same mark āyatapaṇhī; CST abbreviates
+dn-2	11:5	397906ec5268	s0102m.mul#60	opus-5.5	dīghaṅgulī
+dn-2	11:6	b35e70fd86fa	s0102m.mul#61	opus-5.5	mudutalunahatthapādo
+dn-2	11:7	c091d7e0bcdb	s0102m.mul#62	opus-5.5	jālahatthapādo
+dn-2	11:8	4e2e438eff39	s0102m.mul#63	opus-5.5	ussaṅkhapādo
+dn-2	11:9	3ec189721c36	s0102m.mul#64	opus-5.5	eṇijaṅgho
+dn-2	12:0	32c8ab8bbefa	s0102m.mul#65	opus-5.5	ṭhitakova anonamanto
+dn-2	12:1	1905a2980884	s0102m.mul#66	opus-5.5	kosohitavatthaguyho
+dn-2	12:2	a885dbde5407	s0102m.mul#67	opus-5.5	same sutta, suvaṇṇavaṇṇo paragraph
+dn-2	12:6	153fe8b7cd6a	s0102m.mul#71	opus-5.5	brahmujugatto spelling variant
+dn-2	12:7	acc6bde8cfa8	s0102m.mul#72	opus-5.5	sattussado paragraph
+dn-2	12:8	538ecafdd3fb	s0102m.mul#73	opus-5.5	sīhapubbaddhakāyo paragraph
+dn-2	12:9	0f78cd160ffd	s0102m.mul#74	opus-5.5	citantaraṃso paragraph
+dn-2	12:11	f5fc02a658d0	s0102m.mul#76	opus-5.5	samavaṭṭakkhandho spelling variant
+dn-2	12:12	4f52883d55ae	s0102m.mul#77	opus-5.5	rasaggasaggī paragraph
+dn-2	12:13	16df21e5ea3f	s0102m.mul#78	opus-5.5	sīhahanu paragraph
+dn-2	12:14	9e5e4911655d	s0102m.mul#79	opus-5.5	same lakkhaṇa line, cattālīsadanto
+dn-2	12:15	24a0eb018376	s0102m.mul#80	opus-5.5	samadanto line
+dn-2	12:16	3501b775fe80	s0102m.mul#81	opus-5.5	avivaradanto = aviraḷadanto
+dn-2	12:17	bf58bed7d6a3	s0102m.mul#82	opus-5.5	susukkadāṭho line
+dn-2	13:0	b3e241095906	s0102m.mul#83	opus-5.5	pahūtajivho line
+dn-2	13:1	874ebde4838d	s0102m.mul#84	opus-5.5	brahmassaro karavīkabhāṇī line
+dn-2	13:2	18230e2d7f4b	s0102m.mul#85	opus-5.5	abhinīlanetto line
+dn-2	35:0	96fc903a2f9e	s0102m.mul#206 s0102m.mul#207	opus-5.5	departure sentence ends #206; devatā announcements in #207
+dn-2	51:10	c4616c047978	s0102m.mul#281	opus-5.5	reply 'no hetaṃ bhante' inside #281
+dn-2-3	1:3	585113974045	s0102m.mul#292	opus-5.5	same question to Ananda in DN16 para
+dn-2-3	6:5	0edc401c77a3	s0102m.mul#322	opus-5.5	saddha/hirimana... seven, CST condensed para
+dn-2-3	50:2	546cc46a277d	s0102m.mul#524 s0102m.mul#525 s0102m.mul#526 s0102m.mul#527 s0102m.mul#528 s0102m.mul#529	opus-5.5	verse lines in DN16; middle lines not among candidates
+dn-2-3	77:5	cb48f3f1aae7	s0102m.mul#655 s0102m.mul#656 s0102m.mul#657 s0102m.mul#658	opus-5.5	closing verse lines
+dn-2-4	12:1	dce40fb93d1b	s0102m.mul#717	opus-5.5	opening of CST #717 (nagara/pāsāda/kūṭāgāra list); 12:2 likely continues same para
+dn-2-4	29:2	fbaf75664e48	s0102m.mul#785 s0102m.mul#786	opus-5.5	verse lines split across two CST paras
+dn-2-7	1:8	646ba7171733	s0102m.mul#983 s0102m.mul#984	opus-5.5	same verse; CST splits it into two half-verses
+dn-2-7	8:3	011da65107a7	s0102m.mul#1138 s0102m.mul#1139	opus-5.5	same verse; CST splits it into two lines
+dn-2-7	35:3	ab9c4cf92fc5	s0102m.mul#1368	opus-5.5	closing refrain of a corpse section; CST abbreviated paragraph 'iti ajjhattaṃ vā pe evampi'
+dn-2-7	36:2	ab9c4cf92fc5	s0102m.mul#1370	opus-5.5	closing refrain before the skeleton section (1371); abbreviated in CST
+dn-2-7	36:7	ab9c4cf92fc5	s0102m.mul#1372	opus-5.5	closing refrain after the skeleton section; CST 'iti ajjhattaṃ vā pe viharati'
+dn-3	18:1	086e02c9f88d	s0103m.mul#61	opus-5.5	jackal leaves lair and howls; same passage
+dn-3	19:0	e45edb4f2770	s0103m.mul#64 s0103m.mul#65 s0103m.mul#66 s0103m.mul#67	opus-5.5	verse lines split across CST paragraphs
+dn-3	43:2	7b5ca8916169	s0103m.mul#180	opus-5.5	Nigrodha's admission is inside #180
+dn-3	49:4	3a76726e39b5	s0103m.mul#200	opus-5.5	dhammaṃyeva nissāya, abbreviated part of #200
+dn-3	49:5	76b3454abffb	s0103m.mul#200	opus-5.5	balakāyasmiṃ khattiyesu anuyantesu in #200
+dn-3	63:1	9c9f5ea6128b	s0103m.mul#241 s0103m.mul#242 s0103m.mul#244	opus-5.5	matteyyā step in #241; 80k years in #242; three ailments in #244
+dn-3-10	6:6	ddb957fb765c	s0103m.mul#1364	opus-5.5	same list of three vidhā in sutta
+dn-3-10	15:5	2fc3cfea94e3	s0103m.mul#1427	opus-5.5	same sotāpattiyaṅga list
+dn-3-5	42:1	82b8942473e3	s0103m.mul#558 s0103m.mul#559 s0103m.mul#560 s0103m.mul#561	opus-5.5	same verse split into four lines
+dn-3-5	42:5	58c0dd8e60bb	s0103m.mul#570 s0103m.mul#571 s0103m.mul#572 s0103m.mul#573	opus-5.5	verse lines; third line missing in candidates
+dn-3-5	44:1	26fcdc328414	s0103m.mul#598 s0103m.mul#599 s0103m.mul#600 s0103m.mul#601	opus-5.5	verse lines; third line missing in candidates
+dn-3-5	47:1	c77d14cc5fd6	s0103m.mul#662 s0103m.mul#663 s0103m.mul#664 s0103m.mul#665	opus-5.5	verse lines; third line missing in candidates
+dn-3-5	49:2	e66d3383ef78	s0103m.mul#703 s0103m.mul#704 s0103m.mul#705 s0103m.mul#706	opus-5.5	verse lines; third line missing in candidates
+dn-3-5	53:5	b49a4cfcce8c	s0103m.mul#773 s0103m.mul#774 s0103m.mul#775 s0103m.mul#776	opus-5.5	verse lines; third line missing in candidates
+dn-3-5	56:0	138d44548ca8	s0103m.mul#813 s0103m.mul#814 s0103m.mul#815 s0103m.mul#816	opus-5.5	verse lines; third line missing in candidates
+dn-3-5	88:2	6d4cd98fae25	s0103m.mul#1259 s0103m.mul#1260	opus-5.5	same verse in Āṭānāṭiya sutta
+mn-1	2:1	d60bb175178a	s0201m.mul#15	opus-5.5	subhakiṇṇe/subhakiṇhe spelling variant
+mn-1	4:6	b75c7b929de7	s0201m.mul#31	opus-5.5	sekho pathaviṃ abhijānāti passage, same wording
+mn-1	5:0	01045050ee8a	s0201m.mul#32	opus-5.5	sekha series āpaṃ…nibbānaṃ mā maññi
+mn-1	56:8	90b35ea6c943	s0201m.mul#247	opus-5.5	path definition is inside CST's long paragraph
+mn-1	65:8	d21be3a1a61c	-	opus-5.5	BJT uddāna verse; not in CST
+mn-1	65:9	94a178fd9c88	-	opus-5.5	BJT uddāna verse; not in CST
+mn-1	65:10	31c7c1acf77d	-	opus-5.5	BJT uddāna verse; not in CST
+mn-1	65:11	b09faf0a2fb5	-	opus-5.5	BJT uddāna verse; not in CST
+mn-1	76:1	2e45b8f2d472	-	opus-5.5	BJT editorial verse introducing Majjhima uddāna; not in CST
+mn-1	76:2	1ba3870561fe	-	opus-5.5	BJT editorial verse; not in CST
+mn-1	76:3	8a938a56e905	-	opus-5.5	BJT editorial verse; not in CST
+mn-1	76:4	0344adab3bc4	-	opus-5.5	BJT editorial verse; not in CST
+mn-1	76:5	6b08edf51879	-	opus-5.5	BJT's own vagga uddāna verse; CST has different uddāna at 412-413
+mn-1-2	3:3	531c124a68bc	s0201m.mul#432	opus-5.5	same paragraph: one ṭhāna, three upādāna named
+mn-1-2	77:0	4b03386d1a1a	s0201m.mul#716	opus-5.5	vagga uddāna heading (tassuddānaṃ)
+mn-1-2	77:1	e4973a737476	s0201m.mul#717	opus-5.5	uddāna verse listing the vagga's suttas
+mn-1-3	61:0	fdd7054855e6	s0201m.mul#1000	opus-5.5	parallel: CST #1001 abbreviates the brahmin pada with pe; #1000 writes out the same wording (paṭhamaṃ)
+mn-1-3	76:1	919bef152fe9	s0201m.mul#1052	opus-5.5	ear-to-mind passage, abbreviated in CST #1052
+mn-1-3	92:7	4b03386d1a1a	s0201m.mul#1099	opus-5.5	uddāna heading tassuddānaṃ
+mn-1-3	92:8	7e412b6ce6a0	s0201m.mul#1100 s0201m.mul#1101	opus-5.5	uddāna verse; the last line is not in CST
+mn-1-4	6:5	a26820205d33	s0201m.mul#1119	opus-5.5	brāhmaṇā clause abbreviated with pe inside #1119
+mn-1-4	6:6	e6c8ef6161b6	s0201m.mul#1119	opus-5.5	vessā clause abbreviated with pe inside #1119
+mn-1-4	59:3	507964593e42	s0201m.mul#1324 s0201m.mul#1325	opus-5.5	nāmarūpa question and answer split in CST
+mn-1-4	82:1	0bff5f36899e	s0201m.mul#1415	opus-5.5	same sutta; brahmavihāra passage opens #1415
+mn-1-4	83:4	4b03386d1a1a	s0201m.mul#1420	opus-5.5	tassuddānaṃ heading
+mn-1-4	83:5	50f4943433a2	s0201m.mul#1421 s0201m.mul#1422	opus-5.5	uddāna verses of mahāyamakavagga
+mn-1-5	21:3	927f2a47d5b8	s0201m.mul#1575	opus-5.5	question opens CST para 1575 (question+answer merged)
+mn-1-5	22:8	d97c6db94f16	s0201m.mul#1585	opus-5.5	same question, between neighbours
+mn-1-5	23:2	dafca6c73f51	s0201m.mul#1591	opus-5.5	same question, between neighbours
+mn-1-5	24:6	80cfcfcf6f4d	s0201m.mul#1599	opus-5.5	same question, between neighbours
+mn-1-5	26:9	e8b87532c31a	s0201m.mul#1619	opus-5.5	same question, between neighbours
+mn-1-5	26:11	a4d53fb57c3f	s0201m.mul#1621	opus-5.5	same question, between neighbours
+mn-1-5	26:13	7ac5d6072d86	s0201m.mul#1623	opus-5.5	same question, between neighbours
+mn-1-5	27:0	1ae5adda13f8	s0201m.mul#1625	opus-5.5	question opens CST para 1625 with its answer
+mn-1-5	32:1	1aeca4aa2963	s0201m.mul#1634	opus-5.5	jhāna part of 1634; CST abbreviates 3rd jhāna with pe
+mn-1-5	64:0	4b03386d1a1a	s0201m.mul#1788	opus-5.5	tassuddānaṃ = vagga uddāna heading
+mn-2-2	60:3	90f08cec1061	s0202m.mul#503	opus-5.5	tassuddānaṃ = tassa vaggassa uddānaṃ
+mn-2-3	75:3	4b03386d1a1a	s0202m.mul#796	opus-5.5	vagga uddāna heading = tassuddānaṃ
+mn-2-3	75:4	6fef1fb54306	s0202m.mul#797 s0202m.mul#798	opus-5.5	uddāna verse split over two CST paras
+mn-2-4	11:1	3246fe7d1844	s0202m.mul#821	opus-5.5	friends' plea to Raṭṭhapāla, same sutta
+mn-2-4	56:4	ce9e9d8f762c	s0202m.mul#1017	opus-5.5	dutiyampi kho gopālakā pe within para
+mn-2-4	70:12	e85989d1dcb6	s0202m.mul#1116	opus-5.5	sabbākusaladhammapahīno answer
+mn-2-4	71:12	8a9c29cc96e3	s0202m.mul#1128	opus-5.5	sabbākusaladhammapahīno answer
+mn-2-4	80:7	4fed6c6b8be1	s0202m.mul#1153	opus-5.5	abhijānāmi vācaṃ bhāsitā within para
+mn-2-4	85:5	7f9d38d426b4	s0202m.mul#1164	opus-5.5	tassuddānaṃ heading
+mn-2-4	85:6	c1f3dbc3d73e	s0202m.mul#1165 s0202m.mul#1166 s0202m.mul#1167	opus-5.5	uddāna verses of rājavagga
+mn-2-5	61:8	f24a8fce27cb	s0202m.mul#1462	opus-5.5	end of #1462: kālaṅkato ca sāriputta dhanañjāni
+mn-2-5	71:3	e28be4350822	s0202m.mul#1609	opus-5.5	no hidaṃ bho gotama reply after #1609 context
+mn-2-5	92:3	d12f8488fbfa	s0202m.mul#1677	opus-5.5	tassuddānaṃ = vagga uddāna heading
+mn-2-5	92:5	41401f1c6013	s0202m.mul#1680	opus-5.5	idaṃ vaggānamuddānaṃ
+mn-3	54:2	ed25f4aaeb91	s0203m.mul#183	opus-5.5	inside #183: veḷuvane khohaṃ brāhmaṇa etarahi viharāmī
+mn-3	55:1	5a800eaeb6f2	s0203m.mul#186	opus-5.5	same jhāna-praise passage; CST abbreviates 2nd–4th jhāna with pe
+mn-3	65:6	d12f8488fbfa	s0203m.mul#231	opus-5.5	tassuddānaṃ = vagga uddāna heading
+mn-3	65:7	21e38986e11a	s0203m.mul#232 s0203m.mul#233	opus-5.5	uddāna verses of devadaha vagga
+mn-3-2	27:5	55e44d7784d9	s0203m.mul#330	opus-5.5	same list of eight requisites, abbreviated in CST
+mn-3-2	28:1	3026aaebe3f8	s0203m.mul#332	opus-5.5	Sariputta's exposition of the remaining items
+mn-3-2	28:4	39af500e7876	s0203m.mul#334	opus-5.5	Buddha's confirmation, cīvara through janapada
+mn-3-2	44:0	d9bc5336b949	s0203m.mul#434	opus-5.5	same passage, abbreviated with pe in CST
+mn-3-2	64:9	4b03386d1a1a	s0203m.mul#525	opus-5.5	vagga uddāna heading
+mn-3-2	64:10	1c1c1032c6ae	s0203m.mul#526 s0203m.mul#527	opus-5.5	uddāna verses
+mn-3-3	16:7	95eab39deb2e	s0203m.mul#595	opus-5.5	kāmasaññā question at end of #595
+mn-3-3	17:7	cbdc43175646	s0203m.mul#602	opus-5.5	nimanteyya item inside condensed #602
+mn-3-3	17:8	3df2cea0bf6f	s0203m.mul#602	opus-5.5	antaraghare nisīditā inside #602
+mn-3-3	17:11	8f7b4912b19f	s0203m.mul#602	opus-5.5	mātugāmassa dhammaṃ desitā inside #602
+mn-3-3	17:13	0bf6cd1b2f25	s0203m.mul#602	opus-5.5	bhikkhunī/sikkhamānā/sāmaṇerī items in #602
+mn-3-3	17:14	8a6d00321cee	s0203m.mul#602	opus-5.5	pabbājetā…sāmaṇeraṃ upaṭṭhāpetā in #602
+mn-3-3	34:5	727205e4f2e4	s0203m.mul#654	opus-5.5	tena hi gahapati taṃyevettha paṭibhātu in #654
+mn-3-3	66:11	76e810dbadee	s0203m.mul#826	opus-5.5	tassuddānaṃ heading
+mn-3-3	66:12	e476d0101b93	s0203m.mul#827 s0203m.mul#828 s0203m.mul#829	opus-5.5	uddāna verses split over three CST paragraphs
+mn-3-4	64:9	4b03386d1a1a	s0203m.mul#1239	opus-5.5	tassuddānaṃ = vagga uddāna heading
+mn-3-4	64:10	84c28156c6a4	s0203m.mul#1240 s0203m.mul#1241 s0203m.mul#1242	opus-5.5	uddāna verse split over three paras
+mn-3-5	4:4	591f9f7d3584	s0203m.mul#1271 s0203m.mul#1272 s0203m.mul#1273 s0203m.mul#1274 s0203m.mul#1275 s0203m.mul#1276 s0203m.mul#1277 s0203m.mul#1278	opus-5.5	Buddha's retelling of the deva's verses: first and last lines of the gāthā
+mn-3-5	18:12	6e5e4ad018e6	s0203m.mul#1328	opus-5.5	second-day ajjhattika section, jivhā answer
+mn-3-5	18:13	7009ee6e9bf8	s0203m.mul#1328	opus-5.5	second-day ajjhattika section, kāyo question
+mn-3-5	18:14	f1cce0495bff	s0203m.mul#1328	opus-5.5	second-day ajjhattika section, kāyo answer
+mn-3-5	19:16	e280a69caba7	s0203m.mul#1330	opus-5.5	second-day viññāṇakāya section, sukha/dukkha question
+mn-3-5	19:19	9a6a29930a9e	s0203m.mul#1330	opus-5.5	second-day viññāṇakāya section, answer
+mn-3-5	48:5	4b03386d1a1a	s0203m.mul#1450	opus-5.5	tassuddānaṃ
+mn-3-5	48:6	87c0213b1626	s0203m.mul#1451 s0203m.mul#1452 s0203m.mul#1453	opus-5.5	vagga uddāna verses
+sn-1	0:10	c85e4b164335	s0301m.mul#6	opus-5.5	question 'kathaṃ nu tvaṃ mārisa oghamatarī' is in the sutta body
+sn-1	1:4	11b37e310f09	s0301m.mul#11	opus-5.5	CST shortens the nidāna to 'sāvatthinidānaṃ' in the same sutta
+sn-1	5:17	255b7cdc7296	-	opus-5.5	CST leaves out the introductory line before the verse
+sn-1	11:16	255b7cdc7296	-	opus-5.5	CST leaves out the introductory line before the verse
+sn-1	12:3	4f3d7f9bf299	-	opus-5.5	CST leaves out the introductory line before the verse
+sn-1	12:12	255b7cdc7296	-	opus-5.5	CST leaves out the introductory line before the verse
+sn-1	12:19	255b7cdc7296	-	opus-5.5	CST leaves out the introductory line before the verse
+sn-1	13:10	255b7cdc7296	-	opus-5.5	CST leaves out the introductory line before the verse
+sn-1	14:3	4f3d7f9bf299	-	opus-5.5	CST omits the narrative line before the verse
+sn-1	14:10	4f3d7f9bf299	-	opus-5.5	CST omits the narrative line before the verse
+sn-1	26:10	21367af3ea9d	s0301m.mul#521	opus-5.5	second half of uddāna verse; 520 already linked to 26:9
+sn-1	30:1	f7bf4973b467	s0301m.mul#591 s0301m.mul#592	opus-5.5	same verse, spelling variants
+sn-1	36:1	5a463198ca6d	s0301m.mul#714 s0301m.mul#715	opus-5.5	answer verse in saṃyojanasutta
+sn-1	38:5	a07c09514db0	s0301m.mul#760	opus-5.5	759 already linked to 38:4; 760 is the second line
+sn-1	38:17	8b42ea4f19ed	s0301m.mul#770	opus-5.5	769 already linked to 38:16; 770 is the second line
+sn-1	39:17	36d79a04d4c1	s0301m.mul#801 s0301m.mul#802	opus-5.5	same question verse
+sn-1	40:12	f23f38b845e1	s0301m.mul#815 s0301m.mul#816 s0301m.mul#817	opus-5.5	Same verse of pātheyya question, split over three lines
+sn-1	40:18	35ece33d09db	s0301m.mul#822 s0301m.mul#823	opus-5.5	Pajjota question, first two lines
+sn-1	43:4	f4bb37784891	s0301m.mul#859 s0301m.mul#860	opus-5.5	Māgha question; jhatvā is a variant of chetvā
+sn-1	44:0	08216eeabb7d	s0301m.mul#874 s0301m.mul#875	opus-5.5	Dāmali verse
+sn-1	47:1	6f9214ba1428	s0301m.mul#947 s0301m.mul#948	opus-5.5	Vepacitti's verse in Candimasutta
+sn-1	48:12	e5e07097b609	s0301m.mul#980 s0301m.mul#981	opus-5.5	Veṇḍu verse
+sn-1	62:9	b8ffda7a7203	s0301m.mul#1227 s0301m.mul#1228 s0301m.mul#1229 s0301m.mul#1230	opus-5.5	Sahali verse; the middle line (#1229) is not among the candidates
+sn-1-3	20:6	608b4e4eb077	s0301m.mul#1508 s0301m.mul#1509 s0301m.mul#1510	opus-5.5	uddāna verse of vagga, CST wording differs
+sn-1-3	24:0	21c1d318f320	s0301m.mul#1552	opus-5.5	same sutta, ayyikā spelling
+sn-1-3	25:7	e1ff072a36af	s0301m.mul#1564	opus-5.5	tail of 1564 holds brāhmaṇa/vessa/sudda pe
+sn-1-3	26:6	c7ac26e39abd	s0301m.mul#1566	opus-5.5	1566 ends with idamavoca bhagavā pe satthā
+sn-1-3	28:7	36d77ecf0482	s0301m.mul#1587	opus-5.5	1587 ends with idamavoca bhagavā pe satthā
+sn-1-3	35:10	38983b7515d4	s0301m.mul#1706 s0301m.mul#1707	opus-5.5	verse split in two lines
+sn-1-3	40:6	df7a3ef8499c	s0301m.mul#1778	opus-5.5	kiṃ pana pāpima te balībaddehī inside 1778
+sn-1-3	45:11	b1df99e40e14	s0301m.mul#1826 s0301m.mul#1827	opus-5.5	verse split in two lines
+sn-1-3	55:9	0556a29ffdaf	s0301m.mul#1983	opus-5.5	Cālā sutta: 'kiṃ nu tvaṃ bhikkhuni na rocesī ti' within #1983
+sn-1-3	67:11	fef08fd738e4	s0301m.mul#2180	opus-5.5	CST abbreviates the opening as 'sāvatthinidānaṃ' at the start of #2180
+sn-1-7	0:9	931005ff7d06	s0301m.mul#2327 s0301m.mul#2328	opus-5.5	same verse; jhatvā/chetvā reading variant
+sn-1-7	3:3	57cb7607cd7c	s0301m.mul#2349	opus-5.5	CST merges this sentence into the opening paragraph
+sn-1-7	17:2	00b399f6f275	s0301m.mul#2592	opus-5.5	CST abbreviates as sāvatthinidānaṃ at start of para
+sn-1-7	21:2	4b1d73083e1d	s0301m.mul#2645	opus-5.5	question contained in long paragraph
+sn-1-7	22:4	6cc7fb0ca49f	s0301m.mul#2660 s0301m.mul#2661 s0301m.mul#2662	opus-5.5	uddāna verses
+sn-1-7	25:12	8df037759591	s0301m.mul#2712	opus-5.5	sāvatthinidānaṃ abbreviation of same opening
+sn-1-7	36:4	c5282df9c4cc	s0301m.mul#2877 s0301m.mul#2878	opus-5.5	same verse split in two
+sn-1-7	39:14	4eb590b0ab9d	s0301m.mul#2947 s0301m.mul#2948	opus-5.5	same verse split in two
+sn-1-7	45:7	ea84b07fcd53	s0301m.mul#3068 s0301m.mul#3069	opus-5.5	third repetition of the verse; CST abbreviates the middle with pe
+sn-1-7	50:12	b16a56685f9d	s0301m.mul#3142	opus-5.5	short sāvatthiyaṃ opening of susīmasutta
+sn-1-7	51:14	e6dbdb4f9373	s0301m.mul#3157	opus-5.5	short sāvatthiyaṃ opening of dhajaggasutta
+sn-1-7	53:9	3f7ac0783931	s0301m.mul#3178	opus-5.5	sāvatthinidānaṃ opening at start of the vepacitti paragraph
+sn-1-7	55:4	7bc2d5439e27	s0301m.mul#3204	opus-5.5	sāvatthinidānaṃ opening of subhāsitajayasutta
+sn-1-7	60:8	5cda2ca29ecc	s0301m.mul#3285	opus-5.5	sāvatthiyaṃ opening of vatapadasutta
+sn-1-7	61:2	f6bb4bbb4fd8	s0301m.mul#3291	opus-5.5	sāvatthiyaṃ jetavane opening of sakkanāmasutta
+sn-1-7	66:18	103ede06b839	s0301m.mul#3387	opus-5.5	abbreviated nidāna opening of next sutta in 3387
+sn-1-7	67:2	67061ec3baa1	s0301m.mul#3388 s0301m.mul#3389	opus-5.5	verse split over two CST paras
+sn-1-7	71:1	9f3234bde068	s0301m.mul#3442 s0301m.mul#3443	opus-5.5	uddāna verse, chetvā/jhatvā variant
+sn-2	7:9	f6e7837f6cac	-	opus-5.5	BJT editorial note on peyyāla
+sn-2	14:5	d8fe5ee71a47	s0302m.mul#108	opus-5.5	same sutta; jātiyā ce pe ... avijjāya ce
+sn-2	35:3	5def657bf143	s0302m.mul#217	opus-5.5	CST abbreviates 'tatra kho pe' in sutta para
+sn-2	40:0	00039816e251	s0302m.mul#252	opus-5.5	upādānaṃ panāvuso pe in CST
+sn-2	40:1	815d43a1693f	s0302m.mul#252	opus-5.5	covered by CST pe abbreviation for upādāna
+sn-2	40:5	58b497c556ba	-	opus-5.5	CST omits vedanā step; no written-out parallel
+sn-2	42:5	4a60ae48837a	s0302m.mul#257	opus-5.5	parallel: #258 abbreviates 'rattiṃ cepi pe'; the full wording is in Sāriputta's speech in #257
+sn-2-1-5	4:3	bc371e1e96cc	s0302m.mul#341	opus-5.5	same sutta opening, lokassa samudaya desessāmi
+sn-2-1-5	11:4	7ee11c28b487	s0302m.mul#396	opus-5.5	CST abbreviates bhavo panāyaṃ kiṃnidāno pe in same sutta
+sn-2-1-5	11:5	5196980049bb	-	opus-5.5	CST abbreviates with pe in #396; no written-out bhava version
+sn-2-1-5	12:3	eaa6a50bcc11	s0302m.mul#399	opus-5.5	visaṃyutto naṃ vedayati at end of #399
+sn-2-1-5	21:4	92763fbaeb8c	s0302m.mul#454	opus-5.5	same sutta, cātumahābhūtika kāya passage
+sn-2-1-5	35:7	78fb5d9cc48a	s0302m.mul#510	opus-5.5	sayaṃkato bhavo pe, abbreviated in same sutta
+sn-2-1-5	35:8	2c2fe81cc02b	s0302m.mul#510	opus-5.5	answer abbreviated within #510 pe
+sn-2-1-5	57:13	f92ac7ce6c55	s0302m.mul#587 s0302m.mul#588	opus-5.5	vagga uddāna verses
+sn-2-2	8:2	afb94dac457a	s0302m.mul#726	opus-5.5	avyāpāda passage matches #726
+sn-2-2	15:5	a6ed4bf2faee	s0302m.mul#776	opus-5.5	ahirika/appassuta triad = #776
+sn-2-2	16:4	2c27d2932883	s0302m.mul#780	opus-5.5	anottappi/appassuta triad = #780
+sn-2-2	17:3	c8ae6400af5a	s0302m.mul#784	opus-5.5	appassuta/kusīta triad = #784
+sn-2-2	17:4	5b8e5e4e4c1c	s0302m.mul#785	opus-5.5	appassuta/muṭṭhassati triad = #785
+sn-2-2	20:10	470ba0d65642	-	opus-5.5	BJT editorial instruction; no CST counterpart
+sn-2-2	20:12	49c02e0e4ab3	s0302m.mul#818 s0302m.mul#819 s0302m.mul#820	opus-5.5	uddāna verses
+sn-2-2	26:12	a5234a909fb1	s0302m.mul#861 s0302m.mul#862	opus-5.5	uddāna verses of dhātusaṃyutta vagga 4
+sn-2-2	47:6	7e026fab0133	s0302m.mul#1001	opus-5.5	same closing passage of dutiyaovāda sutta
+sn-2-2	60:3	2004b7822fd4	s0302m.mul#1067 s0302m.mul#1068	opus-5.5	kassapasaṃyutta uddāna; CST lacks last line
+sn-2-5	6:7	3c416c4bcfd0	s0302m.mul#1112	opus-5.5	CST merges suttas into one para containing siṅgīnikkhassāpi hetu
+sn-2-5	6:11	17cb436a1716	s0302m.mul#1112	opus-5.5	jīvitahetupi in merged para
+sn-2-5	10:5	f916423c4ed1	s0302m.mul#1136	opus-5.5	closing refrain of rajju sutta
+sn-2-5	10:9	3a1d3a59a3ee	s0302m.mul#1138	opus-5.5	opening of bhikkhu sutta
+sn-2-5	11:5	fdff59857fb9	s0302m.mul#1145	opus-5.5	bhindi sutta same sutta
+sn-2-5	11:10	965764966f7b	s0302m.mul#1147	opus-5.5	kusalamūla sutta
+sn-2-5	11:20	d167ff1f806c	s0302m.mul#1151	opus-5.5	sukkadhamma sutta
+sn-2-5	13:13	30a40525f41b	s0302m.mul#1167	opus-5.5	bhātupi hetu in merged para
+sn-2-5	13:14	444cd5ab7c0e	s0302m.mul#1167	opus-5.5	CST merges the pitu..pajāpati suttas into one paragraph that includes bhaginiyāpi hetu
+sn-2-5	13:15	c793e24f28eb	s0302m.mul#1167	opus-5.5	CST merges the series; this paragraph includes puttassapi hetu
+sn-2-5	13:16	4faa339f9e12	s0302m.mul#1167	opus-5.5	CST merges the series; this paragraph includes dhītuyāpi hetu
+sn-2-5	19:13	1b06dfccb1f3	s0302m.mul#1182	opus-5.5	viññāṇasutta in the Rāhula series, cakkhuviññāṇa niccaṃ vā
+sn-2-5	28:11	aa4a176be713	s0302m.mul#1274	opus-5.5	pāpabhikkhunīsutta body
+sn-2-5	29:2	d1a793a6b78c	s0302m.mul#1276	opus-5.5	pāpasikkhamānasutta body
+sn-2-5	29:5	8eb3a738ddcc	s0302m.mul#1278	opus-5.5	pāpasāmaṇerasutta body
+sn-2-5	34:0	14376b0ba864	s0302m.mul#1310	opus-5.5	dhanuggahasutta conclusion on the speed of the sun, moon and devas
+sn-2-5	43:5	15d12a780f0a	s0302m.mul#1364 s0302m.mul#1365 s0302m.mul#1366	opus-5.5	Sujāta sutta verse; vippayutto/visaṃyutto are spelling variants
+sn-2-5	46:5	fe3d05f586f3	s0302m.mul#1397 s0302m.mul#1398 s0302m.mul#1399 s0302m.mul#1400	opus-5.5	Ekavihārī verse lines; #1399 is not among the candidates
+sn-2-5	48:7	8b86af368c94	s0302m.mul#1421	opus-5.5	vagga-closing uddāna; CST has only the end title 'nidānavaggo dutiyo'
+sn-3	21:1	1b6b95d4bf01	s0303m.mul#129	opus-5.5	closing line of Ānandasutta, end of #129
+sn-3	28:3	1a3ffb72b2e0	s0303m.mul#166	opus-5.5	Pabhaṅgusutta opening in #166
+sn-3	28:8	a0f3b0bf99a6	s0303m.mul#169 s0303m.mul#170	opus-5.5	uddāna verses of bhāravagga
+sn-3	33:5	14386828805a	s0303m.mul#193	opus-5.5	same sutta opening, CST abbreviates nidāna
+sn-3	41:1	ede2d0c67f9f	s0303m.mul#228	opus-5.5	tiṭṭhanteva … pañcindriyāni passage
+sn-3	43:4	80d309bb4e21	s0303m.mul#236	opus-5.5	Soṇa sutta catechism in #236
+sn-3	43:7	9a6a29930a9e	s0303m.mul#236	opus-5.5	Soṇa sutta catechism reply in #236
+sn-3	45:10	ae3505daebdc	s0303m.mul#254 s0303m.mul#255	opus-5.5	vagguddāna verses split over two CST paragraphs
+sn-3-1-2	1:2	9a6a29930a9e	s0303m.mul#262	opus-5.5	Bījasutta: 'no hetaṃ bhante' sits inside this paragraph
+sn-3-1-2	1:3	0bdc083385ca	s0303m.mul#262	opus-5.5	same sutta; CST shortens the second seed clause with pe
+sn-3-1-2	3:3	6f0bb6273d9d	s0303m.mul#555	opus-5.5	parallel: #274 shortens to 'dukkhaṃ rūpaṃ pe'; #555 writes it out, as the neighbours 556/557 do
+sn-3-1-2	3:8	4277efc23e29	s0303m.mul#275	opus-5.5	closing 'evaṃ adhimuccamāno bhante bhikkhu chindeyya…' in the same sutta
+sn-3-1-2	7:7	56cec441f7e4	s0303m.mul#297	opus-5.5	Sattaṭṭhānasutta; CST shortens the vedanā series to 'vedanaṃ pajānāti'
+sn-3-1-2	7:8	9e4d5a97c564	s0303m.mul#297	opus-5.5	same sutta; CST shortens the saññā/saṅkhāra series
+sn-3-1-2	15:5	75d8dd35a765	s0303m.mul#363	opus-5.5	uddāna of the upaya vagga
+sn-3-1-2	17:4	598b00c0ed02	s0303m.mul#373	opus-5.5	Maññamānasutta opening: 'atha kho aññataro bhikkhu pe'
+sn-3-1-2	17:5	565053dd3e4b	s0303m.mul#373	opus-5.5	Maññamāna sutta request, abbreviated with pe in CST as in BJT
+sn-3-1-2	17:8	946205cd23b1	s0303m.mul#374	opus-5.5	Maññamāna sutta question 'yathā kathaṃ pana'
+sn-3-1-2	18:3	fc9dbc0017f9	s0303m.mul#377	opus-5.5	Abhinandamāna sutta opening
+sn-3-1-2	18:4	c5201e35dcc3	s0303m.mul#377	opus-5.5	Abhinandamāna sutta request, abbreviated
+sn-3-1-2	18:15	f0c152b40159	-	opus-5.5	Anicca-chanda sutta not among candidates; stock opening only
+sn-3-1-2	18:16	2a1475138dcc	s0303m.mul#179	opus-5.5	parallel: request written out in Aññatarabhikkhu sutta
+sn-3-1-2	19:0	76aeec02745e	-	opus-5.5	aniccaṃ chando pahātabbo teaching not among candidates
+sn-3-1-2	19:9	05f863eb5b57	-	opus-5.5	Sutta counterpart not among candidates; stock opening only
+sn-3-1-2	19:10	565053dd3e4b	-	opus-5.5	Rādha dukkha sutta abbreviated in CST; only a stock request appears elsewhere
+sn-3-1-2	19:11	bb7358f6b935	-	opus-5.5	no candidate has 'yaṃ dukkhaṃ tatra te chando'; Koṭṭhika sutta differs
+sn-3-1-2	20:5	05f863eb5b57	-	opus-5.5	stock opening only; no counterpart for the anattā sutta
+sn-3-1-2	20:6	3e0280df768a	-	opus-5.5	stock request; CST abbreviates; no written-out parallel
+sn-3-1-2	20:7	47c8d21b0a93	-	opus-5.5	Koṭṭhika anattā sutta is a different sutta (six senses, addressed to Koṭṭhika)
+sn-3-1-2	21:3	05f863eb5b57	s0303m.mul#393	opus-5.5	parallel: anattaniya sutta in Khandhasaṃyutta has the same opening
+sn-3-1-2	21:4	3e0280df768a	s0303m.mul#393	opus-5.5	parallel: same request in the anattaniya sutta
+sn-3-1-2	23:11	56aea410e10c	-	opus-5.5	uddāna of the Rādha vagga is not among the candidates
+sn-3-1-2	24:4	4537674ba9a2	-	opus-5.5	CST assāda suttas in khandhasaṃyutta abbreviated; no candidate holds passage
+sn-3-1-2	24:5	41b3e16bd27e	-	opus-5.5	no candidate holds passage
+sn-3-1-2	24:9	9fe816a47dbb	-	opus-5.5	no candidate holds passage
+sn-3-1-2	24:10	dcad66af7f76	-	opus-5.5	no candidate holds passage
+sn-3-1-2	24:14	d2bd0825f0f0	-	opus-5.5	no candidate holds passage
+sn-3-1-2	28:2	f633a29ff41d	s0303m.mul#455	opus-5.5	saṅkhāra definition in khajjanīya sutta
+sn-3-1-2	40:2	4d5c6252e1e3	s0203m.mul#201	opus-5.5	same question in Mahāpuṇṇama sutta sequence
+sn-3-1-2	46:2	9d8af9339a2e	s0303m.mul#1119	opus-5.5	parallel: CST Tissa sutta (#527) omits the dukkha question; it is written out in #1119
+sn-3-1-2	46:4	ff88fc2db150	s0303m.mul#527	opus-5.5	vedanā…viññāṇaṃ niccaṃ vā question in Tissa sutta
+sn-3-1-2	46:5	9d8af9339a2e	s0303m.mul#1119	opus-5.5	parallel: #527 omits the dukkha question; it is written out in #1119
+sn-3-1-2	46:6	d86c0360f1ac	s0303m.mul#1119	opus-5.5	parallel: #527 abbreviates the etaṃ mama question; it is written out in #1119
+sn-3-1-2	49:1	4e4073b3ccd8	s0303m.mul#236	opus-5.5	parallel: Yamaka #538 omits the question; #236 writes it out (bhante instead of āvuso)
+sn-3-1-2	49:3	4e235460da63	s0303m.mul#538	opus-5.5	vedanā…viññāṇaṃ aniccaṃ āvuso in Yamaka sutta
+sn-3-1-2	49:4	658894824581	s0303m.mul#236	opus-5.5	parallel: #538 omits the question; #236 writes it out (bhante instead of āvuso)
+sn-3-1-2	52:3	94420f2ee3ff	s0303m.mul#555	opus-5.5	dukkhaṃ rūpaṃ paragraph, matches the sequence between #554 and #556
+sn-3-1-2	55:5	b556991661dc	s0303m.mul#567	opus-5.5	Anurādha sutta question/answer in 567
+sn-3-1-2	61:12	da15dd8989a3	s0303m.mul#590	opus-5.5	Assaji sutta, abbreviated aggregates in 590
+sn-3-1-2	61:13	0b269c7d72c0	s0303m.mul#590	opus-5.5	aniccaṃ bhante pe in 590
+sn-3-1-2	69:0	759db6cf1d65	s0303m.mul#616	opus-5.5	Channa sutta, middle-teaching passage in 616 (CST abbreviates chain)
+sn-3-1-2	71:5	d7b41a61bf1a	s0303m.mul#629	opus-5.5	Nadī sutta, grabbing reeds simile in 629
+sn-3-1-2	71:7	aff5be07b2ae	s0303m.mul#629	opus-5.5	Nadī sutta, other aggregates palujjati in 629
+sn-3-1-2	72:0	9850e89e9cfd	s0303m.mul#578	opus-5.5	parallel: 629 omits sukha question; written out in Vakkali 578
+sn-3-1-2	72:3	b85107abf1bb	s0303m.mul#578	opus-5.5	parallel: 629 omits; written out in Vakkali 578
+sn-3-1-2	72:13	2f15df53a711	s0303m.mul#632	opus-5.5	same sutta; natthisammata khandha passage
+sn-3-1-2	72:15	402c50ba886e	s0303m.mul#633	opus-5.5	same sutta; atthisammata khandha passage
+sn-3-1-2	73:7	f411ed696631	s0303m.mul#640	opus-5.5	pheṇapiṇḍūpama opening at Ayujjhā
+sn-3-1-2	76:9	e272ec05a150	s0303m.mul#664	opus-5.5	CST condenses approach into sāvatthinidānaṃ ekamantaṃ nisinno
+sn-3-1-2	77:9	0d8adaff7816	s0303m.mul#666	opus-5.5	same sutta; CST abbreviates with pe but has itthisahassāni
+sn-3-1-2	83:7	b1781a1746d0	s0303m.mul#685	opus-5.5	same sutta; vedanā saññā saṅkhārā viññāṇaṃ
+sn-3-1-2	83:8	637f760e05b1	s0303m.mul#685	opus-5.5	same sutta; aniccaṃ bhante pe
+sn-3-1-3	8:6	e526d6a69e39	s0303m.mul#752	opus-5.5	bandhanasutta viññāṇa section, CST abbreviated
+sn-3-1-3	9:0	82d7f09a31c0	s0303m.mul#753	opus-5.5	bandhanasutta sutavā saṅkhāra part, abbreviated in CST
+sn-3-1-3	10:5	ce74270797a5	s0303m.mul#759	opus-5.5	saṃyojaniyasutta opening
+sn-3-1-3	10:6	4c445c7dc367	s0303m.mul#759	opus-5.5	saṃyojaniyasutta question
+sn-3-1-3	21:8	57b79cba2dde	-	opus-5.5	no candidate holds anicca chando pahātabbo sutta
+sn-3-1-3	21:9	9e60e04b71bf	-	opus-5.5	no candidate holds this sutta
+sn-3-1-3	21:13	ff6ed42eeca8	-	opus-5.5	no candidate holds rāgo pahātabbo sutta
+sn-3-1-3	21:14	c6e5d478626c	-	opus-5.5	no candidate holds anicca/rāga passage
+sn-3-1-3	22:3	abc8cd99debe	-	opus-5.5	no candidate holds passage
+sn-3-1-3	22:4	f28dd4ba5837	-	opus-5.5	no candidate holds passage
+sn-3-1-3	22:8	bff602d5c57f	-	opus-5.5	no candidate holds passage
+sn-3-1-3	22:9	2bca9de6b335	-	opus-5.5	no candidate holds passage
+sn-3-1-3	22:13	493c690c5af0	-	opus-5.5	no candidate holds passage
+sn-3-1-3	22:14	5ffed1bbd4c3	-	opus-5.5	no candidate holds passage
+sn-3-1-3	22:18	f166494f4448	-	opus-5.5	no candidate holds passage
+sn-3-1-3	22:19	a254bd21c437	-	opus-5.5	no candidates; CST abbreviates chandarāga suttas
+sn-3-1-3	23:3	06409288309e	-	opus-5.5	abhinandana/uppāda unrelated; CST abbreviates anattā chanda sutta
+sn-3-1-3	23:4	5bafac026aea	-	opus-5.5	no CST counterpart among candidates
+sn-3-1-3	23:8	b00c8f1d4d05	-	opus-5.5	no CST counterpart among candidates
+sn-3-1-3	23:9	29b5755748ff	-	opus-5.5	no CST counterpart among candidates
+sn-3-1-3	23:13	aa7234f0f0ae	-	opus-5.5	no CST counterpart among candidates
+sn-3-1-3	23:14	f08e9db1fa55	-	opus-5.5	gaddula paras unrelated; no counterpart
+sn-3-1-3	25:0	614ae7047e69	s0303m.mul#853	opus-5.5	parallel: dukkhānupassī #851 abbreviated; anattānupassī writes same wording out
+sn-3-1-3	26:4	7531c27c7a72	s0303m.mul#860	opus-5.5	Ajjhatta sutta opening question
+sn-3-1-3	26:5	446dc1ff4f22	s0303m.mul#860	opus-5.5	same sutta, bhagavaṃmūlakā line
+sn-3-1-3	26:8	4b5b9fffa0b0	s0303m.mul#860	opus-5.5	Ajjhatta sutta, rūpa question
+sn-3-1-3	26:11	76536392b289	s0303m.mul#860	opus-5.5	Ajjhatta sutta, khandha question
+sn-3-1-3	26:16	3184b0a964a9	s0303m.mul#862	opus-5.5	Etaṃmama sutta opening
+sn-3-1-3	26:17	446dc1ff4f22	s0303m.mul#862	opus-5.5	Etaṃmama sutta
+sn-3-1-3	27:0	ed484e807e09	s0303m.mul#862	opus-5.5	Etaṃmama sutta, rūpe sati answer
+sn-3-1-3	28:10	9d8af9339a2e	s0303m.mul#1013	opus-5.5	abbreviated by pe in same sutta para
+sn-3-1-3	28:13	9d8af9339a2e	s0303m.mul#1013	opus-5.5	CST 1013 covers the same dialogue; this question falls inside its 'aniccaṃ bhante pe'
+sn-3-1-3	29:3	32bf04408fa9	-	opus-5.5	micchādiṭṭhi sutta not among candidates; Ānanda sutta differs
+sn-3-1-3	29:4	ef6fd959b574	-	opus-5.5	bhagavaṃmūlakā formula absent from candidates
+sn-3-1-3	29:5	e9b56242fee9	-	opus-5.5	micchādiṭṭhi passage not among candidates
+sn-3-1-3	29:7	ac0a9d2e0f33	-	opus-5.5	micchādiṭṭhi sutta counterpart not among candidates
+sn-3-1-3	29:8	d409ff369103	-	opus-5.5	micchādiṭṭhi question not in any candidate
+sn-3-1-3	29:10	ac0a9d2e0f33	-	opus-5.5	micchādiṭṭhi sutta counterpart not among candidates
+sn-3-1-3	29:11	d409ff369103	-	opus-5.5	micchādiṭṭhi question not in any candidate
+sn-3-1-3	29:16	67f474023d46	-	opus-5.5	Sakkāyadiṭṭhi sutta paragraph not among candidates; Ānanda sutta differs
+sn-3-1-3	29:17	dda269090e92	-	opus-5.5	Sakkāyadiṭṭhi sutta paragraph not among candidates
+sn-3-1-3	29:18	ad4564f51ced	-	opus-5.5	Sakkāyadiṭṭhi sutta paragraph not among candidates
+sn-3-1-3	30:0	ac0a9d2e0f33	-	opus-5.5	Sakkāyadiṭṭhi sutta paragraph not among candidates
+sn-3-1-3	30:1	cfd2f1a98160	-	opus-5.5	Sakkāyadiṭṭhi sutta paragraph not among candidates
+sn-3-1-3	30:3	ac0a9d2e0f33	-	opus-5.5	Sakkāyadiṭṭhi sutta paragraph not among candidates
+sn-3-1-3	30:4	cfd2f1a98160	-	opus-5.5	Sakkāyadiṭṭhi sutta paragraph not among candidates
+sn-3-1-3	30:10	dda269090e92	s0303m.mul#873	opus-5.5	attānudiṭṭhi sutta, same phrase in #873
+sn-3-1-3	30:13	ac0a9d2e0f33	s0303m.mul#873	opus-5.5	attānudiṭṭhisutta; CST abbreviates 'yaṃ panāniccaṃ pe'
+sn-3-1-3	30:16	ac0a9d2e0f33	s0303m.mul#873	opus-5.5	attānudiṭṭhisutta; CST abbreviates 'yaṃ panāniccaṃ pe'
+sn-3-1-3	31:3	accc7c146f36	s0303m.mul#875	opus-5.5	abhinivesasutta opening question
+sn-3-1-3	31:4	dda269090e92	s0303m.mul#875	opus-5.5	abhinivesasutta: bhagavaṃmūlakā no bhante dhammā pe
+sn-3-1-3	31:5	7ad9d4a78514	s0303m.mul#875	opus-5.5	abhinivesasutta rūpe sati … saṃyojanābhinivesavinibandhā
+sn-3-1-3	31:7	ac0a9d2e0f33	s0303m.mul#875	opus-5.5	abhinivesasutta; CST abbreviates 'yaṃ panāniccaṃ pe'
+sn-3-1-3	31:8	cfbfef80ee90	s0303m.mul#875	opus-5.5	abhinivesasutta: api nu taṃ anupādāya uppajjeyyuṃ
+sn-3-1-3	31:10	ac0a9d2e0f33	s0303m.mul#875	opus-5.5	abhinivesasutta; CST abbreviates 'yaṃ panāniccaṃ pe'
+sn-3-1-3	31:11	2cef404c10ff	-	opus-5.5	saññojanābhinivesavinibandha question not in any candidate; CST abbreviates
+sn-3-1-3	31:16	b9cf6e932316	-	opus-5.5	kiṃ upādāya ... saññojanābhinivesa question absent from candidates
+sn-3-1-3	31:17	ef6fd959b574	-	opus-5.5	only the stock bhagavaṃmūlakā formula with pe; no counterpart
+sn-3-1-3	32:1	ac0a9d2e0f33	-	opus-5.5	only the stock anicca/dukkha reply; CST counterpart abbreviated
+sn-3-1-3	32:2	a86fc4436049	-	opus-5.5	anupādāya uppajjeyyuṃ saññojana question absent from candidates
+sn-3-1-3	32:4	ac0a9d2e0f33	-	opus-5.5	only the stock anicca/dukkha reply; CST counterpart abbreviated
+sn-3-1-3	32:5	a86fc4436049	-	opus-5.5	anupādāya uppajjeyyuṃ saññojana question absent from candidates
+sn-3-1-3	32:10	b05f4a575cb6	-	opus-5.5	Ānanda's request for a brief teaching; no candidate holds it (candidates are MN Mahāpuṇṇama)
+sn-3-1-3	33:4	2f532660488c	s0303m.mul#884	opus-5.5	uddāna verse; CST #884 has the second half
+sn-3-1-3	33:7	0d64aafa6e6b	s0303m.mul#887 s0303m.mul#888	opus-5.5	vagga uddāna and paṇṇāsaka summary split over two paras
+sn-3-2	0:6	9d345a689301	s0303m.mul#894	opus-5.5	same passage, CST abbreviates middle khandhas
+sn-3-2	1:9	1a60be3e5c91	s0303m.mul#898	opus-5.5	sandcastle simile opening
+sn-3-2	3:13	f7788f68fcfb	s0303m.mul#909	opus-5.5	sotāpanna sutta conclusion
+sn-3-2	4:4	6822b57b1bce	s0303m.mul#911	opus-5.5	arahanta sutta conclusion
+sn-3-2	18:16	98cc07c2fa95	-	opus-5.5	BJT editorial expansion note; not in CST
+sn-3-2	20:15	d08d8e344b0d	s0303m.mul#1002	opus-5.5	bhagavaṃmūlakā pe within same para
+sn-3-2	21:2	9850e89e9cfd	s0303m.mul#1003	opus-5.5	question within para
+sn-3-2	21:4	2435dbc52db8	s0303m.mul#1003	opus-5.5	question within para
+sn-3-2	21:5	b85107abf1bb	s0303m.mul#1003	opus-5.5	'no hetaṃ bhante' is in the same sutta para as neighbours
+sn-3-2	21:8	9850e89e9cfd	s0303m.mul#1003	opus-5.5	phrase is written out in 1003 in the yampidaṃ section
+sn-3-2	22:0	a5d57e3db75d	s0303m.mul#1006	opus-5.5	bhagavaṃmūlakā no bhante dhammā pe in the soattā sutta opening
+sn-3-2	22:4	9850e89e9cfd	s0303m.mul#865	opus-5.5	parallel: 1008 abbreviates with pe; same so attā wording is written out in 865
+sn-3-2	22:10	9850e89e9cfd	s0303m.mul#865	opus-5.5	parallel: 1008 abbreviates with pe; written out in 865
+sn-3-2	22:16	9850e89e9cfd	s0303m.mul#865	opus-5.5	parallel: 1008 abbreviates with pe; phrase is written out in the so attā parallel 865
+sn-3-2	23:9	9850e89e9cfd	-	opus-5.5	CST 1013 abbreviates with pe; no written-out parallel among candidates
+sn-3-2	23:15	5f65698d7755	-	opus-5.5	CST 1013 abbreviates with pe; no written-out parallel among candidates
+sn-3-2	25:3	4dbb96e12554	-	opus-5.5	CST #1017 abbreviates this question with pe; no written-out parallel among candidates
+sn-3-2	29:3	dda269090e92	s0303m.mul#1029	opus-5.5	#1029 opens with bhagavaṃmūlakā no bhante dhammā pe
+sn-3-2	29:5	17c0047ec192	s0303m.mul#1029	opus-5.5	#1029 has taṃ kiṃ maññatha rūpaṃ niccaṃ vā aniccaṃ vā
+sn-3-2	29:6	a0b9330c138a	s0303m.mul#1029	opus-5.5	#1029 has aniccaṃ bhante pe after the rūpa question
+sn-3-2	30:2	b85107abf1bb	-	opus-5.5	belongs to the same sutta as #1029, but #1029 is not among this entry's candidates
+sn-3-2	30:4	0b269c7d72c0	s0303m.mul#1029	opus-5.5	aniccaṃ bhante pe in the yampidaṃ diṭṭhaṃ part of #1029
+sn-3-2	31:3	b85107abf1bb	-	opus-5.5	belongs to the same sutta as #1029, but #1029 is not among this entry's candidates; only stock phrase elsewhere
+sn-3-2	32:15	17c0047ec192	s0303m.mul#1036	opus-5.5	asassatadiṭṭhi sutta; CST compresses the rūpa…viññāṇa nicca question with pe
+sn-3-2	33:10	7e5e39d66b59	s0303m.mul#1032	opus-5.5	parallel: antavā sutta not among candidates; sassatadiṭṭhi sutta has the same question written out, with sassato instead of antavā
+sn-3-2	33:12	03cc1c16ba57	s0303m.mul#1032	opus-5.5	parallel: same rūpe sati…viññāṇe sati formula in sassatadiṭṭhi sutta, view word differs
+sn-3-2	33:13	17c0047ec192	s0303m.mul#1033	opus-5.5	parallel: taṃ kiṃ maññatha rūpaṃ niccaṃ vā aniccaṃ vā written in sassatadiṭṭhi sutta
+sn-3-2	33:14	bec6d4c1926d	s0303m.mul#1033	opus-5.5	parallel: aniccaṃ bhante pe, sassatadiṭṭhi sutta
+sn-3-2	33:15	796dd24789b0	s0303m.mul#1033	opus-5.5	parallel: vipariṇāmadhammaṃ api nu taṃ anupādāya… sassatadiṭṭhi sutta, view word differs
+sn-3-2	33:16	9a6a29930a9e	s0303m.mul#1033	opus-5.5	parallel: answer within the same q/a in sassatadiṭṭhi sutta
+sn-3-2	33:18	9a6a29930a9e	s0303m.mul#1033	opus-5.5	parallel: closing answer of the q/a in sassatadiṭṭhi sutta
+sn-3-2	33:19	48bfb062159d	s0303m.mul#1034	opus-5.5	closing sotāpanna formula of the sassatadiṭṭhi sutta, after 1033
+sn-3-2	37:13	99fa8e700be7	-	opus-5.5	no candidate has the 'hoti ca na ca hoti' view; 1029 is a different view
+sn-3-2	38:5	6b7dabe8da55	s0303m.mul#1053	opus-5.5	rūpe sati … neva hoti na na hoti, in the same sutta
+sn-3-2	39:5	94c6821cc0bf	s0303m.mul#1069	opus-5.5	bhagavaṃmūlakā formula in the vāta sutta
+sn-3-2	39:9	4294db06f67d	s0303m.mul#1070	opus-5.5	anicca-dukkha question inside the abbreviated 1070
+sn-3-2	40:3	00246b2d8ca8	-	opus-5.5	CST abbreviates this vagga (purimavagge viya); the parallel 1002 is not among the candidates
+sn-3-2	40:5	e0107770d06d	-	opus-5.5	BJT editorial note to expand as in the earlier sutta
+sn-3-2	40:10	5cc04bb226ce	s0303m.mul#1006	opus-5.5	bhagavaṃmūlakā … avipariṇāmadhammo in the soattā sutta
+sn-3-2	40:19	104c39d59a82	s0303m.mul#1016	opus-5.5	bhagavaṃmūlakā segment of natthidinna sutta in #1016
+sn-3-2	40:23	79bce6b2cea3	s0303m.mul#1020	opus-5.5	karoto sutta: natthi puññassa āgamo then bhagavaṃmūlakā
+sn-3-2	41:7	661e43ad8925	s0303m.mul#1029	opus-5.5	sattime kāyā sutta, ending palentī, then bhagavaṃmūlakā
+sn-3-2	41:23	febd3379d07e	-	opus-5.5	anantavā loko sutta abbreviated in CST; no candidate holds it
+sn-3-2	42:3	0ae15228ec7d	-	opus-5.5	taṃ jīvaṃ sutta abbreviated in CST; Nettippakaraṇa match is only a phrase
+sn-3-2	42:11	dd9f90372223	-	opus-5.5	no candidates; abbreviated in CST
+sn-3-2	42:15	7f315178761d	-	opus-5.5	no candidates; abbreviated in CST
+sn-3-2	42:19	2426d49387bc	-	opus-5.5	no candidates; abbreviated in CST
+sn-3-2	43:11	9f742f64b3d9	s0303m.mul#1077	opus-5.5	same sutta; CST 1077 abbreviates vedanā etc. with pe
+sn-3-2	43:19	7971556eba1f	s0303m.mul#1079	opus-5.5	CST 1079 abbreviates this sutta as 'peyyālo'
+sn-3-2	45:11	b84f0f67cb26	s0303m.mul#1102 s0303m.mul#1103	opus-5.5	rest of uddāna verse: ekantadukkhī, sukhadukkhī, adukkhamasukhī
+sn-3-2	47:8	f2ae478a11b4	s0303m.mul#1097 s0303m.mul#1098	opus-5.5	parallel: same uddāna lines written in the second-round summary
+sn-3-2	47:10	c00a511a8667	s0303m.mul#1101 s0303m.mul#1102 s0303m.mul#1103	opus-5.5	parallel: same uddāna lines from the second round
+sn-3-2	50:1	9dfe6c0dadc6	-	opus-5.5	fourth-round uddāna; CST has none and no candidate parallel
+sn-3-2	52:5	6bff78ca4693	s0303m.mul#1143	opus-5.5	viññāṇa sutta, same text
+sn-3-2	59:10	18c49f1a26cd	s0303m.mul#1193	opus-5.5	rūpa sutta, chandarāga upakkileso
+sn-3-2	59:15	1583a7453a3a	s0303m.mul#1195	opus-5.5	viññāṇasutta body, same sutta
+sn-3-2	60:4	b7d581362baf	s0303m.mul#1197	opus-5.5	samphassasutta body
+sn-3-2	60:14	668086cb92ae	s0303m.mul#1201	opus-5.5	saññāsutta body
+sn-3-2	61:3	c5dcc186d695	s0303m.mul#1203	opus-5.5	sañcetanāsutta body
+sn-3-2	61:8	21987f8c9b16	s0303m.mul#1205	opus-5.5	taṇhāsutta body
+sn-3-2	61:13	4ccda792c439	s0303m.mul#1207	opus-5.5	dhātusutta body
+sn-3-2	62:3	cc3facdc48cd	s0303m.mul#1209	opus-5.5	khandhasutta body; CST abbreviates middle with pe
+sn-3-7	4:0	33e831d3ca12	s0303m.mul#1240	opus-5.5	Sūcimukhī dialogue, adhomukho/ubbhamukho
+sn-3-7	4:1	0b6b738d12ee	s0303m.mul#1240	opus-5.5	same dialogue, ubbhamukho = uddhaṃmukho
+sn-3-7	5:3	aa276f7dd351	s0303m.mul#1247 s0303m.mul#1248 s0303m.mul#1249	opus-5.5	uddāna of Sāriputtasaṃyutta
+sn-3-7	12:19	c9201ce65620	s0303m.mul#1281	opus-5.5	peyyāla note: 40 veyyākaraṇa, 50 suttantas
+sn-3-7	16:5	ebd93d9d0e2c	s0303m.mul#1297	opus-5.5	supaṇṇa aṇḍaja dāna list incl. vatthaṃ deti
+sn-3-7	16:8	13210df1a2c5	s0303m.mul#1297	opus-5.5	supaṇṇa aṇḍaja dāna list incl. yānaṃ deti
+sn-3-7	16:14	6fb1f3a01647	s0303m.mul#1297	opus-5.5	supaṇṇa aṇḍaja dāna list incl. gandhaṃ deti
+sn-3-7	16:20	aca5564ed343	s0303m.mul#1297	opus-5.5	supaṇṇa aṇḍaja dāna list incl. seyyaṃ deti
+sn-3-7	18:5	603763fe4644	s0303m.mul#1297	opus-5.5	supaṇṇa dāna sutta listing gandhaṃ deti, same as neighbours
+sn-3-7	18:11	1c478e1cccd4	s0303m.mul#1297	opus-5.5	supaṇṇa dāna sutta listing seyyaṃ deti, same as neighbours
+sn-3-7	18:21	730c179844bf	s0303m.mul#1303 s0303m.mul#1304	opus-5.5	supaṇṇasaṃyutta uddāna verses
+sn-3-7	26:13	953e8320afc0	s0303m.mul#1345 s0303m.mul#1346	opus-5.5	valāhakasaṃyutta uddāna verses
+sn-3-7	29:13	4cb14f0a686c	s0303m.mul#1359	opus-5.5	CST combines the adassanā suttas, vedanāya included
+sn-3-7	30:11	083b2e33acab	s0303m.mul#1359	opus-5.5	viññāṇe adassanā within the combined adassanā paragraph
+sn-3-7	30:20	f9a630e6b0a1	s0303m.mul#1362	opus-5.5	vedanāya anabhisamayā
+sn-3-7	31:3	1e86a1cc5b92	s0303m.mul#1363	opus-5.5	saññāya anabhisamayā
+sn-3-7	31:7	4cb23f170a5c	s0303m.mul#1364	opus-5.5	saṅkhāresu anabhisamayā sutta
+sn-3-7	31:11	b081daf47df6	s0303m.mul#1365	opus-5.5	viññāṇe anabhisamayā sutta
+sn-3-7	31:15	a8246e2accae	s0303m.mul#1367	opus-5.5	rūpe ananubodhā sutta
+sn-3-7	31:19	0798a1073cd3	-	opus-5.5	CST abbreviates vedanā ananubodhā within pe; no separate paragraph
+sn-3-7	31:23	0e9334019cc5	-	opus-5.5	CST abbreviates saññā ananubodhā within pe; no separate paragraph
+sn-3-7	32:3	b1b0625c6549	-	opus-5.5	CST abbreviates saṅkhāra ananubodhā within pe; no separate paragraph
+sn-3-7	32:19	d5d85bbd27a8	s0303m.mul#1373	opus-5.5	appaṭivedhā group condensed in one CST paragraph
+sn-3-7	32:23	d7a3e9473547	s0303m.mul#1373	opus-5.5	appaṭivedhā group condensed in one CST paragraph
+sn-3-7	49:11	8e020aa1d155	s0303m.mul#1406	opus-5.5	parallel: CST 1442 abbreviates; the opening formula is written out in sutta 1406
+sn-3-7	49:13	70c0ebfa516a	s0303m.mul#1442	opus-5.5	the second case, gocarakusalo but not ārammaṇakusalo, is in 1442
+sn-3-7	49:14	95b68c7a0387	s0303m.mul#1442	opus-5.5	the third case, neva…na ca, is in 1442
+sn-3-7	49:15	16645340d329	s0303m.mul#1442	opus-5.5	the fourth case, both skills, is in 1442
+sn-3-7	53:1	f515213a27d5	s0303m.mul#1456	opus-5.5	the closing line of 1456 says the 55 expositions are to be expanded
+sn-3-7	53:8	606e2dc36e17	s0303m.mul#254 s0303m.mul#255	opus-5.5	khandha first-fifty vagga uddāna
+sn-3-7	53:9	bd4cc315d829	-	opus-5.5	the middle-fifty uddāna is not among the candidates
+sn-3-7	53:10	5f6ad4219535	s0303m.mul#887 s0303m.mul#888	opus-5.5	third-fifty vagga uddāna
+sn-3-7	53:11	17a17e1830af	-	opus-5.5	BJT saṃyutta-list uddāna of Khandhavagga; no CST counterpart among candidates
+sn-4	28:24	d7ad76fecdbe	s0304m.mul#134	opus-5.5	samudayadhammaṃ sutta, navamaṃ
+sn-4	29:9	a54aeace124b	s0304m.mul#139	opus-5.5	uddāna verse of the jātidhamma vagga
+sn-4	32:8	bd5827856916	s0304m.mul#160 s0304m.mul#161	opus-5.5	vagguddāna verse of the first paṇṇāsa
+sn-4	38:5	72fd4627a64a	s0304m.mul#190 s0304m.mul#191 s0304m.mul#192 s0304m.mul#193 s0304m.mul#194 s0304m.mul#195 s0304m.mul#196 s0304m.mul#197 s0304m.mul#198 s0304m.mul#199 s0304m.mul#200 s0304m.mul#201	opus-5.5	rūpā etc. questions, abbreviated in CST
+sn-4	38:9	184c5edaea7f	s0304m.mul#205 s0304m.mul#206 s0304m.mul#207	opus-5.5	uddāna verse of avijjāvagga
+sn-4	40:1	24aab93b0705	s0304m.mul#212	opus-5.5	jivhā clause abbreviated within the same paragraph
+sn-4	42:9	acf344f289bb	s0304m.mul#220	opus-5.5	parallel: written out in the preceding Māra sutta; CST sattapañhā sutta is abbreviated (pe)
+sn-4	44:5	208f0a8a4601	s0304m.mul#231	opus-5.5	same sutta, CST abbreviates sense list with pe
+sn-4	52:7	ce0b4de5cc1e	s0304m.mul#290 s0304m.mul#291	opus-5.5	parallel: CST abbreviates here (#309 pe); written out in preceding sutta
+sn-4	53:0	a7a3d50dc13a	s0304m.mul#315 s0304m.mul#316 s0304m.mul#317 s0304m.mul#318 s0304m.mul#319 s0304m.mul#320 s0304m.mul#321 s0304m.mul#322	opus-5.5	same sutta question-answer paras; intermediate paras not listed
+sn-4	55:0	11f222459e74	-	opus-5.5	CST abbreviates anattā sutta; no written-out parallel among candidates
+sn-4	55:6	bd176f01fec4	s0304m.mul#337	opus-5.5	same sutta; CST abbreviates tongue with pe
+sn-4	75:7	36d77ecf0482	s0304m.mul#466	opus-5.5	closing formula at end of #466
+sn-4	84:6	5229115eaa6a	s0304m.mul#597	opus-5.5	parallel: samādhi sutta with yathābhūtaṃ pajānāti written out
+sn-4	87:6	6c62064db130	s0304m.mul#612	opus-5.5	same sutta
+sn-4	90:0	649be7952b35	s0304m.mul#632	opus-5.5	same sutta; CST abbreviates middle senses with pe
+sn-4	93:3	73ee21d9f6cd	s0304m.mul#675	opus-5.5	same sutta; saṃyojaniya spelling, already linked by 93:2
+sn-4-1-12	35:11	2adc597c58f3	s0304m.mul#917	opus-5.5	uddāna second line; first line already linked to 916
+sn-4-1-12	36:4	4f10b4634453	s0304m.mul#920	opus-5.5	same sutta, CST abbreviates with pe
+sn-4-1-12	39:0	29e4349e3a46	s0304m.mul#935 s0304m.mul#936 s0304m.mul#937 s0304m.mul#938 s0304m.mul#939 s0304m.mul#940 s0304m.mul#941	opus-5.5	remaining abbreviated questions in same sutta
+sn-4-1-12	49:7	6b8f9e61eb7e	s0304m.mul#996	opus-5.5	same sutta, CST abbreviates with pe
+sn-4-1-12	50:3	a6e921802d89	s0304m.mul#998	opus-5.5	question in same sutta paragraph
+sn-4-1-12	50:5	1a93264696cf	s0304m.mul#998	opus-5.5	same sutta paragraph
+sn-4-1-12	53:8	57234776bf28	-	opus-5.5	CST abbreviates rāhula peyyāla; no anāgata parallel
+sn-4-1-12	57:3	c1024c1a6a68	s0304m.mul#1049	opus-5.5	closing evaṃ passaṃ refrain of the same sutta, inside 1049
+sn-4-1-12	64:4	4e8fbc8671df	s0304m.mul#1105	opus-5.5	Koṭṭhika's question, CST abbreviates with pe
+sn-4-1-12	78:1	35c53dec2690	s0304m.mul#1180 s0304m.mul#1181 s0304m.mul#1182	opus-5.5	verse lines; the 4th line is not among the candidates
+sn-4-1-12	93:3	db72584c3460	s0304m.mul#1231	opus-5.5	evameva clause at the end of 1231
+sn-4-1-12	95:3	6a6213f90408	s0304m.mul#1236	opus-5.5	haññati clause within the yavakalāpī simile
+sn-4-1-12	97:1	95e27d8b2db7	s0304m.mul#1242	opus-5.5	mānagata passage
+sn-4-1-12	97:4	cd163112c479	s0304m.mul#1245 s0304m.mul#1246	opus-5.5	vagga uddāna
+sn-4-2	11:4	2d7ef2f96f14	s0304m.mul#1339	opus-5.5	same sutta; CST abbreviates with pe but same paragraph
+sn-4-2	22:4	54cd44d2f98e	s0304m.mul#1385 s0304m.mul#1386	opus-5.5	uddana verses, variant wording
+sn-4-2	41:10	c57dc0c5f621	s0304m.mul#1524 s0304m.mul#1525	opus-5.5	uddana verses
+sn-4-2	48:3	9b843ce4ec70	s0304m.mul#1562	opus-5.5	dukkarapañhāsutta text
+sn-4-2	48:6	dd32fadf07d4	s0304m.mul#1565 s0304m.mul#1566	opus-5.5	uddana; CST shorter
+sn-4-2	66:3	42a3a06b959f	s0304m.mul#1679	opus-5.5	end of saṃyojana sutta answer
+sn-4-8	38:4	61fca69d8082	s0304m.mul#1864 s0304m.mul#1865	opus-5.5	uddāna verse of gāmaṇisaṃyutta, variant readings
+sn-4-8	41:5	9fe2f17f2a1e	s0304m.mul#1893 s0304m.mul#1894 s0304m.mul#1895	opus-5.5	uddāna of first vagga
+sn-4-8	48:2	a917717a3122	s0304m.mul#1907	opus-5.5	vīriyasambojjhaṅga in bojjhaṅga series
+sn-4-8	48:14	b0b8651b6fca	s0304m.mul#1907	opus-5.5	upekkhāsambojjhaṅga in bojjhaṅga series
+sn-4-8	49:2	72115d22ea7b	s0304m.mul#1908	opus-5.5	sammāsaṅkappa in maggaṅga series
+sn-4-8	49:5	59adb5ed2c6c	s0304m.mul#1908	opus-5.5	sammāvācā in maggaṅga series
+sn-4-8	49:8	4183d826db87	s0304m.mul#1908	opus-5.5	sammākammanta in maggaṅga series
+sn-4-8	49:11	c6f24089425a	s0304m.mul#1908	opus-5.5	sammāājīva in maggaṅga series
+sn-4-8	49:14	1afbc3525c3e	s0304m.mul#1908	opus-5.5	sammāvāyāmaṃ bhāveti listed in asaṅkhata eightfold-path paragraph
+sn-4-8	49:17	14b66b0870a6	s0304m.mul#1908	opus-5.5	sammāsatiṃ bhāveti listed in same eightfold-path paragraph
+sn-4-8	51:8	694fd6a5961f	s0304m.mul#1912	opus-5.5	ajajjarañca (BJT ajara) in anāsavādi list
+sn-4-8	51:14	7b2d4937d2fc	s0304m.mul#1912	opus-5.5	apalokitañca in anāsavādi list
+sn-4-8	51:20	71ead11bc1f1	s0304m.mul#1912	opus-5.5	nippapañcañca in anāsavādi list
+sn-4-8	52:17	70bad37ca76d	s0304m.mul#1913	opus-5.5	taṇhākkhayañca in santa list
+sn-4-8	76:0	237ac1c49261	s0304m.mul#2008	opus-5.5	closing kīvaciraṃ pabbajitosi exchange at end of sutta
+sn-4-8	76:3	1468236693e5	s0304m.mul#2011	opus-5.5	abyākata uddāna; CST gives only first line, khemā anurādho
+sn-4-8	76:5	c72fa2c810e2	s0304m.mul#2015	opus-5.5	saṃyutta uddāna heading (tassuddānaṃ)
+sn-4-8	76:6	1cb3b0c6e94b	s0304m.mul#2016 s0304m.mul#2017 s0304m.mul#2018	opus-5.5	saṃyutta uddāna verses
+sn-4-8	76:7	d0508e9e3430	-	opus-5.5	BJT closing verse; not in CST
+sn-5	14:5	5c5f2a833704	s0305m.mul#99	opus-5.5	sammatta part of micchatta sutta
+sn-5	23:9	c9741245010e	s0305m.mul#176	opus-5.5	uddāna verse, second line in CST
+sn-5	51:6	46dc098c4998	s0305m.mul#307	opus-5.5	expansion instruction for tathāgata suttas
+sn-5	59:4	cb69cfc687da	s0305m.mul#344 s0305m.mul#345	opus-5.5	uddāna verses
+sn-5	61:6	7a7d9c89b1bd	s0305m.mul#352	opus-5.5	pariññā expansion instruction
+sn-5	61:10	7a7d9c89b1bd	s0305m.mul#354	opus-5.5	pahāna expansion instruction
+sn-5	64:9	9d3f3288b971	-	opus-5.5	BJT editorial expansion note; no CST counterpart here
+sn-5	64:12	3d852382df16	s0305m.mul#377 s0305m.mul#378	opus-5.5	esanāvagga uddāna
+sn-5	68:3	520a1c91b0f8	-	opus-5.5	BJT editorial expansion note; no CST counterpart
+sn-5-11	12:6	c0b5186612dd	-	opus-5.5	BJT note to expand as the previous sutta; CST's 'purimaveyyākaraṇena' is in #2080, already linked to 12:5
+sn-5-11	14:3	5ee10b8b02df	s0305m.mul#2091 s0305m.mul#2092	opus-5.5	Veḷudvāra vagga uddāna, two lines
+sn-5-11	51:11	2253a5007e9f	s0305m.mul#2343 s0305m.mul#2344	opus-5.5	Puññābhisanda vagga uddāna
+sn-5-11	55:0	39ca67282c29	s0305m.mul#2367	opus-5.5	Same four assāsanīya dhammas passage in the Gilāna sutta
+sn-5-11	58:14	a308ff0034fd	s0305m.mul#2390 s0305m.mul#2391	opus-5.5	Sappañña vagga uddāna
+sn-5-11	59:6	633a543874f3	s0305m.mul#2396	opus-5.5	Puthupaññā sutta, abbreviated in both editions
+sn-5-11	59:9	b7d46e03b28d	-	opus-5.5	Vipulapaññā counterpart (s0305m#2398) is not among the candidates
+sn-5-11	59:12	11ae562ae9f5	s0517m.mul#1817	opus-5.5	parallel: Paṭisambhidāmagga writes out the four dhammas sutta, which includes gambhīrapaññatāya
+sn-5-11	59:15	6bb5a7d57c98	-	opus-5.5	only the CST paragraph 1817 is a parallel, and it is not among this entry's candidates
+sn-5-11	59:18	4a962f556571	s0517m.mul#1817	opus-5.5	parallel: four dhammas sutta written out there, which includes bhūripaññatāya
+sn-5-11	59:21	66bbd0f35941	-	opus-5.5	only the CST paragraph 1817 is a parallel, and it is not among this entry's candidates
+sn-5-11	60:2	737ba008ec98	s0517m.mul#1817	opus-5.5	parallel: four dhammas sutta written out there, which includes sīghapaññatāya
+sn-5-11	60:5	87aa68df3a5f	-	opus-5.5	only the CST paragraph 1817 is a parallel, and it is not among this entry's candidates
+sn-5-11	60:8	a119d8deded9	-	opus-5.5	only the CST paragraph 1817 is a parallel, and it is not among this entry's candidates
+sn-5-11	60:11	0f4c84553158	s0517m.mul#1817	opus-5.5	parallel: four dhammas sutta written out there, which includes javanapaññatāya
+sn-5-11	60:14	10747498fe1e	s0517m.mul#1817	opus-5.5	parallel: four dhammā leading to tikkhapaññatā are written out in Paṭisambhidāmagga
+sn-5-11	60:20	58b70a5e91c9	s0305m.mul#2421 s0305m.mul#2422	opus-5.5	mahāpaññavagga uddāna verses
+sn-5-11	60:23	0f0c7242e10d	-	opus-5.5	summary uddāna of the vaggas; not among the candidates
+sn-5-12	22:6	f03a2256e39a	s0305m.mul#2627 s0305m.mul#2628	opus-5.5	vagga uddāna verses
+sn-5-12	40:14	76b88eb7494c	s0305m.mul#2762 s0305m.mul#2763	opus-5.5	vagga uddāna verses
+sn-5-12	42:17	c974aab9e102	s0305m.mul#2788 s0305m.mul#2789	opus-5.5	vagga uddāna verses
+sn-5-12	44:5	a6a6fc1658be	s0305m.mul#2806 s0305m.mul#2807	opus-5.5	vagga uddāna verses
+sn-5-12	50:8	f986eb62409f	s0305m.mul#2838 s0305m.mul#2839	opus-5.5	pañcagati vagga uddāna
+sn-5-12	50:12	c00048cd58b6	s0305m.mul#2843 s0305m.mul#2844 s0305m.mul#2845	opus-5.5	mahāvagga saṃyutta uddāna
+sn-5-12	50:14	8ac6442c950d	-	opus-5.5	BJT vagga-list uddāna; not in CST
+sn-5-2	12:3	ec53ba581d70	s0305m.mul#489	opus-5.5	same sutta; CST abbreviates middle factors with pe
+sn-5-2	27:6	b5d91d55db54	s0305m.mul#594 s0305m.mul#595	opus-5.5	uddāna verses of nīvaraṇavagga
+sn-5-2	30:11	709f21b024d4	s0305m.mul#620 s0305m.mul#621	opus-5.5	uddāna verses of cakkavattivagga
+sn-5-2	48:1	ae33a19d3ce4	s0305m.mul#723 s0305m.mul#724	opus-5.5	five hindrances; CST abbreviates middle with pe
+sn-5-2	52:20	964ca130ac3b	s0305m.mul#761	opus-5.5	upekkhā sutta, abbreviated in both
+sn-5-2	52:23	89a1a68f7201	s0305m.mul#763	opus-5.5	ānāpāna sutta, abbreviated in both
+sn-5-2	52:26	1bad736cc025	s0305m.mul#766 s0305m.mul#767	opus-5.5	uddāna verses of ānāpānavagga
+sn-5-2	53:9	25a5dcfa9187	s0305m.mul#774	opus-5.5	same abbreviated āhāre paṭikūlasaññā sutta
+sn-5-2	55:11	137b2b34e801	-	opus-5.5	BJT uddāna; CST uddāna differs
+sn-5-2	56:11	c69afae2c985	s0305m.mul#809	opus-5.5	bojjhaṅgavasena vitthāretabbā note
+sn-5-2	57:12	05c695598078	-	opus-5.5	BJT editorial note; no CST counterpart
+sn-5-2	57:20	5c6b155508e4	-	opus-5.5	BJT editorial note; no CST counterpart
+sn-5-2	58:3	ee13d77626b2	s0305m.mul#868	opus-5.5	rāgavinaya vitthāretabbo note
+sn-5-2	59:16	a61f10201196	-	opus-5.5	BJT saṃyutta uddāna; absent in CST
+sn-5-3	29:5	ce397957a3cb	s0305m.mul#1024 s0305m.mul#1025	opus-5.5	uddāna verses of sīlaṭṭhitivagga
+sn-5-3	34:4	35bc18d0d7f4	s0305m.mul#1065 s0305m.mul#1066	opus-5.5	uddāna verses of ananussutavagga
+sn-5-3	40:8	4735cca79611	-	opus-5.5	BJT editorial expansion note; CST has none
+sn-5-3	40:16	a94dd5f4cf63	-	opus-5.5	BJT editorial expansion note; CST has none
+sn-5-3	41:8	aba3f8651244	-	opus-5.5	BJT editorial expansion note; CST has none
+sn-5-3	41:17	2217c1c0106c	-	opus-5.5	BJT editorial expansion note; CST has none
+sn-5-3	42:7	e02f02d88d09	s0305m.mul#1139	opus-5.5	CST instruction to expand like maggasaṃyutta
+sn-5-3	42:10	128998050615	s0305m.mul#1142 s0305m.mul#1143	opus-5.5	oghavagga uddāna; BJT bracket note not in CST
+sn-5-3	42:13	04387d8c7daf	-	opus-5.5	BJT's summary verse listing the saṃyutta's vaggas; CST has no such verse, and #931/#1143 are single-vagga summary verses
+sn-5-4	4:5	92b5e32f1693	s0305m.mul#1179 s0305m.mul#1180	opus-5.5	uddāna verse split over two CST paragraphs
+sn-5-4	32:13	b06a212f8263	s0305m.mul#1383 s0305m.mul#1384	opus-5.5	uddāna verse split over two CST paragraphs
+sn-5-4	36:4	ea48f3712ad9	-	opus-5.5	BJT editorial note on expansion
+sn-5-4	37:4	0e55d5157090	-	opus-5.5	BJT editorial note on expansion
+sn-5-4	37:11	56df6c528720	-	opus-5.5	CST oghavagga abbreviated; no written-out ogha parallel among candidates
+sn-5-4	37:12	bbbe31a22c7e	-	opus-5.5	BJT editorial note on expansion
+sn-5-4	37:20	1099b620362e	-	opus-5.5	BJT editorial note on expansion
+sn-5-4	38:4	5dc44b17cbac	-	opus-5.5	BJT editorial note on expansion
+sn-5-4	38:12	03202c2a2e8b	-	opus-5.5	BJT editorial note on expansion; no CST counterpart
+sn-5-4	38:20	bcdb86499137	-	opus-5.5	BJT editorial note on expansion; no CST counterpart
+sn-5-4	39:3	7a3e9ccbc4f8	-	opus-5.5	CST abbreviates ogha suttas; no written-out parallel among candidates
+sn-5-4	39:7	a85f6ad616fe	-	opus-5.5	BJT editorial note on expansion; no CST counterpart
+sn-5-4	39:13	cce8152ba8bf	-	opus-5.5	BJT summary of vaggas; CST has no equivalent
+sn-5-4	41:2	6c7317a5da43	s0305m.mul#1456 s0305m.mul#1457	opus-5.5	sammappadhāna gaṅgā suttas ending nibbānapabbhāro
+sn-5-4	42:4	645c4516b0e1	-	opus-5.5	BJT editorial note on expansion; no CST counterpart
+sn-5-4	43:0	ab44dfa8691a	-	opus-5.5	BJT editorial note on expansion; no CST counterpart
+sn-5-4	43:7	c4e5a9b1ad69	-	opus-5.5	ogha vagga of sammappadhāna abbreviated; CST candidates are sikkhā/other sections, no parallel
+sn-5-4	43:16	a4d7528a0a6d	-	opus-5.5	BJT uddāna for sammappadhāna saṃyutta; CST has only title line
+sn-5-4	46:10	f68b3f70cfc6	-	opus-5.5	BJT editorial expansion note; no CST counterpart
+sn-5-4	47:4	2552143a92cb	-	opus-5.5	BJT editorial expansion note; CST writes out the variants separately
+sn-5-4	47:12	225a06d1a1c3	-	opus-5.5	BJT editorial expansion note
+sn-5-4	47:20	8540881affc7	-	opus-5.5	BJT editorial expansion note
+sn-5-4	48:3	667ee0004cc0	s0305m.mul#1534	opus-5.5	ogha vagga bala suttas, rāgavinaya version written out in CST
+sn-5-4	48:13	45d29d99abf9	-	opus-5.5	BJT uddāna summary verse for bala saṃyutta; CST candidates lack it (1538 is a different uddāna)
+sn-5-7	7:5	d5ddd9517a47	s0305m.mul#1584 s0305m.mul#1585	opus-5.5	cāpālavagga uddāna, two lines
+sn-5-7	21:5	e299d7779e2f	s0305m.mul#1667 s0305m.mul#1668	opus-5.5	pāsādakampanavagga uddāna; wording differs
+sn-5-7	27:10	29dac6c55d88	s0305m.mul#1725 s0305m.mul#1726	opus-5.5	ayoguḷavagga uddāna
+sn-5-7	29:4	aad562c06a94	-	opus-5.5	BJT editorial expansion note; CST has none
+sn-5-7	29:21	c44a6cfa4508	-	opus-5.5	BJT saṃyutta-level vagga summary; not in CST
+sn-5-7	31:0	19f5119844cf	s0305m.mul#1762	opus-5.5	paṭikūla passage after kāya section in paṭhamarahogata
+sn-5-7	32:1	5cdd21409b04	s0305m.mul#1764	opus-5.5	parallel: dutiyarahogata omits it; written out in paṭhamarahogata
+sn-5-7	37:7	84af43160d58	s0305m.mul#1803 s0305m.mul#1804	opus-5.5	rahogatavagga uddāna
+sn-5-7	38:6	d75b0e37fd3a	s0305m.mul#1810	opus-5.5	iddhividhasutta; CST abbreviates with pe but same sutta
+sn-5-7	39:11	58e9eb53d0a5	s0305m.mul#1820	opus-5.5	sabbatthagāminisutta counterpart
+sn-5-7	40:20	8edc7cd4dd59	-	opus-5.5	BJT saṃyutta uddāna absent in CST
+sn-5-7	41:7	9f09078499f7	-	opus-5.5	BJT editorial instruction
+sn-5-7	43:3	c5f01743d811	s0305m.mul#828	opus-5.5	parallel: ogha sutta in maggasaṃyutta, abbreviated pattern
+sn-5-7	43:13	1b5a6e762e1f	-	opus-5.5	BJT saṃyutta uddāna absent in CST
+sn-5-7	62:4	2c0293a74b50	-	opus-5.5	BJT editorial instruction
+sn-5-7	67:12	3ef5d4525b9c	-	opus-5.5	BJT editorial note on expanding three suttas; CST has no such text
+sn-5-7	67:15	3a8f2d9c9a4b	s0305m.mul#2011 s0305m.mul#2012	opus-5.5	uddāna verse split over two CST paragraphs
+sn-5-7	67:18	983f3643cbc8	-	opus-5.5	BJT saṃyutta-closing verse; absent in CST

@@ -103,12 +103,19 @@ ORDER BY fn.page_idx, fn.lang, fn.idx;
 -- db: text
 -- params: file:str page:int entry:int
 -- max_rows: 1
--- the paragraph of tipitaka.app (Chaṭṭha Saṅgāyana edition) of an entry, or of the next entry of its file that has one
--- (headings often have none): https://tipitaka.app/<script>/<key>#p<para>
+-- the paragraph of tipitaka.app (Chaṭṭha Saṅgāyana edition) of an entry: https://tipitaka.app/<script>/<key>#p<para>.
+-- An entry without one (a heading, or text that edition abbreviates or lacks) gets that of the nearest entry around it
+-- (3 pages back, 1 on): of its own sutta (node) first and there the one before it (where the other edition abbreviates),
+-- else the one after it (a heading: its first paragraph)
 SELECT c.key, c.para, e.page_idx, e.entry_idx
 FROM entry e JOIN file f ON f.id = e.file_id JOIN entry_cst c ON c.entry_id = e.id
-WHERE f.name = :file AND (e.page_idx > :page OR (e.page_idx = :page AND e.entry_idx >= :entry))
-ORDER BY e.page_idx, e.entry_idx LIMIT 1;
+WHERE f.name = :file AND e.page_idx BETWEEN :page - 3 AND :page + 1
+ORDER BY (e.page_idx = :page AND e.entry_idx = :entry) DESC,
+  (IFNULL(e.node_id, 0) = (SELECT IFNULL(t.node_id, 0) FROM entry t WHERE t.file_id = f.id AND t.page_idx = :page AND t.entry_idx = :entry)) DESC,
+  ((IFNULL(e.node_id, 0) = (SELECT IFNULL(t.node_id, 0) FROM entry t WHERE t.file_id = f.id AND t.page_idx = :page AND t.entry_idx = :entry))
+    = (e.page_idx < :page OR (e.page_idx = :page AND e.entry_idx < :entry))) DESC,
+  ABS((e.page_idx - :page) * 1000 + e.entry_idx - :entry)
+LIMIT 1;
 
 -- name: text.align
 -- db: text

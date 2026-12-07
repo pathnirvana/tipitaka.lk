@@ -76,8 +76,10 @@ db and the deploy, and has its own small web app. tipitaka.lk and pitaka.lk must
 - **The other editions** (`composables/editions.ts`):
   - New table `entry_cst(entry_id, key, para)` in `text.db` (`build/cst.ts`, from `dev/cst-map` and the new
     `dev/cst-data/books.tsv`, which `dev/cst-map/export.ts` now writes) and query `text.cst`: the paragraph of
-    tipitaka.app an entry starts in, `https://tipitaka.app/<script>/<book key>#p<para>`. 195,566 of 237,630 entries
-    have one. **The db must be rebuilt (`npm run build:data`) for this.**
+    tipitaka.app an entry starts in, `https://tipitaka.app/<script>/<book key>#p<para>`. 198,999 of 237,630 entries
+    have one (2026-12: the map made with the sutta anchors of the tipitaka-collation-engine, data-pipeline.md); an
+    entry without one (a heading, text that edition abbreviates) gets the nearest entry's around it: of its own sutta
+    first, there the one before it, else the one after it. **The db must be rebuilt (`npm run build:data`) for this.**
   - Side panel: "Chaṭṭha Saṅgāyana edition" and "BJ Sinhala translation" open the text of the active tab there (the
     sites themselves when no text is open). The menu of a paragraph has both, at that paragraph.
 - **Audio** (phase 4): tipitaka.lk's store, recordings and timing files. `components/AudioControl.vue` is the bar with

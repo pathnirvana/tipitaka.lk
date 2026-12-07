@@ -51,6 +51,19 @@ const readTsv = (file: string) => {
   return lines.map(l => Object.fromEntries(l.split('\t').map((v, i) => [cols[i], v])) as Record<string, string>)
 }
 
+/**
+ * the paragraph an entry starts in: that of its first words (the first run of two words or more: a paragraph is listed
+ * only with a fifth of the entry's matched words, so a gāthā's short first line can be missing from the list), or the
+ * first listed paragraph when that is a line or two before it (the first line reads differently in the two editions)
+ */
+export function startPara(rec: MapRecord): string {
+  const runs = rec[3] ? rec[3].split(';').map(r => r.split(' ')) : []
+  const listed = rec[2].split(' ')[0], byWords = (runs.find(r => Number(r[3]) >= 2) ?? runs[0])?.[1]
+  if (!byWords) return listed
+  const [lb, li] = listed.split('#'), [wb, wi] = byWords.split('#')
+  return lb === wb && Number(li) < Number(wi) && Number(wi) - Number(li) <= 2 ? listed : byWords
+}
+
 export class CstData {
   readonly maps = new Map<string, Record<string, MapRecord>>() // file -> "page:entry" -> [ph, conf, paras, word runs (lk-cst/2)]
   readonly hash: string // part of api_hash
@@ -90,7 +103,7 @@ export class CstData {
       if (!rec) continue
       if (rec[0] !== textHash(e.p_text)) { stale++; continue }
       fresh++
-      const [cstBook, cstIdx] = rec[2].split(' ')[0].split('#') // the paragraph the entry starts in
+      const [cstBook, cstIdx] = startPara(rec).split('#')
       if (bookKey.has(cstBook)) insCst.run(e.id, bookKey.get(cstBook), Number(cstIdx))
       for (const p of rec[2].split(' ')) { const l = byPara.get(p); if (l) l.push(e.id); else byPara.set(p, [e.id]) }
       if (rec[3]) for (const r of rec[3].split(';')) {

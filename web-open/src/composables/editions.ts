@@ -11,10 +11,10 @@ import { script } from '@o/script'
 export const CST_SITE = 'https://tipitaka.app', LK_SITE = 'https://tipitaka.lk'
 interface CstRow { key: string; para: number; page_idx: number; entry_idx: number }
 
-/** the paragraph of tipitaka.app of an entry; of the next entry that has one when it is on the same or the next page */
+/** the paragraph of tipitaka.app of an entry; of the nearest entry around it that has one (query text.cst) */
 export async function cstLink(file: string, page: number, entry: number): Promise<string | null> {
   const r = (await getData().query<CstRow>('text.cst', { file, page, entry }).catch(() => []))[0]
-  return r && r.page_idx <= page + 1 ? `${CST_SITE}/${script}/${r.key}#p${r.para}` : null
+  return r ? `${CST_SITE}/${script}/${r.key}#p${r.para}` : null
 }
 /** the Sinhala translation of a sutta, at a paragraph */
 export const sinhalaLink = (key: string, eInd?: [number, number] | null) => `${LK_SITE}/${key}${eInd ? `/${eInd[0]}-${eInd[1]}` : ''}/sinh`

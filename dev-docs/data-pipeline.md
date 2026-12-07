@@ -57,18 +57,34 @@ view setting is on.
 tipitaka.app (`../cst`, VRI's CST texts) links each aṭṭhakathā paragraph to the mūla paragraph it explains, aligns the
 commentary's lemmas with the mūla words they quote (glosses, its dev-docs/alignments.md) and knows the places, people
 and settings of the suttas. tipitaka.lk uses them through a map of its entries to CST paragraphs:
-* `npx tsx dev/cst-map/map.ts [files...]` - aligns the words of each lk file with the CST book (Myers diff in chunks of
+* `dev/cst-map` is the one alignment of the two editions (its README has the format, the scores and the structure
+  differences of the editions); the proofreading pipeline reads it too (`misc-ai/bjt-scans/pipeline/cst_map.py`).
+  `dev/cst-links` (a second alignment for that pipeline) was removed in 2026-12.
+* `npx tsx dev/cst-map/map.ts [--file f]` - aligns the words of each lk file with the CST book (Myers diff in chunks of
   ~300 words, located by trigrams, nearby offsets preferred for repeated passages; `dev/cst/align.ts`) and writes
-  `dev/cst-map/<file>.json` (format `lk-cst/2`: `"page:entry": [sha1-12 of p_text, confidence, "book#idx ...", runs]`,
-  runs `"lkW book#idx cstW len;..."`: the entry's words from lkW (shared/tokenize numbers, the web's `data-w`) are the
-  paragraph's words from cstW) and `report.md` (95% of the entries mapped; the weakest are ap-pat, ap-kvu and a few SN
-  books). ~2 minutes.
+  `dev/cst-map/<file>.json` (format `lk-cst/3`: `"page:entry": [sha1-12 of p_text, confidence, "book#idx ...", runs,
+  diffs, x?]`; runs `"lkW book#idx cstW len;..."`: the entry's words from lkW (shared/tokenize numbers, the web's
+  `data-w`) are the paragraph's words from cstW; diffs `[first, end, CST's words, kind]`: where the editions differ) and
+  `report.md` (96% of the entries mapped; the weakest are ap-pat, ap-kvu and a few SN books). ~2 minutes. Words are
+  paired by their fold (the same word in another spelling); `-පෙ-` and CST's variant notes are never paired.
+* Anchors (`anchors.tsv`, committed): the entry and the CST paragraph 5,281 suttas start at, from the unit table of
+  J. Contreras's tipitaka-collation-engine (github.com/jorgecaa/tipitaka-collation-engine, `data/units/tipitaka.json`).
+  `npx tsx dev/cst-map/anchors.ts <path to tipitaka.json>` makes them (20 s); a row is used only when the texts agree
+  (of the 6,487 rows with both places 5,281 pass). map.ts starts a chunk at each anchor and looks for it only between
+  the CST places of the anchors around it, so a sutta is not taken for a similar one elsewhere (MN 131/132, the
+  repeated suttas of SN and AN); text not found there is looked for in all of CST (record marked `x: 1`).
+  `overrides.tsv`: the placements a model checked for entries the words do not place. Rerun anchors.ts when that table
+  or CST changes; text edits need only map.ts.
+* `npx tsx dev/cst-map/check.ts <collated-tipitaka>` - scores the word pairs against the critical apparatus of the
+  Collated Tipiṭaka (github.com/jorgecaa/collated-tipitaka): run it after changing map.ts or align.ts.
 * `npx tsx dev/cst-map/export.ts` - writes the app's links, entities, settings, mentions and mūla-aṭṭhakathā glosses to
   `dev/cst-data/` (committed, so the build does not need the app's repository). Gloss offsets (UTF-16 in the app's Roman
   text) become CST word numbers (`romanSpans` in `dev/cst/align.ts`; 99.99% of the paragraphs tokenize identically,
   the rest are aligned). Rerun both after an upstream (tipitaka.app) update.
 * The build uses a map record only while its hash matches the entry's Pāḷi text: the report counts the stale records
-  (rerun map.ts for those files after text edits). Links of a paragraph mapped to more than 64 entry pairs are dropped.
+  (rerun map.ts for those files after text edits: a stale entry has no CST link, open.tipitaka.lk's menu then shows a
+  neighbour's). `entry_cst` (open.tipitaka.lk's link to tipitaka.app) holds the paragraph an entry starts in: that of its
+  first run of two or more words (`startPara`). Links of a paragraph mapped to more than 64 entry pairs are dropped.
   A setting goes to the lk nodes holding at least a quarter of the unit's entries. A gloss is placed through the runs: a
   word lk reads differently (a variant between two runs of an entry) is the word at the same distance in lk's gap; a
   gloss whose paragraph is not mapped is dropped (92% placed: 105,377 of 114,833; most of the rest quote mūla

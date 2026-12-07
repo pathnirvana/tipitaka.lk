@@ -83,7 +83,8 @@ export function wordAt(spans: ([number, number] | null)[], off: number, end: boo
   return -1
 }
 
-export interface GTok { w: string; para: number; s: number; e: number }
+/** note: the word is inside a variant note {reading (sī.)} of the paragraph, not of its text */
+export interface GTok { w: string; para: number; s: number; e: number; note: boolean }
 /** the paragraphs of the CST books of the collections (mula, atta ...) in Sinhala script, their words and a word trigram
  * index (positions) for locating passages */
 export function loadCst(colls: string[]) {
@@ -94,7 +95,13 @@ export function loadCst(colls: string[]) {
   db.close()
   const paras = rows.map(r => ({ ...r, text: vriToLk(r.text) }))
   const toks: GTok[] = []
-  paras.forEach((p, i) => { for (const t of tokenize(p.text)) toks.push({ w: t.w, para: i, s: t.s, e: t.e }) })
+  paras.forEach((p, i) => {
+    let depth = 0, at = 0
+    for (const t of tokenize(p.text)) {
+      for (; at < t.s; at++) { const c = p.text[at]; if (c === '{') depth++; else if (c === '}') depth = Math.max(0, depth - 1) }
+      toks.push({ w: t.w, para: i, s: t.s, e: t.e, note: depth > 0 })
+    }
+  })
   // word trigrams -> positions (common ones dropped: they do not locate anything)
   const tri = new Map<string, number[]>()
   for (let i = 0; i + 2 < toks.length; i++) {
@@ -103,6 +110,48 @@ export function loadCst(colls: string[]) {
     if (!l) tri.set(k, [i]); else if (l.length <= 8) l.push(i)
   }
   return { upstream, paras, toks, tri }
+}
+
+// ---------------- the same word in two spellings; kinds of differences ----------------
+const STOP = 'කඛගඝචඡජඣටඨඩඪතථදධපඵබභ'
+/** the class nasal before a stop written as niggahita (සඞ්ඝ = සංඝ) */
+const nig = (w: string) => w.replace(new RegExp(`[ඞඤණනම]්(?=[${STOP}])`, 'g'), 'ං')
+const lf = (w: string) => w.replace(/ළ/g, 'ල').replace(/ණ/g, 'න')
+const vb = (w: string) => w.replace(/බ්ය/g, 'ව්ය')
+const short = (w: string) => w.replace(/ා/g, '').replace(/ී/g, 'ි').replace(/ූ/g, 'ු').replace(/ආ/g, 'අ').replace(/ඊ/g, 'ඉ').replace(/ඌ/g, 'උ')
+/** a doubled consonant as a single one (ප්ප = ප, ක්ඛ = ඛ) */
+const single = (w: string) => w.replace(/([ක-ෆ])්(?=\1)/g, '').replace(/ක්(?=ඛ)|ග්(?=ඝ)|ච්(?=ඡ)|ජ්(?=ඣ)|ට්(?=ඨ)|ඩ්(?=ඪ)|ත්(?=ථ)|ද්(?=ධ)|ප්(?=ඵ)|බ්(?=භ)/g, '')
+/**
+ * a word without the spelling differences of the two editions (niggahita, ḷ/l, ṇ/n, vy/by, vowel length): words with
+ * the same fold are the same word and are paired; the map's diffs say how they differ. Doubled consonants are not
+ * folded: මතං and මත්තං are two words
+ */
+export const foldWord = (w: string): string => short(vb(lf(nig(w))))
+export const PEYYALA = 'පෙ'
+
+function editDistance(a: string, b: string, max: number): number {
+  if (Math.abs(a.length - b.length) > max) return max + 1
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j)
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i]
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))
+    prev = cur
+  }
+  return prev[b.length]
+}
+/** how lk's words A and CST's words C at the same place differ (the kinds of the map's diffs) */
+export function classifyDiff(A: string[], C: string[]): string {
+  const a = A.join(''), c = C.join('')
+  if (A.includes(PEYYALA) || C.includes(PEYYALA)) return 'peyyala'
+  if (!A.length || !C.length) return (A.length || C.length) <= 2 ? 'small-omission' : 'omission'
+  if (a === c) return 'word-division'
+  if (nig(a) === nig(c)) return A.length === C.length ? 'niggahita' : 'word-division'
+  if (lf(nig(a)) === lf(nig(c))) return 'spelling-ḷ/ṇ'
+  if (vb(nig(a)) === vb(nig(c))) return 'spelling-vy/by'
+  if (short(nig(a)) === short(nig(c))) return 'lengthening'
+  if (single(nig(a)) === single(nig(c))) return 'doubling'
+  if (foldWord(a) === foldWord(c) || single(foldWord(a)) === single(foldWord(c))) return A.length === C.length ? 'spelling' : 'word-division'
+  return editDistance(a, c, 3) <= 3 ? 'close-variant' : 'variant'
 }
 
 // ---------------- Myers diff of two word lists ----------------
