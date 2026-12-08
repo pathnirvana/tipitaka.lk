@@ -12,6 +12,8 @@ const setMode = async (page: import('@playwright/test').Page, mode: string) => {
 test('home page: the name and where to start', async ({ page }) => {
   await page.goto('./')
   await expect(page.getByTestId('welcome')).toContainText('සරල සිංහල ත්‍රිපිටකය')
+  await expect(page.getByTestId('forum-link')).toHaveAttribute('href', 'https://ask.tipitaka.lk/') // another site: a new window
+  await expect(page.getByTestId('forum-link')).toHaveAttribute('target', '_blank')
   await page.getByTestId('start-links').getByText('ධම්මපදය').click()
   await expect(page).toHaveURL(/\/main\/kn-dhp$/)
   await expect(page.locator(`${text} [data-lang="sinh"]`).first()).toBeVisible()

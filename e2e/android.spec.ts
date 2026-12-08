@@ -80,6 +80,7 @@ test('store apps: no download links, no section on the other apps in the guide (
   await page.goto('http://app.local/android_asset/index.html#/')
   await expect(page.getByTestId('welcome-logos')).toBeVisible()
   await expect(page.getByTestId('downloads')).toHaveCount(0)
+  await expect(page.getByTestId('forum-link')).toBeVisible() // the discussion forum is linked in the apps too
   await page.goto('http://app.local/android_asset/index.html#/help')
   await expect(page.getByTestId('help')).toBeVisible()
   await expect(page.locator('#offline')).toHaveCount(0)

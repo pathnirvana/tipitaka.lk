@@ -6,6 +6,8 @@ const node = async (page: Page, key: string) => (await (await page.request.get(`
 test('welcome page, open a sutta from the tree', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByText('ශ්‍රී ලංකා තිපිටක පෙළ, අටුවා සහ සිංහල පරිවර්තනය')).toBeVisible()
+  await expect(page.getByTestId('forum-link')).toHaveAttribute('href', 'https://ask.tipitaka.lk/') // another site: a new window
+  await expect(page.getByTestId('forum-link')).toHaveAttribute('target', '_blank')
   await openDrawerIfClosed(page)
   const tree = page.getByTestId('tree')
   await tree.locator('[data-key="dn"] > [data-testid=tree-toggle-branch]').click() // expand dn (sp is open by default)
