@@ -23,7 +23,7 @@ The Tipiṭaka in simple, easy Sinhala, with the Pāḷi of the Buddha Jayanthi 
 The Sarala Sinhala Tripitaka of pitaka.lk: the suttas in a simple Sinhala translation that everyone can follow, with the Pāḷi text of the Buddha Jayanthi Tipiṭaka. The texts, the search and the dictionaries work offline.
 
 READ
-• The Dīgha, Majjhima, Saṃyutta and Aṅguttara Nikāyas, the Dhammapada and more of the Khuddaka Nikāya in simple Sinhala; the parts still being translated show the Pāḷi
+• All three Piṭakas, the Vinaya, the Sutta and the Abhidhamma, in simple Sinhala with the Buddha Jayanthi Pāḷi text
 • Four ways to read: the Sinhala only, the Pāḷi only, each Pāḷi paragraph followed by its Sinhala, or both side by side on wide screens
 • Share a link to a sutta or a paragraph
 
@@ -43,7 +43,10 @@ Light, sepia, green and dark themes, adjustable text size, bookmarks and a readi
 
 **What's new** (4000):
 
-Fixes the blank screen on iOS and iPadOS 15 and 16.0 – 16.3 (older iPhones and iPads).
+• The simple Sinhala translation now covers the whole Tipiṭaka: the Vinaya, the Abhidhamma and the rest of the Khuddaka Nikāya added
+• The Pāḷi text checked against the printed Buddha Jayanthi edition, with thousands of typing errors corrected
+• More recitations
+• A link to the discussion forum ask.tipitaka.lk
 
 - Support URL: https://pitaka.lk · Marketing URL: https://pitaka.lk/main/
 - Copyright: 2026 Path Nirvana Foundation

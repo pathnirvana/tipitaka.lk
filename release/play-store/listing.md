@@ -7,21 +7,17 @@ Upload the `.aab` (version name and code: see `/Volumes/2TB/Android/Tipitaka.lk/
 
 **Release notes** (si-LK, 500):
 
-ත්‍රිපිටකය 3: අලුතින්ම නිර්මාණය කළ මෘදුකාංගය.
-• අටුවාව මූල පෙළට ඡේදයෙන් ඡේදයට සම්බන්ධයි; යටින් ඉරි ඇඳි වචනයක අටුවා විවරණය එසැණින්
-• DPD ව්‍යාකරණ සමඟ නව ශබ්දකෝෂ: වචනයක් තට්ටු කර තේරුම බලන්න
-• බුදුරජාණන් වහන්සේ වැඩ සිටි ස්ථාන, පුද්ගලයන් සහ චාරිකා සිතියමක
-• තේමා හතරක්, විශාල අකුරු, කියවූ සූත්‍ර ලැයිස්තුවක්
-• වේගවත් සෙවුම
+• පාළි පෙළ මුද්‍රිත බුද්ධ ජයන්ති සංස්කරණය සමඟ සසඳා අකුරු වැරදි දහස් ගණනක් නිවැරදි කළා
+• සිංහල පරිවර්තනයේ අකුරු වැරදි නිවැරදි කළා
+• තවත් සජ්ඣායනා: අභිධර්මය සහ ඛුද්දක නිකාය
+• දහම් සාකච්ඡා වෙබ් අඩවියට (ask.tipitaka.lk) සබැඳියක්
 
 **Release notes** (en-US):
 
-Tipitaka 3: rebuilt from the ground up.
-• The commentary linked to the text paragraph by paragraph; tap an underlined word for its explanation
-• New dictionaries with the Digital Pāḷi Dictionary's grammar: tap a word to look it up
-• The places, people and journeys of the suttas on a map
-• Four colour themes, larger text, a reading history
-• Faster search
+• The Pāḷi text checked against the printed Buddha Jayanthi edition throughout, with thousands of typing errors corrected
+• Typing errors in the Sinhala translation corrected
+• More recitations: the Abhidhamma and the Khuddaka Nikāya
+• A link to the discussion forum ask.tipitaka.lk
 
 ## Main store listing (Grow → Store presence → Main store listing)
 

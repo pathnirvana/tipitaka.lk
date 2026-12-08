@@ -44,7 +44,10 @@ Light, sepia, green and dark themes, adjustable text size, bookmarks and a readi
 
 **What's new** (4000):
 
-Fixes the blank screen on iOS and iPadOS 15 and 16.0 – 16.3 (older iPhones and iPads).
+• The Pāḷi text checked against the printed Buddha Jayanthi edition throughout, with thousands of typing errors corrected
+• Typing errors in the Sinhala translation corrected
+• More recitations: the Abhidhamma and the Khuddaka Nikāya
+• A link to the discussion forum ask.tipitaka.lk
 
 - Support URL: https://tipitaka.lk · Marketing URL: https://tipitaka.lk
 - Copyright: 2026 Path Nirvana Foundation

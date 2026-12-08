@@ -5,28 +5,22 @@ Signed with the same upload key as lk.tipitaka.main (`scripts/android-assets.sh 
 bundle in `/Volumes/2TB/Android/SaralaTipitaka-v3`, README-v3.md there).
 
 ## Release (Production → Create new release)
-Upload `/Volumes/2TB/Android/SaralaTipitaka-v3/app/build/outputs/bundle/release/app-release.aab` (version 3.0.0, code 30;
+Upload `/Volumes/2TB/Android/SaralaTipitaka-v3/app/build/outputs/bundle/release/app-release.aab` (version 3.0.2, code 31;
 the store app was 2.2, code 22).
 
 **Release notes** (si-LK, 500):
 
-සරල සිංහල ත්‍රිපිටකය 3: අලුතින්ම නිර්මාණය කළ මෘදුකාංගය.
-• සරල සිංහල පරිවර්තනය, බුද්ධ ජයන්ති පාළි පෙළ සමඟ
-• කියවන ආකාර හතරක්: සිංහල පමණක්, පාළි පමණක්, ඡේදයෙන් ඡේදයට, හෝ දෙපැත්තට
-• පාළි පෙළෙහි සජ්ඣායනා
-• වචනයක් තට්ටු කර තේරුම බලන්න: පාළි-සිංහල ශබ්දකෝෂ සහ DPD
-• සූත්‍රවල ස්ථාන සිතියමක, තේමා හතරක්, තරු සහ කියවූ සූත්‍ර ලැයිස්තුවක්
-• අන්තර්ජාලය නැතිවම ක්‍රියා කරයි
+• සරල සිංහල පරිවර්තනය දැන් මුළු ත්‍රිපිටකයටම: විනය පිටකය, අභිධර්ම පිටකය සහ ඛුද්දක නිකායේ ඉතිරි ග්‍රන්ථ එක් කළා
+• පාළි පෙළ මුද්‍රිත බුද්ධ ජයන්ති සංස්කරණය සමඟ සසඳා අකුරු වැරදි දහස් ගණනක් නිවැරදි කළා
+• තවත් සජ්ඣායනා
+• දහම් සාකච්ඡා වෙබ් අඩවියට (ask.tipitaka.lk) සබැඳියක්
 
 **Release notes** (en-US):
 
-Rebuilt from the ground up.
-• The simple Sinhala translation with the Buddha Jayanthi Pāḷi text
-• Four ways to read: Sinhala only, Pāḷi only, paragraph by paragraph, or side by side
-• Recitations of the Pāḷi texts
-• Tap a word for its meaning: Pāḷi–Sinhala dictionaries and the DPD
-• The places of the suttas on a map, four colour themes, bookmarks and a reading history
-• Works offline
+• The simple Sinhala translation now covers the whole Tipiṭaka: the Vinaya, the Abhidhamma and the rest of the Khuddaka Nikāya added
+• The Pāḷi text checked against the printed Buddha Jayanthi edition, with thousands of typing errors corrected
+• More recitations
+• A link to the discussion forum ask.tipitaka.lk
 
 ## Main store listing (Grow → Store presence → Main store listing)
 
@@ -41,7 +35,7 @@ Rebuilt from the ground up.
 pitaka.lk හි සරල සිංහල ත්‍රිපිටකය: සැමට පහසුවෙන් තේරුම් ගත හැකි සරල සිංහල පරිවර්තනයක්, බුද්ධ ජයන්ති ත්‍රිපිටකයේ පාළි පෙළ සමඟ. පෙළ, සෙවුම සහ ශබ්දකෝෂ අන්තර්ජාලය නැතිවම ඔබේ දුරකථනයේ ක්‍රියා කරයි.
 
 කියවන්න
-• දීඝ, මජ්ඣිම, සංයුත්ත සහ අංගුත්තර නිකාය, ධම්මපදය සහ ඛුද්දක නිකායේ තවත් කොටස් සරල සිංහලෙන්; තවම පරිවර්තනය වෙමින් පවතින කොටස් පාළියෙන්
+• විනය, සූත්‍ර සහ අභිධර්ම යන පිටක තුනම සරල සිංහලෙන්, බුද්ධ ජයන්ති පාළි පෙළ සමඟ
 • කියවන ආකාර හතරක්: සිංහල පමණක්, පාළි පමණක්, එක් එක් පාළි ඡේදයට පසු එහි සිංහල, හෝ පුළුල් තිරවල දෙකම දෙපැත්තට
 • සූත්‍රයකට හෝ ඡේදයකට link එකක් අන් අය සමඟ බෙදාගන්න
 
@@ -73,7 +67,7 @@ pitaka.lk හි සරල සිංහල ත්‍රිපිටකය: ස�
 The Sarala Sinhala Tripitaka of pitaka.lk: the suttas in a simple Sinhala translation that everyone can follow, with the Pāḷi text of the Buddha Jayanthi Tipiṭaka. The texts, the search and the dictionaries work offline.
 
 READ
-• The Dīgha, Majjhima, Saṃyutta and Aṅguttara Nikāyas, the Dhammapada and more of the Khuddaka Nikāya in simple Sinhala; the parts still being translated show the Pāḷi
+• All three Piṭakas, the Vinaya, the Sutta and the Abhidhamma, in simple Sinhala with the Buddha Jayanthi Pāḷi text
 • Four ways to read: the Sinhala only, the Pāḷi only, each Pāḷi paragraph followed by its Sinhala, or both side by side on wide screens
 • Share a link to a sutta or a paragraph
 
