@@ -1,0 +1,28 @@
+I=/Volumes/2TB/node/misc-ai/bjt-scans/images
+
+A1  $I/16/SN1_Page_074.jpg  The first Sinhala paragraph after the heading. It begins "ඉක්බිති මනා ඡවිවර්ණ ඇති". Copy the next 3 words exactly as printed (up to and including the word ending in "දේවතාවෝ").
+A2  $I/16/SN1_Page_316.jpg  Find the sentence beginning "මෙසේ වදාළ කල්හි" that ends with "බමුණු තෙමේ භාග්‍යවතුන් වහන්සේට". Copy the brahmin's name (the word between "කල්හි" and "බමුණු") exactly.
+A3  $I/16/SN1_Page_336.jpg  Find the phrase "සත්කාර කටයුත්තන් විසින් සත්කාර කරණ ලද". Copy everything printed after it up to and including "ඒ බුදුරජ…" (the full text, with any brackets and any repetition exactly as printed).
+A4  $I/16/SN1_Page_348.jpg  Find the sentence ending "මාතුපෝසක බමුණු තෙමේ භාග්‍යවතුන් වහන්සේට". Copy the 3 words printed before "මාතුපෝසක" exactly.
+A5  $I/17/SN2_Page_022.jpg  Find "නාමරූපප්‍රත්‍යයයෙන්" (after "(නාමය ද, රූපය ද,) නාමරූපය ද වේ."). Copy everything printed after it up to and including the next "වේ." exactly, with brackets.
+A6  $I/17/SN2_Page_024.jpg  Find "තෘෂ්ණානිරෝධයෙන් උපාදානනිරෝධය වේ. උපාදානනිරෝධයෙන්". Copy the next word (ending in නිරෝධය) exactly.
+A7  $I/17/SN2_Page_126.jpg  Find "කාමයෙහි වරදවා හැසිරීමෙන්" and the sentence just before it that ends in "චෛතසිකවූත් යම් දුකක් දොම්නසක් … ද,". Copy the verb printed between "දොම්නසක්" and "ද," exactly. Also copy the same verb from one other parallel sentence on the page for comparison.
+A8  $I/17/SN2_Page_219.jpg  Pāḷi paragraph numbered 75. Copy the paragraph's first line exactly as printed (number, brackets, words), at least up to "නප්පජානන්ති". Also note the section number heading above it (e.g. 1. 8. 5.).
+
+B1  $I/17/SN2_Page_225.jpg  Pāḷi paragraph numbered 87. Copy the first 4 words after the number exactly. Note the section number heading above it.
+B2  $I/17/SN2_Page_388.jpg  Sinhala, the banana-tree (කෙසෙල්) / bamboo / reed / mule similes. (a) Find "යම් සේ බටගස තමන් නැසීම පිණිස පල දේ ද, විනාශය පිණිස පල දේ ද," and copy the next 3 words exactly. (b) Find the mule (අශ්වතරී) sentence: "තමන් නැසීම පිණිස ගැබ් ගණී ද, විනාශය පිණිස" and copy the next 2 words exactly.
+B3  $I/17/SN2_Page_392.jpg  Sinhala, find "රළු ය, අනුත්තර අර්හත්ත්වාවබෝධයට". Copy the rest of that sentence exactly (to the full stop). Also copy any other occurrence of a similar word (…කර ය) in the earlier text on this page.
+B4  $I/17/SN2_Page_418.jpg  Sinhala paragraph numbered 373 (about descending Gijjhakūṭa / ගිජුකුළු). Copy the first 6 words after the number exactly.
+B5  $I/17/SN2_Page_419.jpg  Pāḷi paragraph numbered 379, "ඉධාහං ආවුසො, ගිජ්ඣකූටා පබ්බතා ඔරොහන්තො". Copy the next 4 words exactly.
+B6  $I/17/SN2_Page_454.jpg  Sinhala, find "හෙතෙමේ එකලා ව ගමට පිඬු පිණිස". Copy the next word exactly, and the next sentence after it.
+B7  $I/18/SN3_Page_387.jpg  Pāḷi (Rādha). Find the sentence containing "රාධ, අනිච්චං, තත්ර තෙ ඡන්දො පහාතබ්බො". Copy the 2 words printed before "රාධ" exactly. Also copy every other "… රාධ, අනිච්චං" phrase on the page with the words before it.
+B8  $I/18/SN3_Page_586.jpg  Sinhala sutta headings. Copy the heading under "13. 1. 32." exactly, letter by letter (watch for virama/hal marks).
+
+C1  $I/18/SN3_Page_594.jpg  Sinhala side. Copy exactly the sutta headings printed under "13. 1. 48.", "13. 1. 49.", "13. 1. 50.", "13. 1. 51.", "13. 1. 52.".
+C2  $I/18/SN3_Page_593.jpg  (Pāḷi facing page, may need fetching; if missing skip) Copy the Pāḷi headings under 13. 1. 50. and 13. 1. 51.
+C3  $I/19/SN4_Page_036.jpg  Sinhala, find "සද … ගඳ … රස … පහස් ඉකුත් නො පැමිණි දහම් දුක් ය." Copy exactly what follows up to "මහණෙනි,". Also copy the previous sentence(s) of that passage that mention ඉකුත්/නො පැමිණි/පවත්නා.
+C4  $I/19/SN4_Page_260.jpg  Sinhala (Ghosita). Find "සුවවේදනාවට කරුණු වූ පහස නිසා සුවවේදනාව උපදී. ගැහැවිය,". Copy the next sentence exactly (up to "ඇත."). Also copy the earlier sentence that precedes "සුවවේදනාවට".
+C5  $I/19/SN4_Page_386.jpg  Sinhala, find "යම්පරිද්දකින් හැසිරෙන්නහු". Copy the next 4 words exactly.
+C6  $I/19/SN4_Page_388.jpg  Sinhala, find "යම් පරිදකින් හැසිරෙන්නාහු" (or similar). Copy the next 4 words exactly.
+C7  $I/19/SN4_Page_413.jpg  Pāḷi, the paragraph that begins "… තිස්සො ඉමා භික්ඛවෙ වෙදනා. කතමා තිස්සො: සුඛා වෙදනා". Copy its paragraph number exactly. Also list the paragraph numbers of the paragraphs before and after it on the page with their section headings (1. 20. x.).
+C8  $I/19/SN4_Page_541.jpg  Pāḷi, the closing line ending in "පඨමො." near the end of the vagga. Copy it exactly.

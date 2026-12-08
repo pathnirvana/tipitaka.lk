@@ -74,3 +74,9 @@ server/mobile/build/
 /web-open/dist
 /web-pitaka/public/static/data
 dev/apz-trans/out/
+
+# python bytecode
+__pycache__/
+
+# scan crops made for the correction review pages
+/dev/corrections/**/crops/

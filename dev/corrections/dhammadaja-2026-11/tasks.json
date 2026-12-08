@@ -1,0 +1,920 @@
+[
+ {
+  "id": "D015",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D015.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_038.jpg",
+  "anchor": "හිස ද ගිලි හෙතැ’යි",
+  "first": "මෙ පවත",
+  "n": 7,
+  "f": 0.3
+ },
+ {
+  "id": "D016",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D016.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_038.jpg",
+  "anchor": "නොබෝ දවස්හි කලුරිය කෙළේ,",
+  "first": "තවුදිසා දෙව්",
+  "n": 7,
+  "f": 0.34
+ },
+ {
+  "id": "D017",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D017.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_038.jpg",
+  "anchor": "පාථිකපුත්රයාගේ ආරාමය කරා යන්නෙමි.",
+  "first": "සුනක්ඛත්තය, දැන",
+  "n": 17,
+  "f": 0.98
+ },
+ {
+  "id": "D018",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D018.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_044.jpg",
+  "anchor": "ගොයුම්හු හමුවට යන්නෙමි’ යි",
+  "first": "මෙසේ සිතෙක්",
+  "n": 6,
+  "f": 0.97
+ },
+ {
+  "id": "D019",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D019.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_062.jpg",
+  "anchor": "කෙනෙක් පසුවැ උපන්නාහු ද,",
+  "first": "ඔහු පළ",
+  "n": 6,
+  "f": 0.31
+ },
+ {
+  "id": "D020",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D020.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_070.jpg",
+  "anchor": "මෙසේ කරුණු පවසන මට,",
+  "first": "ඇතැම් මහණ",
+  "n": 7,
+  "f": 0.04
+ },
+ {
+  "id": "D021",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D021.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_080.jpg",
+  "anchor": "කොට වියූ වස්ත්ර දරයි,",
+  "first": "මිණියෙන් බැහැරකෙකාට",
+  "n": 7,
+  "f": 0.05
+ },
+ {
+  "id": "D022",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D022.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_080.jpg",
+  "anchor": "මෙය වදාළ සේක: “",
+  "first": "න්යලෝධයෙනි",
+  "n": 3,
+  "f": 0.85
+ },
+ {
+  "id": "D023",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D023.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_084.jpg",
+  "anchor": "හඳුනති’යි කියා තවුස් තෙමේ",
+  "first": "කිසි යම්",
+  "n": 7,
+  "f": 0.28
+ },
+ {
+  "id": "D024",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D024.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_084.jpg",
+  "anchor": "යැ යි කියයි ද,",
+  "first": "මෙසේ හෙ",
+  "n": 9,
+  "f": 0.86
+ },
+ {
+  "id": "D025",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D025.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_090.jpg",
+  "anchor": "යැ’ යි කියා ද,",
+  "first": "මෙසේ හේ",
+  "n": 10,
+  "f": 0.75
+ },
+ {
+  "id": "D026",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D026.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_100.jpg",
+  "anchor": "කල්හි ඒ පිරිවැජියෝ “මෙහි",
+  "first": "ආචාර්ය්යයා සහිත",
+  "n": 7,
+  "f": 0.37
+ },
+ {
+  "id": "D027",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D027.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_100.jpg",
+  "anchor": null,
+  "first": "සන්ධාන ගෘහපති",
+  "n": 7,
+  "f": 0.47
+ },
+ {
+  "id": "D028",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D028.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_106.jpg",
+  "anchor": "පුරුෂ තෙමේ පැමිණේ වා.",
+  "first": "මම් අනුශාසන",
+  "n": 5,
+  "f": 0.25
+ },
+ {
+  "id": "D029",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D029.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_106.jpg",
+  "anchor": "තුළ තෙමේ ම වෙසෙසි",
+  "first": "නුවණින් දන",
+  "n": 6,
+  "f": 0.43
+ },
+ {
+  "id": "D030",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D030.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_106.jpg",
+  "anchor": "තුළ තෙමේ ම වෙසෙසි",
+  "first": "නුවණින් දෘන",
+  "n": 6,
+  "f": 0.62
+ },
+ {
+  "id": "D031",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D031.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_108.jpg",
+  "anchor": "හිස් පුරුෂයෝ පාපි වූ",
+  "first": "මරහු විසින්",
+  "n": 7,
+  "f": 0.88
+ },
+ {
+  "id": "D032",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D032.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_114.jpg",
+  "anchor": "රජහට, ‘දේවයිනි, දැන ගන්න,",
+  "first": "දෙව් සක්රුවන",
+  "n": 8,
+  "f": 0.13
+ },
+ {
+  "id": "D033",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D033.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_114.jpg",
+  "anchor": "“දේවයිනි, ඒ අරී (නිදොස්)",
+  "first": "සක්විති වන",
+  "n": 8,
+  "f": 0.58
+ },
+ {
+  "id": "D034",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D034.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_130.jpg",
+  "anchor": "දෙ අකුසල්හු වැඩීමට ගියහ.",
+  "first": "ඒ දෙ",
+  "n": 9,
+  "f": 0.06
+ },
+ {
+  "id": "D035",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D035.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_132.jpg",
+  "anchor": "ම දීප්ත වන්නාහ. මහණෙනි,",
+  "first": "දශවර්ෂ යුෂ්ක",
+  "n": 6,
+  "f": 0.52
+ },
+ {
+  "id": "D036",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D036.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_138.jpg",
+  "anchor": "පණිවායෙන් වළකින්නාහ, අයිනාදනින් වළකින්නාහ,",
+  "first": "කාමයන්හි වරදවා",
+  "n": 6,
+  "f": 0.22
+ },
+ {
+  "id": "D037",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D037.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_138.jpg",
+  "anchor": "වැඩෙන, වර්ණයෙන් ද වැඩෙන,",
+  "first": "තෙවිසි විසි",
+  "n": 11,
+  "f": 0.67
+ },
+ {
+  "id": "D038",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D038.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_148.jpg",
+  "anchor": null,
+  "first": "මාර බලය",
+  "n": 10,
+  "f": 0.82
+ },
+ {
+  "id": "D039",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D039.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_158.jpg",
+  "anchor": "මෙ ලොව වැනැසෙන්නේ ද,",
+  "first": "එසේ වූ",
+  "n": 6,
+  "f": 0.05
+ },
+ {
+  "id": "D040",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D040.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_162.jpg",
+  "anchor": "නිපැයුණු ගිතෙල් හෝ මොනොවට",
+  "first": "නිපැයුණු වෙඬරු",
+  "n": 7,
+  "f": 0.55
+ },
+ {
+  "id": "D041",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D041.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_164.jpg",
+  "anchor": "වැනැසෙව. කෙසේ නම් සතෙක්",
+  "first": "සතක්හට මෙබන්දක්",
+  "n": 8,
+  "f": 0.61
+ },
+ {
+  "id": "D042",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D042.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_164.jpg",
+  "anchor": "කරන්නේ දැ’ යි කිය,",
+  "first": "පස් දමාගසත්,",
+  "n": 12,
+  "f": 0.62
+ },
+ {
+  "id": "D043",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D043.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_166.jpg",
+  "anchor": "පිණිස එක් වරට ම",
+  "first": "හැල්ගෙන ආයෙම්",
+  "n": 8,
+  "f": 0.11
+ },
+ {
+  "id": "D044",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D044.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_180.jpg",
+  "anchor": "පස්වැ උන්නාහු ම ‘",
+  "first": "වහන්ස, යම්",
+  "n": 7,
+  "f": 0.2
+ },
+ {
+  "id": "D045",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D045.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_198.jpg",
+  "anchor": "ගත් වූ කල්හි ‘",
+  "first": "අසෝ තැනැ",
+  "n": 10,
+  "f": 0.08
+ },
+ {
+  "id": "D046",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D046.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_238.jpg",
+  "anchor": "බෝධිජ ඥානය උපදී. චුන්දයෙනි,",
+  "first": "ඉකුත් කාල",
+  "n": 12,
+  "f": 0.18
+ },
+ {
+  "id": "D047",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D047.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_258.jpg",
+  "anchor": "ය. දෙව්ලෝ සුව ද",
+  "first": "දිව්ය ක්රීඩා",
+  "n": 10,
+  "f": 0.94
+ },
+ {
+  "id": "D048",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D048.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_272.jpg",
+  "anchor": "සියුම් කොමු පිළි ද",
+  "first": "සියුම් සියුම්",
+  "n": 15,
+  "f": 0.84
+ },
+ {
+  "id": "D049",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D049.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_310.jpg",
+  "anchor": "පසැටින් කෙළිත්,",
+  "first": "රො බොත්,",
+  "n": 4,
+  "f": 0.51
+ },
+ {
+  "id": "D050",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D050.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_310.jpg",
+  "anchor": "වූ යමෙක් මත්පැන් බොනුයේ",
+  "first": "පොකුණක් වෙත්",
+  "n": 5,
+  "f": 0.65
+ },
+ {
+  "id": "D051",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D051.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_318.jpg",
+  "anchor": "ද, නැවැත, කලුරිය කළ",
+  "first": "පරලෝ ගි",
+  "n": 5,
+  "f": 0.22
+ },
+ {
+  "id": "D052",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D052.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_326.jpg",
+  "anchor": "ය, වහන්ස, භාග්යවතුන් වහන්සේට",
+  "first": "නො පහන්",
+  "n": 10,
+  "f": 0.93
+ },
+ {
+  "id": "D053",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D053.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_340.jpg",
+  "anchor": "(පසු පසැ) යන්නේ ද,",
+  "first": "සිටියහු වෙත",
+  "n": 10,
+  "f": 0.42
+ },
+ {
+  "id": "D054",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D054.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_342.jpg",
+  "anchor": "ද නො ම පිළිගනිත්,",
+  "first": "වරම් මහරජුන්",
+  "n": 5,
+  "f": 0.28
+ },
+ {
+  "id": "D055",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D055.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_342.jpg",
+  "anchor": "හිඳින්නේ වී නම් හෝ",
+  "first": "හොත්තහු වෙත",
+  "n": 7,
+  "f": 0.76
+ },
+ {
+  "id": "D056",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D056.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_346.jpg",
+  "anchor": "කල්හි, විශිෂ්ට ශරීරප්රභා ඇත්තාහු,",
+  "first": "සියලු ගිහජුකුළු",
+  "n": 7,
+  "f": 0.19
+ },
+ {
+  "id": "D057",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D057.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_368.jpg",
+  "anchor": "බලාපොරොත්තු වනු සේක් ද,",
+  "first": "දැන එයට",
+  "n": 7,
+  "f": 0.12
+ },
+ {
+  "id": "D058",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D058.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_378.jpg",
+  "anchor": "පිරිසිදු කායසමාචාර ඇති සේක.",
+  "first": "මගේ මේ",
+  "n": 81,
+  "f": 0.75
+ },
+ {
+  "id": "D060",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D060.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_396.jpg",
+  "anchor": "කළ, නිරෝධය ඇසුරු කළ,",
+  "first": "වොස්සග්ගය අතට",
+  "n": 13,
+  "f": 0.44
+ },
+ {
+  "id": "D061",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D061.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_416.jpg",
+  "anchor": "ව වීර්ය්ය කරනු පිණිස,",
+  "first": "ප්රධන් වඩනු",
+  "n": 7,
+  "f": 0.92
+ },
+ {
+  "id": "D062",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D062.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_418.jpg",
+  "anchor": "ඔහුගේ සිත නෙක්ඛම්යෙහි පිවිසෙයි,",
+  "first": "එහි පහදී,",
+  "n": 17,
+  "f": 0.79
+ },
+ {
+  "id": "D064",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D064.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_418.jpg",
+  "anchor": "ඔවුන්ගෙන් හේ මිදුණේ වෙයි.",
+  "first": "හේ ඒ",
+  "n": 13,
+  "f": 0.95
+ },
+ {
+  "id": "D065",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D065.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_424.jpg",
+  "anchor": "පෙළ දැනගන්නේ ද වෙයි.",
+  "first": "අරුත් දැනගන්නා",
+  "n": 14,
+  "f": 0.52
+ },
+ {
+  "id": "D066",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D066.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_432.jpg",
+  "anchor": "පැවැතුම් නැත්තේ වෙසෙයි ද,",
+  "first": "ශික්ෂාවෙයි පරිපූරකාරී",
+  "n": 7,
+  "f": 0.07
+ },
+ {
+  "id": "D067",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D067.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_440.jpg",
+  "anchor": "ද නො ම වයි,",
+  "first": "එළැඹ සිටි",
+  "n": 14,
+  "f": 0.23
+ },
+ {
+  "id": "D068",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D068.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_444.jpg",
+  "anchor": "දැක, එහි සිත පිහිටුවා,",
+  "first": "ආකාශානන්තායතන බඹ",
+  "n": 9,
+  "f": 0.74
+ },
+ {
+  "id": "D069",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D069.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_448.jpg",
+  "anchor": "ධ්යානාදියක් ලබනුවට හෝ නො",
+  "first": "පසක් කළ",
+  "n": 11,
+  "f": 0.69
+ },
+ {
+  "id": "D070",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D070.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_452.jpg",
+  "anchor": "පැමිණීමට, නොලත් ධ්යානාදිය ලැබීමට,",
+  "first": "නොපසක් කළ",
+  "n": 9,
+  "f": 0.49
+ },
+ {
+  "id": "D071",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D071.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_458.jpg",
+  "anchor": null,
+  "first": "එකෙක් අධ්යාත්මයෙහි",
+  "n": 54,
+  "f": 0.69
+ },
+ {
+  "id": "D073",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D073.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_460.jpg",
+  "anchor": "වූ, නිල් දැකුම් ඇති,",
+  "first": "නිල්පැහැති දිරමෙරලිය",
+  "n": 9,
+  "f": 0.09
+ },
+ {
+  "id": "D074",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D074.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_468.jpg",
+  "anchor": null,
+  "first": "හැම ලෙසින්",
+  "n": 7,
+  "f": 0.74
+ },
+ {
+  "id": "D075",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D075.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/12/DN3_Page_468.jpg",
+  "anchor": "ලෙසින් රූපප සංඥා ඉක්මීමෙන්,",
+  "first": "ප්රතිඝ සංඥාවන්",
+  "n": 6,
+  "f": 0.76
+ },
+ {
+  "id": "D076",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D076.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_034.jpg",
+  "anchor": "මහණෙනි, මේ ධර්මතා යි:",
+  "first": "යම්සේ අන්",
+  "n": 13,
+  "f": 0.22
+ },
+ {
+  "id": "D077",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D077.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_058.jpg",
+  "anchor": "ය. මම් එකලා වැ,",
+  "first": "ගණයා කෙරෙන්",
+  "n": 8,
+  "f": 0.9
+ },
+ {
+  "id": "D078",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D078.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_100.jpg",
+  "anchor": "වාද (ඇනුම් බැණුම්), මුසාබිණුම්,",
+  "first": "නෙයෙක් ලාමක",
+  "n": 7,
+  "f": 0.26
+ },
+ {
+  "id": "D079",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D079.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_144.jpg",
+  "anchor": "කෙලෙසන, ප්රඥාව දුබල කරන",
+  "first": "පස් වීවරණයන්",
+  "n": 6,
+  "f": 0.73
+ },
+ {
+  "id": "D080",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D080.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_176.jpg",
+  "anchor": "නොදුරෙහි එක්තරා රුක්මුලෙක හුන්හ.",
+  "first": "එ කල්හි",
+  "n": 6,
+  "f": 0.46
+ },
+ {
+  "id": "D081",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D081.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_180.jpg",
+  "anchor": "සේක් වා. දැන් භාග්යවතුන්",
+  "first": "වහන්සේට පිරිනිවෙන්නට",
+  "n": 9,
+  "f": 0.41
+ },
+ {
+  "id": "D082",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D082.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_204.jpg",
+  "anchor": "සමාධිය මා විසින් ද",
+  "first": "තොප විසින්",
+  "n": 7,
+  "f": 0.7
+ },
+ {
+  "id": "D083",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D083.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_214.jpg",
+  "anchor": "සිසිල් දිය ඇත්තේ ය,",
+  "first": "මඩ නැත්තේ",
+  "n": 11,
+  "f": 0.8
+ },
+ {
+  "id": "D084",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D084.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_224.jpg",
+  "anchor": "අයුරින් සම පල වූ",
+  "first": "සමවිපාක වූ",
+  "n": 7,
+  "f": 0.8
+ },
+ {
+  "id": "D085",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D085.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_228.jpg",
+  "anchor": "සල් රුක් අතරැ හිස",
+  "first": "උතුරු දෙසට",
+  "n": 7,
+  "f": 0.22
+ },
+ {
+  "id": "D086",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D086.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_228.jpg",
+  "anchor": "වම් පය මඳක් ඉක්මැ",
+  "first": "බිහිටුවා සිහි",
+  "n": 6,
+  "f": 0.36
+ },
+ {
+  "id": "D087",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D087.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_270.jpg",
+  "anchor": "නවමු වත් හැඳ ‘අපි",
+  "first": "භෘග්යවතුන්",
+  "n": 3,
+  "f": 0.72
+ },
+ {
+  "id": "D088",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D088.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_278.jpg",
+  "anchor": "පුද උළෙලක් ද කළහ.",
+  "first": "කිඹුල්වත් වැසි",
+  "n": 5,
+  "f": 0.13
+ },
+ {
+  "id": "D089",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D089.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_308.jpg",
+  "anchor": "ජීවිතයෙහි අපේක්ෂාව කරන්න. දේවයිනි,",
+  "first": "මිණිරුවන පාමෙක්",
+  "n": 5,
+  "f": 0.53
+ },
+ {
+  "id": "D090",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D090.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_314.jpg",
+  "anchor": "ස්ත්රීහු මා අයත් වූහ.",
+  "first": "ගැහැවිරුවන් පාමෙක්",
+  "n": 7,
+  "f": 0.82
+ },
+ {
+  "id": "D091",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D091.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_334.jpg",
+  "anchor": "තව්තිසාවැසි දෙවියෝ ‘මේ එළිය",
+  "first": "කිමෙක් දැයි",
+  "n": 5,
+  "f": 0.27
+ },
+ {
+  "id": "D092",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D092.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_348.jpg",
+  "anchor": "පව්වෙහි වැඩ වෙසෙන සේක.",
+  "first": "එ කලා",
+  "n": 8,
+  "f": 0.08
+ },
+ {
+  "id": "D093",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D093.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_350.jpg",
+  "anchor": "ඉන්ද්රයා සහිත තව්තිසා",
+  "first": "වැසියෝ මෙය",
+  "n": 7,
+  "f": 0.3
+ },
+ {
+  "id": "D094",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D094.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_388.jpg",
+  "anchor": "මස ඉතා බොහෝ කලෙකි,",
+  "first": "භවතුන් බලය",
+  "n": 8,
+  "f": 0.41
+ },
+ {
+  "id": "D095",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D095.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_410.jpg",
+  "anchor": "ඔහුට ‘අර්හත් සම්යක්සම්බුද්ධ වූ",
+  "first": "භාග්යවතුන් වහන්සේ",
+  "n": 10,
+  "f": 0.19
+ },
+ {
+  "id": "D096",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D096.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_412.jpg",
+  "anchor": "පව්ව දැවෙන්නේ වන. අද",
+  "first": "වේදියක පව්ව",
+  "n": 6,
+  "f": 0.14
+ },
+ {
+  "id": "D097",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D097.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_416.jpg",
+  "anchor": "සමයෙහි මම් තිම්බරු නම්",
+  "first": "ගඳැවු රජුහු",
+  "n": 11,
+  "f": 0.28
+ },
+ {
+  "id": "D098",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D098.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_434.jpg",
+  "anchor": "කියන ලද ද යත්:",
+  "first": "එහි මේ",
+  "n": 73,
+  "f": 0.83
+ },
+ {
+  "id": "D099",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D099.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_442.jpg",
+  "anchor": "“වහන්ස, වනවාසීහු යැ යි,",
+  "first": "ගම්කොළවරැ සෙනසුන්හි",
+  "n": 5,
+  "f": 0.56
+ },
+ {
+  "id": "D100",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D100.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_455.jpg",
+  "anchor": null,
+  "first": "පුන චපරං",
+  "n": 5,
+  "f": 0.58
+ },
+ {
+  "id": "D101",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D101.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_520.jpg",
+  "anchor": "වැ කොසොල් රටැ සැරිසනුවෝ",
+  "first": "කොසොල් රැටියන්ගේ",
+  "n": 8,
+  "f": 0.46
+ },
+ {
+  "id": "D102",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D102.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_522.jpg",
+  "anchor": "පායාසී රාජන්ය තෙම සේතව්යාවාසී",
+  "first": "බමුණන් ද",
+  "n": 6,
+  "f": 0.03
+ },
+ {
+  "id": "D103",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D103.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_524.jpg",
+  "anchor": "විටෙක දැන ගනිම් ද,",
+  "first": "එව විටැ",
+  "n": 7,
+  "f": 0.36
+ },
+ {
+  "id": "D104",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D104.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_524.jpg",
+  "anchor": "එය මා විසින් ම",
+  "first": "දක්නා ලද්දෙක්",
+  "n": 7,
+  "f": 0.86
+ },
+ {
+  "id": "D105",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D105.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_526.jpg",
+  "anchor": "ක්රෝධයෙන් නපුරු වූ සිතැති,",
+  "first": "මිසදිටු වත්",
+  "n": 6,
+  "f": 0.79
+ },
+ {
+  "id": "D106",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D106.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_534.jpg",
+  "anchor": "මනා ගති ඇති සග",
+  "first": "ලොවට පැමිණෙන්නාහු",
+  "n": 5,
+  "f": 0.12
+ },
+ {
+  "id": "D107",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D107.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_536.jpg",
+  "anchor": "ඇත්තෝ යැ යි හෝ",
+  "first": "කවරෙක් නම",
+  "n": 10,
+  "f": 0.13
+ },
+ {
+  "id": "D108",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D108.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_536.jpg",
+  "anchor": "- “රාජන්යයෙනි, යම්සේ ජාත්යන්ධ",
+  "first": "පුරුෂයෙක් සුදු",
+  "n": 9,
+  "f": 0.27
+ },
+ {
+  "id": "D109",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D109.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_536.jpg",
+  "anchor": "නො දකිමි, එ හෙයින්",
+  "first": "එය නැතැ’",
+  "n": 8,
+  "f": 0.67
+ },
+ {
+  "id": "D110",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D110.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_554.jpg",
+  "anchor": "නිවී ගියේ නම් -",
+  "first": "මේ වෑය",
+  "n": 14,
+  "f": 0.61
+ },
+ {
+  "id": "D111",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D111.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_558.jpg",
+  "anchor": "ගැල් පන්සියයකට ද තවෙකෙක්",
+  "first": "ගැල් පනිසියයකට",
+  "n": 8,
+  "f": 0.17
+ },
+ {
+  "id": "D112",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D112.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_560.jpg",
+  "anchor": "දමා පියා ඒ වැනැසුණු",
+  "first": "ගැල් මුළුයෙහි",
+  "n": 10,
+  "f": 0.95
+ },
+ {
+  "id": "D113",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D113.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_570.jpg",
+  "anchor": "මෙයින් රූප දකිති’ යි",
+  "first": "අඳුරෙහි තෙල්",
+  "n": 10,
+  "f": 0.22
+ },
+ {
+  "id": "D114",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D114.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_576.jpg",
+  "anchor": "දෙවියන් හා එක් වීමට,",
+  "first": "සේරිස්සක නම්",
+  "n": 7,
+  "f": 0.09
+ },
+ {
+  "id": "D115",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D115.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/2/VP02_Page_502.jpg",
+  "anchor": null,
+  "first": "7. ඛාදනීය",
+  "n": 21,
+  "f": 0.51
+ },
+ {
+  "id": "D116",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D116.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/13/MN1_Page_174.jpg",
+  "anchor": "ශාස්තෘ වේ ද, ඒ",
+  "first": "ශාස්තෘන් වහන්සේ",
+  "n": 10,
+  "f": 0.49
+ },
+ {
+  "id": "D117",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D117.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/13/MN1_Page_176.jpg",
+  "anchor": "කරන අන්තොටු පිරිවැජියෝ “ඇවැත්නි,",
+  "first": "ඒ නිෂ්ඨාව",
+  "n": 12,
+  "f": 0.57
+ },
+ {
+  "id": "D118",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D118.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/13/MN1_Page_178.jpg",
+  "anchor": "අරම් කොට නැත්තාහු ය.",
+  "first": "ප්රපඤ්චෙයහි ඇලුම්",
+  "n": 6,
+  "f": 0.15
+ },
+ {
+  "id": "D119",
+  "crop": "/Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D119.jpg",
+  "page": "/Volumes/2TB/node/pitaka.lk/bjt/newbooks/13/MN1_Page_178.jpg",
+  "anchor": "මරණෙයන් ශෝකයෙන් පරිදේවයෙන් දුකින්",
+  "first": "දොම්නසින් උපායාසෙයන්",
+  "n": 5,
+  "f": 0.19
+ }
+]

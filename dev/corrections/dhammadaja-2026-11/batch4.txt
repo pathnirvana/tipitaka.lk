@@ -1,0 +1,40 @@
+D079	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D079.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_144.jpg
+    Find the words "කෙලෙසන, ප්රඥාව දුබල කරන" (the print may differ slightly). Copy the next 6 words printed right after them.
+D080	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D080.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_176.jpg
+    Find the words "නොදුරෙහි එක්තරා රුක්මුලෙක හුන්හ." (the print may differ slightly). Copy the next 6 words printed right after them.
+D081	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D081.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_180.jpg
+    Find the words "සේක් වා. දැන් භාග්යවතුන්" (the print may differ slightly). Copy the next 9 words printed right after them.
+D082	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D082.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_204.jpg
+    Find the words "සමාධිය මා විසින් ද" (the print may differ slightly). Copy the next 7 words printed right after them.
+D083	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D083.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_214.jpg
+    Find the words "සිසිල් දිය ඇත්තේ ය," (the print may differ slightly). Copy the next 11 words printed right after them.
+D084	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D084.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_224.jpg
+    Find the words "අයුරින් සම පල වූ" (the print may differ slightly). Copy the next 7 words printed right after them.
+D085	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D085.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_228.jpg
+    Find the words "සල් රුක් අතරැ හිස" (the print may differ slightly). Copy the next 7 words printed right after them.
+D086	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D086.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_228.jpg
+    Find the words "වම් පය මඳක් ඉක්මැ" (the print may differ slightly). Copy the next 6 words printed right after them.
+D087	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D087.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_270.jpg
+    Find the words "නවමු වත් හැඳ ‘අපි" (the print may differ slightly). Copy the next 3 words printed right after them.
+D088	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D088.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_278.jpg
+    Find the words "පුද උළෙලක් ද කළහ." (the print may differ slightly). Copy the next 5 words printed right after them.
+D089	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D089.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_308.jpg
+    Find the words "ජීවිතයෙහි අපේක්ෂාව කරන්න. දේවයිනි," (the print may differ slightly). Copy the next 5 words printed right after them.
+D090	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D090.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_314.jpg
+    Find the words "ස්ත්රීහු මා අයත් වූහ." (the print may differ slightly). Copy the next 7 words printed right after them.
+D091	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D091.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_334.jpg
+    Find the words "තව්තිසාවැසි දෙවියෝ ‘මේ එළිය" (the print may differ slightly). Copy the next 5 words printed right after them.
+D092	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D092.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_348.jpg
+    Find the words "පව්වෙහි වැඩ වෙසෙන සේක." (the print may differ slightly). Copy the next 8 words printed right after them.
+D093	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D093.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_350.jpg
+    Find the words "ඉන්ද්රයා සහිත තව්තිසා" (the print may differ slightly). Copy the next 7 words printed right after them.
+D094	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D094.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_388.jpg
+    Find the words "මස ඉතා බොහෝ කලෙකි," (the print may differ slightly). Copy the next 8 words printed right after them.
+D095	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D095.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_410.jpg
+    Find the words "ඔහුට ‘අර්හත් සම්යක්සම්බුද්ධ වූ" (the print may differ slightly). Copy the next 10 words printed right after them.
+D096	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D096.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_412.jpg
+    Find the words "පව්ව දැවෙන්නේ වන. අද" (the print may differ slightly). Copy the next 6 words printed right after them.
+D097	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D097.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_416.jpg
+    Find the words "සමයෙහි මම් තිම්බරු නම්" (the print may differ slightly). Copy the next 11 words printed right after them.
+D098	crop: /Volumes/2TB/node/tipitaka.lk/dev/corrections/dhammadaja-2026-11/crops/D098.jpg	full page: /Volumes/2TB/node/pitaka.lk/bjt/newbooks/11/DN2_Page_434.jpg
+    Find the words "කියන ලද ද යත්:" (the print may differ slightly). Copy the next 73 words printed right after them.

@@ -1,0 +1,6084 @@
+[
+ {
+  "id": 0,
+  "src": "Jul 28",
+  "ref": "mn-2-1-7 p.88",
+  "files": [
+   "mn-2"
+  ],
+  "wrong": "abhiṅkharitvā",
+  "claim": "abhisaṅkharitvā",
+  "note": "",
+  "crops": [
+   "0.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "abhisaṅkharitvā",
+    "match": "no",
+    "note": "",
+    "context": "saṅkhāraṃ abhisaṅkharitvā, sabyāpajjhampi abyāpajjhampi vacīsaṅkhāraṃ ⟦abhiṅkharitvā⟧, sabyāpajjhampi abyāpajjhampi manosaṅkhāraṃ abhisaṅkharitvā, sabyāpaj"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2",
+    "pidx": 43,
+    "e": 2,
+    "printed": "abhisaṅkharitvā",
+    "start": 317,
+    "end": 329,
+    "frm": "අභිඞ්ඛරිත්වා",
+    "to": "අභිසඞ්ඛරිත්වා",
+    "ctx": " සබ්යාපජ්ඣම්පි අබ්යාපජ්ඣම්පි වචීසඞ්ඛාරං ⟦අභිඞ්ඛරිත්වා⟧, සබ්යාපජ්ඣම්පි අබ්යාපජ්ඣම්පි මනොසඞ්ඛාරං"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 1,
+  "src": "Jul 28",
+  "ref": "mn-2-5-3 p.610",
+  "files": [
+   "mn-2-5"
+  ],
+  "wrong": "tenupaṅkamiṃsu",
+  "claim": "tenupasaṅkamiṃsu",
+  "note": "",
+  "crops": [
+   "1.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tenupasaṅkamiṃsu",
+    "match": "no",
+    "note": "",
+    "context": "atha kho te brāhmaṇā yena assalāyano māṇavo ⟦tenupaṅkamiṃsu⟧, upasaṅkamitvā assalāyanaṃ māṇavaṃ etadavocuṃ: ‘ayaṃ bho assalāyana, "
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-5",
+    "pidx": 17,
+    "e": 4,
+    "printed": "tenupasaṅkamiṃsu",
+    "start": 39,
+    "end": 52,
+    "frm": "තෙනුපඞ්කමිංසු",
+    "to": "තෙනුපසඞ්කමිංසු",
+    "ctx": "අථ ඛො තෙ බ්රාහ්මණා යෙන අස්සලායනො මාණවො ⟦තෙනුපඞ්කමිංසු⟧, උපසඞ්කමිත්වා අස්සලායනං මාණවං එතදවොචුං:"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 2,
+  "src": "Jul 28",
+  "ref": "mn-2-3-7 p.358",
+  "files": [
+   "mn-2-3"
+  ],
+  "wrong": "aebhajjamāne",
+  "claim": "abhejjamāne",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 3,
+  "src": "Jul 28",
+  "ref": "mn-3-4-4 p.426",
+  "files": [
+   "mn-3-4"
+  ],
+  "wrong": "tetthavantaradhāyi",
+  "claim": "tatthevantaradhāyi",
+  "note": "email gave mn-2-3-7; the page is in mn-3-4",
+  "crops": [
+   "3.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tatthevantaradhāyi",
+    "match": "no",
+    "note": "",
+    "context": "haṅgo ca ādibrahmacariyakoti. idamavoca candano devaputto. idaṃ vatvā ⟦tetthavantaradhāyi⟧."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-3-4",
+    "pidx": 14,
+    "e": 0,
+    "printed": "tatthevantaradhāyi",
+    "start": 327,
+    "end": 341,
+    "frm": "තෙත්ථවන්තරධායි",
+    "to": "තත්ථෙවන්තරධායි",
+    "ctx": "ොති. ඉදමවොච චන්දනො දෙවපුත්තො. ඉදං වත්වා ⟦තෙත්ථවන්තරධායි⟧."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 4,
+  "src": "Jul 28",
+  "ref": "mn-1-2-2 p.196",
+  "files": [
+   "mn-1-2"
+  ],
+  "wrong": "penaso",
+  "claim": "panaso",
+  "note": "",
+  "crops": [
+   "4.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "paneso",
+    "match": "no",
+    "note": "§55; print paneso (email: panaso)",
+    "context": "ke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: saṃsārena suddhīti. na kho ⟦penaso⟧ sāriputta saṃsāro sulabharūpo yo mayā asaṃsaritapubbo iminā dīghena a"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-1-2",
+    "pidx": 21,
+    "e": 1,
+    "printed": "paneso",
+    "start": 89,
+    "end": 94,
+    "frm": "පෙනසො",
+    "to": "පනෙසො",
+    "ctx": "ිනො එවංදිට්ඨිනො: සංසාරෙන සුද්ධීති. න ඛො ⟦පෙනසො⟧ සාරිපුත්ත සංසාරො සුලභරූපො යො මයා අසංසරි"
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 5,
+  "src": "Jul 28",
+  "ref": "mn-1-3-2 p.336",
+  "files": [
+   "mn-1-3"
+  ],
+  "wrong": "yuggahītaṃ",
+  "claim": "yūggahītaṃ",
+  "note": " (sender unsure)",
+  "crops": [
+   "5.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "suggahitaṃ",
+    "match": "no",
+    "note": "§23; first letter is සු, not යු (email: yūggahītaṃ)",
+    "context": "ṃ niggaṇheyya, ajapadena daṇḍena suniggahitaṃ niggahetvā{1} gīvāya{2} ⟦yuggahītaṃ⟧ gaṇheyya; kiñcāpi so bhikkhave alagaddo tassa purisassa hatthaṃ vā bā"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-1-3",
+    "pidx": 14,
+    "e": 0,
+    "printed": "suggahitaṃ",
+    "start": 202,
+    "end": 211,
+    "frm": "යුග්ගහීතං",
+    "to": "සුග්ගහිතං",
+    "ctx": "ඩෙන සුනිග්ගහිතං නිග්ගහෙත්වා{1} ගීවාය{2} ⟦යුග්ගහීතං⟧ ගණ්හෙය්ය; කිඤ්චාපි සො භික්ඛවෙ අලගද්දො ත"
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 6,
+  "src": "Jul 28",
+  "ref": "mn-1-4-2 p.512",
+  "files": [
+   "mn-1-4"
+  ],
+  "wrong": "pavattinī",
+  "claim": "pavattatī",
+  "note": "email: pavattitī → pavattatī; the text has pavattinī",
+  "crops": [
+   "6.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "pavattanī",
+    "match": "no",
+    "note": "§13; print pavattanī (email: pavattatī); CST reads pavattinī as the text does",
+    "context": " pañhaṃ puṭṭhā vissajjenti no ca saṃsādenti.{3} dhammī ca nesaṃ kathā ⟦pavattinī⟧ hoti. evarūpena kho āvuso sāriputta bhikkhunā gosiṅgasālavanaṃ sobhey"
+   }
+  ],
+  "cat": "review",
+  "reason": "The print reads pavattanī; the text (and CST) has pavattinī, the email suggests pavattatī. pavattinī is the usual form."
+ },
+ {
+  "id": 7,
+  "src": "Jul 28",
+  "ref": "mn-2-5-4 p.632",
+  "files": [
+   "mn-2-5"
+  ],
+  "wrong": "puggelā",
+  "claim": "puggalo",
+  "note": "",
+  "crops": [
+   "7.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "puggalo",
+    "match": "no",
+    "note": "",
+    "context": "i. evañca pana maṃ bhavaṃ udeno dhāretu. yecime bhotā udenena cattāro ⟦puggelā⟧ saṃkhittena vuttā vitthārena avibhattā, sādhu me bhavaṃ udeno ime cat"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-5",
+    "pidx": 28,
+    "e": 3,
+    "printed": "puggalo",
+    "start": 142,
+    "end": 150,
+    "frm": "පුග්ගෙලා",
+    "to": "පුග්ගලො",
+    "ctx": "දෙනො ධාරෙතු. යෙචිමෙ භොතා උදෙනෙන චත්තාරො ⟦පුග්ගෙලා⟧ සංඛිත්තෙන වුත්තා විත්ථාරෙන අවිභත්තා, සා"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 8,
+  "src": "Jul 28",
+  "ref": "mn-1-4-8 p.606",
+  "files": [
+   "mn-1-4"
+  ],
+  "wrong": "sātikaṇaḍaṃ",
+  "claim": "sātikaṇḍaṃ",
+  "note": "",
+  "crops": [
+   "8.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sātikaṇḍaṃ",
+    "match": "no",
+    "note": "",
+    "context": "[⟦sātikaṇaḍaṃ⟧.]"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-1-4",
+    "pidx": 56,
+    "e": 5,
+    "printed": "sātikaṇḍaṃ",
+    "start": 1,
+    "end": 9,
+    "frm": "සාතිකණඩං",
+    "to": "සාතිකණ්ඩං",
+    "ctx": "[⟦සාතිකණඩං⟧.]"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 9,
+  "src": "Jul 28",
+  "ref": "mn-1-5-2 p.676",
+  "files": [
+   "mn-1-5"
+  ],
+  "wrong": "parisagāto",
+  "claim": "parisagato",
+  "note": "email: the word is partially erased in the print; the corpus reads parisagato",
+  "crops": [
+   "9.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "?",
+    "match": "unclear",
+    "note": "§10; a faint broken stroke after ග may be ā (parisagāto, as the text has)",
+    "context": "ī visamacārī hoti? idha gahapatayo ekacco musāvādī hoti: sabhāgato vā ⟦parisagāto⟧ vā ñātimajjhagato vā pūgamajjhagato vā rājakulamajjhagato vā abhinīto"
+   }
+  ],
+  "cat": "review",
+  "reason": "Unclear in print: a faint stroke after ග may be ā, as the text has (parisagāto). The email says the corpus reads parisagato."
+ },
+ {
+  "id": 10,
+  "src": "Jul 28",
+  "ref": "mn-2-2-8 p.218",
+  "files": [
+   "mn-2-2"
+  ],
+  "wrong": "tatdīpi",
+  "claim": "tandīpi",
+  "note": "",
+  "crops": [
+   "10.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tandīpi",
+    "match": "no",
+    "note": "",
+    "context": "chāpi cittaṃ pariyādāya tiṭṭhati. aratīpi cittaṃ pariyādāya tiṭṭhati. ⟦tatdīpi⟧ cittaṃ pariyādāya tiṭṭhati. vivekaṃ anuruddhā kāmehi vivekaṃ akusaleh"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-2",
+    "pidx": 44,
+    "e": 0,
+    "printed": "tandīpi",
+    "start": 329,
+    "end": 336,
+    "frm": "තත්දීපි",
+    "to": "තන්දීපි",
+    "ctx": "ිට්ඨති. අරතීපි චිත්තං පරියාදාය තිට්ඨති. ⟦තත්දීපි⟧ චිත්තං පරියාදාය තිට්ඨති. විවෙකං අනුරුද්"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 11,
+  "src": "Jul 28",
+  "ref": "mn-2-4-5 p.482",
+  "files": [
+   "mn-2-4"
+  ],
+  "wrong": "kokaneda",
+  "claim": "kokanade",
+  "note": "",
+  "crops": [
+   "11.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kokanade",
+    "match": "no",
+    "note": "footnote 7: kokanadapāsāde (MJS)",
+    "context": " apaloketī’ti{6} atha kho bodhi rājakumāro dussāni saṃharāpetvā upari ⟦kokaneda⟧ pāsāde{7} āsanāni paññāpesi. atha kho bhagavā kokanadaṃ pāsādaṃ abhir"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-4",
+    "pidx": 39,
+    "e": 3,
+    "printed": "kokanade",
+    "start": 232,
+    "end": 238,
+    "frm": "කොකනෙද",
+    "to": "කොකනදෙ",
+    "ctx": "ොධි රාජකුමාරො දුස්සානි සංහරාපෙත්වා උපරි ⟦කොකනෙද⟧ පාසාදෙ{7} ආසනානි පඤ්ඤාපෙසි. අථ ඛො භගවා "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 12,
+  "src": "Jul 28",
+  "ref": "mn-2-4-5 p.484",
+  "files": [
+   "mn-2-4"
+  ],
+  "wrong": "tenupasaṃmiṃ",
+  "claim": "tenupasaṅkhamimsu",
+  "note": "",
+  "crops": [
+   "12.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tenupasaṃkamiṃ",
+    "match": "no",
+    "note": "print ං + ක (email: tenupasaṅkhamimsu)",
+    "context": "ṃkusalagavesī anuttaraṃ santivarapadaṃ pariyesamāno yena āḷāro kālāmo ⟦tenupasaṃmiṃ⟧, upasaṃmitvā āḷāraṃ kālāmaṃ etadavocaṃ: ‘icchāmahaṃ āvuso kālāma, ima"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-4",
+    "pidx": 40,
+    "e": 0,
+    "printed": "tenupasaṃkamiṃ",
+    "start": 445,
+    "end": 455,
+    "frm": "තෙනුපසංමිං",
+    "to": "තෙනුපසඞ්කමිං",
+    "ctx": " සන්තිවරපදං පරියෙසමානො යෙන ආළාරො කාලාමො ⟦තෙනුපසංමිං⟧, උපසංමිත්වා ආළාරං කාලාමං එතදවොචං: ‘ඉච්ඡ"
+   }
+  ],
+  "reason": "The print has tenupasaṃkamiṃ (the email's tenupasaṅkhamimsu does not match); written with ඞ්ක as the text does everywhere."
+ },
+ {
+  "id": 13,
+  "src": "Jul 28",
+  "ref": "mn-2-4-5 p.484",
+  "files": [
+   "mn-2-4"
+  ],
+  "wrong": "upasaṃmitvā",
+  "claim": "upasaṅkamitvā",
+  "note": "",
+  "crops": [
+   "13.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "upasaṃkamitvā",
+    "match": "no",
+    "note": "print ං + ක (email: upasaṅkamitvā)",
+    "context": "anuttaraṃ santivarapadaṃ pariyesamāno yena āḷāro kālāmo tenupasaṃmiṃ, ⟦upasaṃmitvā⟧ āḷāraṃ kālāmaṃ etadavocaṃ: ‘icchāmahaṃ āvuso kālāma, imasmiṃ dhammavi"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-4",
+    "pidx": 40,
+    "e": 0,
+    "printed": "upasaṃkamitvā",
+    "start": 457,
+    "end": 467,
+    "frm": "උපසංමිත්වා",
+    "to": "උපසඞ්කමිත්වා",
+    "ctx": "පරියෙසමානො යෙන ආළාරො කාලාමො තෙනුපසංමිං, ⟦උපසංමිත්වා⟧ ආළාරං කාලාමං එතදවොචං: ‘ඉච්ඡාමහං ආවුසො ක"
+   }
+  ],
+  "reason": "The print agrees with the email (printed with ං + ක; written with ඞ්ක as elsewhere in the text)."
+ },
+ {
+  "id": 14,
+  "src": "Jul 28",
+  "ref": "mn-2-4-5 p.504",
+  "files": [
+   "mn-2-4"
+  ],
+  "wrong": "bhāsiṃdha",
+  "claim": "bhāsiṃ dhammaṃ",
+  "note": "email: bhāsiṃdha + mmaṃ → bhāsiṃdhammaṃ (word split across the verse lines)",
+  "crops": [
+   "14.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "bhāsiṃ / dhammaṃ",
+    "match": "no",
+    "note": "the verse line ends \"na bhāsiṃ\", the next begins \"dhammaṃ panetaṃ\"",
+    "context": "matassa dvārā\nye sotavanto pamuñcantu saddhaṃ\nvihiṃsasaññī paguṇaṃ na ⟦bhāsiṃdha⟧\nmmaṃ panetaṃ manujesu brahme”ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-4",
+    "pidx": 50,
+    "e": 1,
+    "printed": "bhāsiṃ / dhammaṃ",
+    "start": 77,
+    "end": 88,
+    "frm": "භාසිංධ\nම්මං",
+    "to": "භාසිං\nධම්මං",
+    "ctx": "තො පමුඤ්චන්තු සද්ධං\nවිහිංසසඤ්ඤී පගුණං න ⟦භාසිංධ\nම්මං⟧ පනෙතං මනුජෙසු බ්රහ්මෙ”ති."
+   }
+  ],
+  "reason": "The verse line ends \"na bhāsiṃ\" and the next begins \"dhammaṃ\"; the text breaks the line inside dhammaṃ."
+ },
+ {
+  "id": 15,
+  "src": "Jul 28",
+  "ref": "mn-2-5-3 p.624",
+  "files": [
+   "mn-2-5"
+  ],
+  "wrong": "evaṃmbho",
+  "claim": "evaṃbho",
+  "note": "",
+  "crops": [
+   "15.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "evambho",
+    "match": "no",
+    "note": "one word, ම්භ conjunct (email: evaṃbho)",
+    "context": "⟦evaṃmbho⟧."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-5",
+    "pidx": 24,
+    "e": 2,
+    "printed": "evambho",
+    "start": 0,
+    "end": 7,
+    "frm": "එවංම්භො",
+    "to": "එවම්භො",
+    "ctx": "⟦එවංම්භො⟧."
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 16,
+  "src": "Jul 28",
+  "ref": "mn-2-5-8 p.700",
+  "files": [
+   "mn-2-5"
+  ],
+  "wrong": "sammāsambrūddho",
+  "claim": "sammāsambuddho",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 17,
+  "src": "Jul 28",
+  "ref": "mn-2-5-8 p.702",
+  "files": [
+   "mn-2-5"
+  ],
+  "wrong": "sambrūddhaṃ",
+  "claim": "sambuddhaṃ",
+  "note": "",
+  "crops": [
+   "17.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sambuddhaṃ",
+    "match": "no",
+    "note": "",
+    "context": "na sakkoma ñāpetuṃ aññamaññaṃ mayaṃ ubho\nbhagavantaṃ puṭṭhumāgamma{2} ⟦sambrūddhaṃ⟧ iti vissutaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-5",
+    "pidx": 63,
+    "e": 3,
+    "printed": "sambuddhaṃ",
+    "start": 62,
+    "end": 73,
+    "frm": "සම්බ්රූද්ධං",
+    "to": "සම්බුද්ධං",
+    "ctx": "්ඤමඤ්ඤං මයං උභො\nභගවන්තං පුට්ඨුමාගම්ම{2} ⟦සම්බ්රූද්ධං⟧ ඉති විස්සුතං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 18,
+  "src": "Jul 28",
+  "ref": "mn-2-5-8 p.704",
+  "files": [
+   "mn-2-5"
+  ],
+  "wrong": "brūddhaṃ",
+  "claim": "buddhaṃ",
+  "note": "",
+  "crops": [
+   "18.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "buddhaṃ",
+    "match": "no",
+    "note": "p.704",
+    "context": "chetvā nandiṃ varattañca, sandānaṃ sahanukkamaṃ\nukkhittapaḷighaṃ ⟦brūddhaṃ⟧ tamahaṃ brūmi brāhmaṇaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-2-5",
+    "pidx": 64,
+    "e": 14,
+    "printed": "buddhaṃ",
+    "start": 56,
+    "end": 64,
+    "frm": "බ්රූද්ධං",
+    "to": "බුද්ධං",
+    "ctx": "ත්තඤ්ච, සන්දානං සහනුක්කමං\nඋක්ඛිත්තපළිඝං ⟦බ්රූද්ධං⟧ තමහං බ්රූමි බ්රාහ්මණං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 19,
+  "src": "Jul 28",
+  "ref": "mn-3-1-2 p.32",
+  "files": [
+   "mn-3"
+  ],
+  "wrong": "ahamaññattra",
+  "claim": "ahamaññatra",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 20,
+  "src": "Jul 28",
+  "ref": "mn-3-2-10 p.260",
+  "files": [
+   "mn-3-2"
+  ],
+  "wrong": "enakkhaṃ",
+  "claim": "nekkhaṃ",
+  "note": "",
+  "crops": [
+   "20.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "nekkhaṃ",
+    "match": "no",
+    "note": "",
+    "context": "ā upapannā tepi pharitvā adhimuccitvā viharati. seyyathāpi bhikkhave, ⟦enakkhaṃ⟧ jambonadaṃ dakkhakammāraputtaukkāmukhasukusalasampahaṭṭhaṃ paṇḍukamba"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-3-2",
+    "pidx": 63,
+    "e": 1,
+    "printed": "nekkhaṃ",
+    "start": 307,
+    "end": 313,
+    "frm": "ෙනක්ඛං",
+    "to": "නෙක්ඛං",
+    "ctx": "ධිමුච්චිත්වා විහරති. සෙය්යථාපි භික්ඛවෙ, ⟦ෙනක්ඛං⟧ ජම්බොනදං දක්ඛකම්මාරපුත්තඋක්කාමුඛසුකුසලස"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 21,
+  "src": "Jul 28",
+  "ref": "mn-3-2-10 p.262",
+  "files": [
+   "mn-3-2"
+  ],
+  "wrong": "devāḍa",
+  "claim": "devā",
+  "note": "",
+  "crops": [
+   "21.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "devā",
+    "match": "no",
+    "note": "",
+    "context": "ṃ hoti: vehapphalā devā -pe- avihā devā -pe- atappā devā -pe- sudassā ⟦devāḍa⟧ -pe- sudassī devā -pe- akaniṭṭhā devā dīghāyukā vaṇṇavanto sukhabahul"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-3-2",
+    "pidx": 64,
+    "e": 0,
+    "printed": "devā",
+    "start": 180,
+    "end": 185,
+    "frm": "දෙවාඩ",
+    "to": "දෙවා",
+    "ctx": "විහා දෙවා -පෙ- අතප්පා දෙවා -පෙ- සුදස්සා ⟦දෙවාඩ⟧ -පෙ- සුදස්සී දෙවා -පෙ- අකනිට්ඨා දෙවා දී"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 22,
+  "src": "Jul 28",
+  "ref": "mn-3-3-9 p.364",
+  "files": [
+   "mn-3-3"
+  ],
+  "wrong": "enarayikassa",
+  "claim": "nerayikassa",
+  "note": "",
+  "crops": [
+   "22.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "nerayikassa",
+    "match": "no",
+    "note": "footnote 4: nirayakassa (MJS), nerayikassa (PTS)",
+    "context": "tisatehi haññamāno tato nidānaṃ dukkhaṃ domanassaṃ paṭisaṃvedeti. taṃ ⟦enarayikassa⟧ dukkhassa{4} upanidhāya saṅkhampi na upeti. kalabhāgampi na upeti. up"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-3-3",
+    "pidx": 50,
+    "e": 6,
+    "printed": "nerayikassa",
+    "start": 99,
+    "end": 108,
+    "frm": "ෙනරයිකස්ස",
+    "to": "නෙරයිකස්ස",
+    "ctx": " නිදානං දුක්ඛං දොමනස්සං පටිසංවෙදෙති. තං ⟦ෙනරයිකස්ස⟧ දුක්ඛස්ස{4} උපනිධාය සඞ්ඛම්පි න උපෙති. ක"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 23,
+  "src": "Jul 28",
+  "ref": "mn-3-4-5 p.436",
+  "files": [
+   "mn-3-4"
+  ],
+  "wrong": "vyājjati",
+  "claim": "vyāpajjati",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 24,
+  "src": "Jul 28",
+  "ref": "mn-1-3-5 p.390",
+  "files": [
+   "mn-1-3"
+  ],
+  "wrong": "kappeyāma",
+  "claim": "kappeyyāma",
+  "note": "",
+  "crops": [
+   "24.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kappeyyāma",
+    "match": "no",
+    "note": "",
+    "context": "“yannūna mayaṃ yattha agati mārassa ca māraparisāya ca tatrāsayaṃ ⟦kappeyāma⟧, tatrāsayaṃ kappetvā amuṃ nivāpaṃ nivuttaṃ mārassa amūni ca lokāmisān"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-1-3",
+    "pidx": 41,
+    "e": 0,
+    "printed": "kappeyyāma",
+    "start": 52,
+    "end": 60,
+    "frm": "කප්පෙයාම",
+    "to": "කප්පෙය්යාම",
+    "ctx": "යත්ථ අගති මාරස්ස ච මාරපරිසාය ච තත්රාසයං ⟦කප්පෙයාම⟧, තත්රාසයං කප්පෙත්වා අමුං නිවාපං නිවුත්ත"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 25,
+  "src": "Jul 28",
+  "ref": "mn-2-2-7 p.208",
+  "files": [
+   "mn-2-2",
+   "mn-2-2"
+  ],
+  "wrong": "viparināmo",
+  "claim": "?",
+  "note": "viparināmo in all page",
+  "crops": [
+   "25.png",
+   "25-2.png",
+   "25-3.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "viparināmo",
+    "match": "yes",
+    "note": "dental න in print; email gave no correction",
+    "context": "pi bhante bījānaṃ taruṇānaṃ udakaṃ alabhantānaṃ siyā aññathattaṃ siyā ⟦viparināmo⟧, evameva kho bhante santettha bhikkhū navā acirapabbajitā adhunāgatā "
+   },
+   {
+    "occ": 2,
+    "printed": "viparināmo",
+    "match": "yes",
+    "note": "",
+    "context": "ayaṃ, tesaṃ bhagavantaṃ dassanāya alabhantānaṃ siyā aññathattaṃ, siyā ⟦viparināmo⟧."
+   },
+   {
+    "occ": 3,
+    "printed": "viparināmo",
+    "match": "yes",
+    "note": "",
+    "context": "hante vacchassa taruṇassa mātaraṃ apassantassa siyā aññathattaṃ, siyā ⟦viparināmo⟧, evameva kho bhante santettha bhikkhū navā acirapabbajitā adhunāgatā "
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has viparināmo with dental න, as the text does; the email gives no correction (the usual spelling is vipariṇāmo)."
+ },
+ {
+  "id": 26,
+  "src": "Jul 28",
+  "ref": "mn-1-3-1 p.320",
+  "files": [
+   "mn-1-3"
+  ],
+  "wrong": "tulinī",
+  "claim": "tūlinī",
+  "note": "",
+  "crops": [
+   "26.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tulinī",
+    "match": "yes",
+    "note": "§21; u looks short, final ī long",
+    "context": "yathāpi bhikkhave biḷārabhastā madditā sumadditā suparimadditā mudukā ⟦tulinī⟧ chinnasassarā chinnabhabbharā,{4} atha puriso āgaccheyya kaṭṭhaṃ vā k"
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has tulinī, as the text does (the email suggests tūlinī)."
+ },
+ {
+  "id": 27,
+  "src": "Jul 28",
+  "ref": "mn-1-3-1 p.320",
+  "files": [
+   "mn-1-3"
+  ],
+  "wrong": "tuliniṃ",
+  "claim": "tūliniṃ",
+  "note": "",
+  "crops": [
+   "27.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tuliniṃ",
+    "match": "yes",
+    "note": "short u and short i",
+    "context": "a: ahaṃ imaṃ biḷārabhastaṃ madditaṃ sumadditaṃ suparimadditaṃ mudukaṃ ⟦tuliniṃ⟧ chinnasassaraṃ chinnababbharaṃ kaṭṭhena vā kaṭhalena vā sarasaraṃ kar"
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has tuliniṃ, as the text does (the email suggests tūliniṃ)."
+ },
+ {
+  "id": 28,
+  "src": "Jul 28",
+  "ref": "mn-1-4-7 p.594",
+  "files": [
+   "mn-1-4"
+  ],
+  "wrong": "niyyuhe",
+  "claim": "niyyūhe",
+  "note": " (sender unsure)",
+  "crops": [
+   "28.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "niyyūhe",
+    "match": "no",
+    "note": "long ū probable",
+    "context": "ntassa kho pana mārisa moggallāna pāsādassa niyyūhasataṃ. ekamekasmiṃ ⟦niyyuhe⟧ satta satta kūṭāgārasatāni.{11} ekamekasmiṃ kūṭāgāre satta satta acch"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "mn-1-4",
+    "pidx": 50,
+    "e": 3,
+    "printed": "niyyūhe",
+    "start": 544,
+    "end": 552,
+    "frm": "නිය්යුහෙ",
+    "to": "නිය්යූහෙ",
+    "ctx": "්ගල්ලාන පාසාදස්ස නිය්යූහසතං. එකමෙකස්මිං ⟦නිය්යුහෙ⟧ සත්ත සත්ත කූටාගාරසතානි.{11} එකමෙකස්මිං "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 29,
+  "src": "Jul 29",
+  "ref": "sn-1-11-2-3 p.410",
+  "files": [
+   "sn-1-7"
+  ],
+  "wrong": "uppajeyya",
+  "claim": "uppajjeyya",
+  "note": "",
+  "crops": [
+   "29.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "uppajjeyya",
+    "match": "no",
+    "note": "",
+    "context": "yāvajīvaṃ saccavāco assaṃ. yāvajīvaṃ akkodhano assaṃ. sacepi me kodho ⟦uppajeyya⟧, khippameva naṃ paṭivineyyanti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "sn-1-7",
+    "pidx": 62,
+    "e": 5,
+    "printed": "uppajjeyya",
+    "start": 296,
+    "end": 305,
+    "frm": "උප්පජෙය්ය",
+    "to": "උප්පජ්ජෙය්ය",
+    "ctx": ". යාවජීවං අක්කොධනො අස්සං. සචෙපි මෙ කොධො ⟦උප්පජෙය්ය⟧, ඛිප්පමෙව නං පටිවිනෙය්යන්ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 30,
+  "src": "Jul 29",
+  "ref": "sn-4-2-2-5 p.418",
+  "files": [
+   "sn-4-2"
+  ],
+  "wrong": "samāpannyasa",
+  "claim": "samāpannassa",
+  "note": "",
+  "crops": [
+   "30.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "samāpannassa",
+    "match": "no",
+    "note": "ස්ස faintly printed",
+    "context": "ṃ jhānaṃ samāpannassa vācā vūpasantā hoti -pe- saññā vedayitanirodhaṃ ⟦samāpannyasa⟧ saññā ca vedanā ca vūpasantā honti. khīṇāsavassa bhikkhuno rāgo vūpas"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "sn-4-2",
+    "pidx": 14,
+    "e": 0,
+    "printed": "samāpannassa",
+    "start": 356,
+    "end": 366,
+    "frm": "සමාපන්න්යස",
+    "to": "සමාපන්නස්ස",
+    "ctx": "ා වූපසන්තා හොති -පෙ- සඤ්ඤා වෙදයිතනිරොධං ⟦සමාපන්න්යස⟧ සඤ්ඤා ච වෙදනා ච වූපසන්තා හොන්ති. ඛීණාසව"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 31,
+  "src": "Jul 29",
+  "ref": "sn-4-7-1-4 p.534",
+  "files": [
+   "sn-4-2"
+  ],
+  "wrong": "paccāgañachīti",
+  "claim": "paccāganchīti",
+  "note": "",
+  "crops": [
+   "31.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "paccāgañchīti",
+    "match": "no",
+    "note": "print has ñch (email: nch)",
+    "context": "pakkāmi. yaṃ macchikāsaṇḍamhā pakkāmi tathā pakkantova ahosi. na puna ⟦paccāgañachīti⟧."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "sn-4-2",
+    "pidx": 72,
+    "e": 1,
+    "printed": "paccāgañchīti",
+    "start": 722,
+    "end": 733,
+    "frm": "පච්චාගඤඡීති",
+    "to": "පච්චාගඤ්ඡීති",
+    "ctx": "ම්හා පක්කාමි තථා පක්කන්තොව අහොසි. න පුන ⟦පච්චාගඤඡීති⟧."
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 32,
+  "src": "Jul 29",
+  "ref": "dn-2-3 p.158",
+  "files": [
+   "dn-2-3"
+  ],
+  "wrong": "atāpī",
+  "claim": "ātāpī",
+  "note": "",
+  "crops": [
+   "32.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ātāpī",
+    "match": "no",
+    "note": "§53",
+    "context": "hammasaraṇo anaññasaraṇo: idhānanda bhikkhu kāye kāyānupassī viharati ⟦atāpī⟧ sampajāno satimā vineyya loke abhijjhādomanassaṃ, vedanāsu -pe- citte"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "dn-2-3",
+    "pidx": 24,
+    "e": 2,
+    "printed": "ātāpī",
+    "start": 128,
+    "end": 133,
+    "frm": "අතාපී",
+    "to": "ආතාපී",
+    "ctx": " ඉධානන්ද භික්ඛු කායෙ කායානුපස්සී විහරති ⟦අතාපී⟧ සම්පජානො සතිමා විනෙය්ය ලොකෙ අභිජ්ඣාදොමන"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 33,
+  "src": "Jul 29",
+  "ref": "dn-3-1 p.38",
+  "files": [
+   "dn-3"
+  ],
+  "wrong": "chaco",
+  "claim": "chavo",
+  "note": "",
+  "crops": [
+   "33.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "chavo",
+    "match": "no",
+    "note": "footnote 3: chave (MJS)",
+    "context": "ṃ nadissāmī ti segālakaṃ yeva anadi, bheraṇḍakaṃ{2} yeva anadi. ko ca ⟦chaco⟧ segālako ko pana sīhanādo!{3}"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "dn-3",
+    "pidx": 18,
+    "e": 1,
+    "printed": "chavo",
+    "start": 176,
+    "end": 179,
+    "frm": "ඡචො",
+    "to": "ඡවො",
+    "ctx": "කං යෙව අනදි, භෙරණ්ඩකං{2} යෙව අනදි. කො ච ⟦ඡචො⟧ සෙගාලකො කො පන සීහනාදො!{3}"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 34,
+  "src": "Jul 29",
+  "ref": "dn-1-3 p.212",
+  "files": [
+   "dn-1-3"
+  ],
+  "wrong": "vīpariyāyanti",
+  "claim": "vipariyāyanti",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 35,
+  "src": "Jul 29",
+  "ref": "dn-2-10 p.548",
+  "files": [
+   "dn-2-7"
+  ],
+  "wrong": "parinissajjetaṃ",
+  "claim": "paṭinissajjetaṃ",
+  "note": "",
+  "crops": [
+   "35.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "parinissajjetaṃ",
+    "match": "yes",
+    "note": "the print has pari- (split across lines); the next word is paṭinissajjetaṃ, so likely a printer's slip",
+    "context": "maññisanti, te pi anayabyasanaṃ āpajjissanti, seyyathāpi te satthikā. ⟦parinissajjetaṃ⟧ rājañña pāpakaṃ diṭṭhigataṃ, paṭinissajjetaṃ rājañña pāpakaṃ diṭṭhiga"
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has parinissajjetaṃ, as the text does; the next word is paṭinissajjetaṃ, so the book probably misprints paṭi-."
+ },
+ {
+  "id": 36,
+  "src": "Jul 29",
+  "ref": "dn-1-2 p.140",
+  "files": [
+   "dn-1"
+  ],
+  "wrong": "cittati",
+  "claim": "cittanti",
+  "note": "",
+  "crops": [
+   "36.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "cittanti",
+    "match": "no",
+    "note": "",
+    "context": " vā cittaṃ -pe- asamāhitaṃ vā cittaṃ -pe- vimuttaṃ vā cittaṃ vimuttaṃ ⟦cittati⟧ pajānāti. avimuttaṃ vā cittaṃ avimuttaṃ cittanti pajānāti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "dn-1",
+    "pidx": 69,
+    "e": 1,
+    "printed": "cittanti",
+    "start": 530,
+    "end": 537,
+    "frm": "චිත්තති",
+    "to": "චිත්තන්ති",
+    "ctx": "චිත්තං -පෙ- විමුත්තං වා චිත්තං විමුත්තං ⟦චිත්තති⟧ පජානාති. අවිමුත්තං වා චිත්තං අවිමුත්තං "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 37,
+  "src": "Jul 29",
+  "ref": "dn-1-5 p.294",
+  "files": [
+   "dn-1-3"
+  ],
+  "wrong": "vivadaṇaṃ",
+  "claim": "vivadanaṃ",
+  "note": "",
+  "crops": [
+   "37.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "vivadanaṃ",
+    "match": "no",
+    "note": "§56",
+    "context": "hājīvena jīvikaṃ kappenti, seyyathidaṃ: āvāhanaṃ vivāhanaṃ saṃvadanaṃ ⟦vivadaṇaṃ⟧ saṃkiraṇaṃ vikiraṇaṃ subhagakaraṇaṃ dubbhagakaraṇaṃ viruddhagabbhakar"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "dn-1-3",
+    "pidx": 72,
+    "e": 1,
+    "printed": "vivadanaṃ",
+    "start": 160,
+    "end": 166,
+    "frm": "විවදණං",
+    "to": "විවදනං",
+    "ctx": "ෙන්ති, සෙය්යථිදං: ආවාහනං විවාහනං සංවදනං ⟦විවදණං⟧ සංකිරණං විකිරණං සුභගකරණං දුබ්භගකරණං විර"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 38,
+  "src": "Jul 29",
+  "ref": "dn-3-11 p.526",
+  "files": [
+   "dn-3-10"
+  ],
+  "wrong": "anatthuṃ",
+  "claim": "anatthaṃ",
+  "note": "",
+  "crops": [
+   "38.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "anatthaṃ",
+    "match": "no",
+    "note": "",
+    "context": "dhati, anatthaṃ me carissatīti āghātaṃ bandhati, piyassa me manāpassa ⟦anatthuṃ⟧ acarī’ti -pe- anatthuṃ caratīti -pe- anatthuṃ carissatīti āghātaṃ ban"
+   },
+   {
+    "occ": 2,
+    "printed": "anatthaṃ",
+    "match": "no",
+    "note": "",
+    "context": "ssatīti āghātaṃ bandhati, piyassa me manāpassa anatthuṃ acarī’ti -pe- ⟦anatthuṃ⟧ caratīti -pe- anatthuṃ carissatīti āghātaṃ bandhati, appiyassa me ama"
+   },
+   {
+    "occ": 3,
+    "printed": "anatthaṃ",
+    "match": "no",
+    "note": "",
+    "context": "i, piyassa me manāpassa anatthuṃ acarī’ti -pe- anatthuṃ caratīti -pe- ⟦anatthuṃ⟧ carissatīti āghātaṃ bandhati, appiyassa me amanāpassa atthaṃ acarī’ti"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "dn-3-10",
+    "pidx": 87,
+    "e": 3,
+    "printed": "anatthaṃ",
+    "start": 160,
+    "end": 167,
+    "frm": "අනත්ථුං",
+    "to": "අනත්ථං",
+    "ctx": "ස්සතීති ආඝාතං බන්ධති, පියස්ස මෙ මනාපස්ස ⟦අනත්ථුං⟧ අචරී’ති -පෙ- අනත්ථුං චරතීති -පෙ- අනත්ථු"
+   },
+   {
+    "occ": 2,
+    "file": "dn-3-10",
+    "pidx": 87,
+    "e": 3,
+    "printed": "anatthaṃ",
+    "start": 181,
+    "end": 188,
+    "frm": "අනත්ථුං",
+    "to": "අනත්ථං",
+    "ctx": " පියස්ස මෙ මනාපස්ස අනත්ථුං අචරී’ති -පෙ- ⟦අනත්ථුං⟧ චරතීති -පෙ- අනත්ථුං චරිස්සතීති ආඝාතං බන"
+   },
+   {
+    "occ": 3,
+    "file": "dn-3-10",
+    "pidx": 87,
+    "e": 3,
+    "printed": "anatthaṃ",
+    "start": 201,
+    "end": 208,
+    "frm": "අනත්ථුං",
+    "to": "අනත්ථං",
+    "ctx": "නත්ථුං අචරී’ති -පෙ- අනත්ථුං චරතීති -පෙ- ⟦අනත්ථුං⟧ චරිස්සතීති ආඝාතං බන්ධති, අප්පියස්ස මෙ අ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 39,
+  "src": "Jul 29",
+  "ref": "dn-1-3 p.190",
+  "files": [
+   "dn-1-3"
+  ],
+  "wrong": "syethāpi",
+  "claim": "seyyathāpi",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 40,
+  "src": "Jul 29",
+  "ref": "an-4-5-1-8 p.424",
+  "files": [
+   "an-4-5"
+  ],
+  "wrong": "micachāvimuttī",
+  "claim": "micchāvimuttī",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 41,
+  "src": "Jul 29",
+  "ref": "an-8-1-5-2 p.178",
+  "files": [
+   "an-8"
+  ],
+  "wrong": "imipanāhaṃ",
+  "claim": "imināpahaṃ",
+  "note": "",
+  "crops": [
+   "41.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "imināpahaṃ",
+    "match": "no",
+    "note": "",
+    "context": "o nihitasattho lajjī dayāpanno sabbapāṇabhūtesu hitānukampī viharāmi. ⟦imipanāhaṃ⟧ aṅgena arahataṃ anukaromi. uposatho ca me upavuttho bhavissatīti imin"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "an-8",
+    "pidx": 88,
+    "e": 6,
+    "printed": "imināpahaṃ",
+    "start": 310,
+    "end": 318,
+    "frm": "ඉමිපනාහං",
+    "to": "ඉමිනාපහං",
+    "ctx": "න්නො සබ්බපාණභූතෙසු හිතානුකම්පී විහරාමි. ⟦ඉමිපනාහං⟧ අඞ්ගෙන අරහතං අනුකරොමි. උපොසථො ච මෙ උපවු"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 42,
+  "src": "Jul 29",
+  "ref": "an-8-2-3-3 p.304",
+  "files": [
+   "an-8-2"
+  ],
+  "wrong": "upaḍḍhaḍadivasaṃ",
+  "claim": "upaḍḍhadivasaṃ",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 43,
+  "src": "Jul 29",
+  "ref": "an-5-6-1-7 p.448",
+  "files": [
+   "an-5-5"
+  ],
+  "wrong": "upampajja",
+  "claim": "upasampajja",
+  "note": "",
+  "crops": [
+   "43.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "upasampajja",
+    "match": "no",
+    "note": "",
+    "context": "ahāya bhabbo dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ ⟦upampajja⟧ viharituṃ. katame pañca."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "an-5-5",
+    "pidx": 25,
+    "e": 6,
+    "printed": "upasampajja",
+    "start": 80,
+    "end": 88,
+    "frm": "උපම්පජ්ජ",
+    "to": "උපසම්පජ්ජ",
+    "ctx": " ඣානං -පෙ- තතියං ඣානං -පෙ- චතුත්ථං ඣානං ⟦උපම්පජ්ජ⟧ විහරිතුං. කතමෙ පඤ්ච."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 44,
+  "src": "Jul 29",
+  "ref": "an-10-2-2-2 p.210",
+  "files": [
+   "an-10-2"
+  ],
+  "wrong": "idapaccayā",
+  "claim": "idappaccayā",
+  "note": "",
+  "crops": [
+   "44.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "idappaccayā",
+    "match": "no",
+    "note": "",
+    "context": " sambhavī{1}”ti. evañcetaṃ bhikkhave vuccati, atha ca pana paññāyati “⟦idapaccayā⟧ bhavataṇhā”ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "an-10-2",
+    "pidx": 22,
+    "e": 3,
+    "printed": "idappaccayā",
+    "start": 136,
+    "end": 144,
+    "frm": "ඉදපච්චයා",
+    "to": "ඉදප්පච්චයා",
+    "ctx": "චෙතං භික්ඛවෙ වුච්චති, අථ ච පන පඤ්ඤායති “⟦ඉදපච්චයා⟧ භවතණ්හා”ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 45,
+  "src": "Jul 29",
+  "ref": "an-7-2-1-3 p.394",
+  "files": [
+   "an-7-2",
+   "an-7-2"
+  ],
+  "wrong": "saupādisesevā",
+  "claim": "saupādisesoti",
+  "note": "",
+  "crops": [
+   "45.png",
+   "45-2.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "saupādisese vā",
+    "match": "no",
+    "note": "two words in print (email: saupādisesoti)",
+    "context": "a vihareyyāti. evampi kho mārisa moggalāna, tesaṃ devānaṃ ñāṇaṃ hoti. ⟦saupādisesevā⟧ saupādisesoti, anupādisese vā anupādisesoti."
+   },
+   {
+    "occ": 2,
+    "printed": "saupādisese vā",
+    "match": "no",
+    "note": "two words in print",
+    "context": "hareyyāti. evampi kho mārisa moggalāna, tesaṃ devānaṃ evaṃ ñāṇaṃ hoti ⟦saupādisesevā⟧ saupādisesoti, anupādisese vā anupādisesoti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "an-7-2",
+    "pidx": 7,
+    "e": 1,
+    "printed": "saupādisese vā",
+    "start": 396,
+    "end": 408,
+    "frm": "සඋපාදිසෙසෙවා",
+    "to": "සඋපාදිසෙසෙ වා",
+    "ctx": " මාරිස මොග්ගලාන, තෙසං දෙවානං ඤාණං හොති. ⟦සඋපාදිසෙසෙවා⟧ සඋපාදිසෙසොති, අනුපාදිසෙසෙ වා අනුපාදිසෙස"
+   },
+   {
+    "occ": 2,
+    "file": "an-7-2",
+    "pidx": 7,
+    "e": 2,
+    "printed": "saupādisese vā",
+    "start": 461,
+    "end": 473,
+    "frm": "සඋපාදිසෙසෙවා",
+    "to": "සඋපාදිසෙසෙ වා",
+    "ctx": "රිස මොග්ගලාන, තෙසං දෙවානං එවං ඤාණං හොති ⟦සඋපාදිසෙසෙවා⟧ සඋපාදිසෙසොති, අනුපාදිසෙසෙ වා අනුපාදිසෙස"
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 46,
+  "src": "Jul 29",
+  "ref": "an-5-2-3-6 p.152",
+  "files": [
+   "an-5-2"
+  ],
+  "wrong": "pasasti",
+  "claim": "?",
+  "note": "",
+  "crops": [
+   "46.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "passati",
+    "match": "no",
+    "note": "email gave no correction; print passati",
+    "context": "kkhitena cittena anupaṭṭhitāya satiyā asaṃvutehi indriyehi. so tattha ⟦pasasti⟧ mātugāmaṃ dunnivatthaṃ vā duppārutaṃ vā. tassa taṃ mātugāmaṃ disvā du"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "an-5-2",
+    "pidx": 26,
+    "e": 1,
+    "printed": "passati",
+    "start": 240,
+    "end": 246,
+    "frm": "පසස්ති",
+    "to": "පස්සති",
+    "ctx": "ාය සතියා අසංවුතෙහි ඉන්ද්රියෙහි. සො තත්ථ ⟦පසස්ති⟧ මාතුගාමං දුන්නිවත්ථං වා දුප්පාරුතං වා. "
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 47,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.19.ab p.10",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "usukāro",
+  "claim": "usukārā",
+  "note": "",
+  "crops": [
+   "47.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "usukārā",
+    "match": "no",
+    "note": "v.19",
+    "context": "19. udakaṃ hi nayanti nettikā ⟦usukāro⟧ namayanti tejanaṃ\ndāruṃ namayanti tacchakā attānaṃ damayanti subbatā’"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 4,
+    "e": 9,
+    "printed": "usukārā",
+    "start": 28,
+    "end": 35,
+    "frm": "උසුකාරො",
+    "to": "උසුකාරා",
+    "ctx": "19. උදකං හි නයන්ති නෙත්තිකා ⟦උසුකාරො⟧ නමයන්ති තෙජනං\nදාරුං නමයන්ති තච්ඡකා අත්ත"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 48,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.32.ab p.16",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "jiramānena",
+  "claim": "jīramānena",
+  "note": "",
+  "crops": [
+   "48.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "jīramānena",
+    "match": "no",
+    "note": "v.32",
+    "context": "32. ajaraṃ ⟦jiramānena⟧ tappamānena nibbutiṃ\nnimmissaṃ paramaṃ santiṃ yogakkhemaṃ anuttara’nt"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 7,
+    "e": 6,
+    "printed": "jīramānena",
+    "start": 9,
+    "end": 17,
+    "frm": "ජිරමානෙන",
+    "to": "ජීරමානෙන",
+    "ctx": "32. අජරං ⟦ජිරමානෙන⟧ තප්පමානෙන නිබ්බුතිං\nනිම්මිස්සං පරමං සන්"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 49,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.37.ab p.18",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "vicaranto",
+  "claim": "vicarantā",
+  "note": "",
+  "crops": [
+   "49.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "vicarantā",
+    "match": "no",
+    "note": "v.37",
+    "context": "37. nānājanapadaṃ yanti ⟦vicaranto⟧ asaññatā\nsamādhiṃ ca virodhenti kiṃsu raṭṭhacariyā karissati\ntasmā vi"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 8,
+    "e": 1,
+    "printed": "vicarantā",
+    "start": 20,
+    "end": 28,
+    "frm": "විචරන්තො",
+    "to": "විචරන්තා",
+    "ctx": "37. නානාජනපදං යන්ති ⟦විචරන්තො⟧ අසඤ්ඤතා\nසමාධිං ච විරොධෙන්ති කිංසු රට්ඨච"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 50,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.37.cd p.18",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "virodhenti",
+  "claim": "virādhenti",
+  "note": "",
+  "crops": [
+   "50.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "virādhenti",
+    "match": "no",
+    "note": "v.37",
+    "context": "37. nānājanapadaṃ yanti vicaranto asaññatā\nsamādhiṃ ca ⟦virodhenti⟧ kiṃsu raṭṭhacariyā karissati\ntasmā vineyya sārambhaṃ jhāyeyya apurakk"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 8,
+    "e": 1,
+    "printed": "virādhenti",
+    "start": 46,
+    "end": 56,
+    "frm": "විරොධෙන්ති",
+    "to": "විරාධෙන්ති",
+    "ctx": "නාජනපදං යන්ති විචරන්තො අසඤ්ඤතා\nසමාධිං ච ⟦විරොධෙන්ති⟧ කිංසු රට්ඨචරියා කරිස්සති\nතස්මා විනෙය්ය "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 51,
+  "src": "Oct 19 Theragāthā",
+  "ref": "after 37 p.18",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "sahāyakā",
+  "claim": "sahāyako",
+  "note": "",
+  "crops": [
+   "51.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sahāyako",
+    "match": "no",
+    "note": "after v.37; the print also has āyasmato where the text has āyasmā",
+    "context": "itthaṃ sudaṃ āyasmā kumāputtattherassa ⟦sahāyakā⟧ thero gāthaṃ abhāsitthā’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 8,
+    "e": 2,
+    "printed": "sahāyako",
+    "start": 36,
+    "end": 42,
+    "frm": "සහායකා",
+    "to": "සහායකො",
+    "ctx": "ඉත්ථං සුදං ආයස්මා කුමාපුත්තත්ථෙරස්ස ⟦සහායකා⟧ ථෙරො ගාථං අභාසිත්ථා’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 52,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.69.cd p.30",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "sabbaññutaññaṇavarena",
+  "claim": "sabbaññūtaññāṇavarena",
+  "note": "",
+  "crops": [
+   "52.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sabbaññutaññāṇavarena",
+    "match": "no",
+    "note": "v.69; ññā moderately sure; print has short u in ññu (email: ññū)",
+    "context": "69. sutvāna dhammaṃ mahato mahārasaṃ\n⟦sabbaññutaññaṇavarena⟧ desitaṃ\nmaggaṃ papajjiṃ amatassa pattiyā\nso yogakkhemassa pathassa ko"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 14,
+    "e": 13,
+    "printed": "sabbaññutaññāṇavarena",
+    "start": 30,
+    "end": 47,
+    "frm": "සබ්බඤ්ඤුතඤ්ඤණවරෙන",
+    "to": "සබ්බඤ්ඤුතඤ්ඤාණවරෙන",
+    "ctx": "69. සුත්වාන ධම්මං මහතො මහාරසං\n⟦සබ්බඤ්ඤුතඤ්ඤණවරෙන⟧ දෙසිතං\nමග්ගං පපජ්ජිං අමතස්ස පත්තියා\nසො "
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 53,
+  "src": "Oct 19 Theragāthā",
+  "ref": "after 78 p.34",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "meṇaḍasiro",
+  "claim": "meṇḍasiro",
+  "note": "",
+  "crops": [
+   "53.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "meṇḍasiro",
+    "match": "no",
+    "note": "",
+    "context": "itthaṃ sudaṃ āyasmā ⟦meṇaḍasiro⟧ thero gāthaṃ abhāsitthā’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 16,
+    "e": 6,
+    "printed": "meṇḍasiro",
+    "start": 18,
+    "end": 26,
+    "frm": "මෙණඩසිරො",
+    "to": "මෙණ්ඩසිරො",
+    "ctx": "ඉත්ථං සුදං ආයස්මා ⟦මෙණඩසිරො⟧ ථෙරො ගාථං අභාසිත්ථා’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 54,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.105.ab p.44",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "Ukkaṇaṭhitopi",
+  "claim": "Ukkaṇṭhitopi",
+  "note": "",
+  "crops": [
+   "54.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ukkaṇṭhitopi",
+    "match": "no",
+    "note": "v.105",
+    "context": "105. ⟦ukkaṇaṭhitopi⟧ na vase ramamānopi pakkame,\nnatvevānatthasaṃhitaṃ vase vāsaṃ vicakkha"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 21,
+    "e": 18,
+    "printed": "ukkaṇṭhitopi",
+    "start": 5,
+    "end": 16,
+    "frm": "උක්කණඨිතොපි",
+    "to": "උක්කණ්ඨිතොපි",
+    "ctx": "105. ⟦උක්කණඨිතොපි⟧ න වසෙ රමමානොපි පක්කමෙ,\nනත්වෙවානත්ථසංහිත"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 55,
+  "src": "Oct 19 Theragāthā",
+  "ref": "after 122 p.52",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "attaro",
+  "claim": "uttaro",
+  "note": "",
+  "crops": [
+   "55.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "uttaro",
+    "match": "no",
+    "note": "",
+    "context": "itthaṃ sudaṃ āyasmā ⟦attaro⟧ thero gāthāyo abhāsitthā’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 25,
+    "e": 5,
+    "printed": "uttaro",
+    "start": 18,
+    "end": 24,
+    "frm": "අත්තරො",
+    "to": "උත්තරො",
+    "ctx": "ඉත්ථං සුදං ආයස්මා ⟦අත්තරො⟧ ථෙරො ගාථායො අභාසිත්ථා’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 56,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.125.cd p.52",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "ghaṭṭayento",
+  "claim": "ghaṭṭayanto",
+  "note": "",
+  "crops": [
+   "56.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ghaṭṭayanto",
+    "match": "no",
+    "note": "v.125",
+    "context": "125. makkaṭo pañcadvārāyaṃ kuṭikāyaṃ pasakkiya,\ndvārena anupariyeti ⟦ghaṭṭayento⟧ muhuṃ muhuṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 25,
+    "e": 13,
+    "printed": "ghaṭṭayanto",
+    "start": 62,
+    "end": 72,
+    "frm": "ඝට්ටයෙන්තො",
+    "to": "ඝට්ටයන්තො",
+    "ctx": "යං කුටිකායං පසක්කිය,\nද්වාරෙන අනුපරියෙති ⟦ඝට්ටයෙන්තො⟧ මුහුං මුහුං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 57,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.137.ab p.56",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "itthisu",
+  "claim": "itthīsu",
+  "note": "",
+  "crops": [
+   "57.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "itthīsu",
+    "match": "no",
+    "note": "v.137; ī probable",
+    "context": "137. sukhaṃ supanti munayo ye ⟦itthisu⟧ na bajjhare,\nsadā ve rakkhitabbāsu yāsu saccaṃ sudullabhaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 27,
+    "e": 6,
+    "printed": "itthīsu",
+    "start": 27,
+    "end": 34,
+    "frm": "ඉත්ථිසු",
+    "to": "ඉත්ථීසු",
+    "ctx": "137. සුඛං සුපන්ති මුනයො යෙ ⟦ඉත්ථිසු⟧ න බජ්ඣරෙ,\nසදා වෙ රක්ඛිතබ්බාසු යාසු සච්ච"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 58,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.140.cd p.56",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "yasumiṃ",
+  "claim": "yasmiṃ",
+  "note": "",
+  "crops": [
+   "58.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "yasmiṃ",
+    "match": "no",
+    "note": "v.140",
+    "context": "140. na brāhmaṇo bahivaṇṇo anto vaṇṇo hi brāhmaṇo,\n⟦yasumiṃ⟧ pāpāni kammāni sa ve kaṇho sujampatī’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 27,
+    "e": 12,
+    "printed": "yasmiṃ",
+    "start": 52,
+    "end": 58,
+    "frm": "යසුමිං",
+    "to": "යස්මිං",
+    "ctx": "්මණො බහිවණ්ණො අන්තො වණ්ණො හි බ්රාහ්මණො,\n⟦යසුමිං⟧ පාපානි කම්මානි ස වෙ කණ්හො සුජම්පතී’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 59,
+  "src": "Oct 19 Theragāthā",
+  "ref": "after 140 p.56",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "vallito",
+  "claim": "valliyo",
+  "note": "",
+  "crops": [
+   "59.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "valliyo",
+    "match": "no",
+    "note": "uddāna after v.140",
+    "context": "uttaro ceva piṇḍolo ⟦vallito⟧ tīriyo isi,\najino ca melajino rādho surādho gotamo,\nvasabhena ime hon"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 27,
+    "e": 17,
+    "printed": "valliyo",
+    "start": 20,
+    "end": 27,
+    "frm": "වල්ලිතො",
+    "to": "වල්ලියො",
+    "ctx": "උත්තරො චෙව පිණ්ඩොලො ⟦වල්ලිතො⟧ තීරියො ඉසි,\nඅජිනො ච මෙලජිනො රාධො සුරාධො"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 60,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.145.cd p.58",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "ayu",
+  "claim": "āyu",
+  "note": "",
+  "crops": [
+   "60.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "āyu",
+    "match": "no",
+    "note": "v.145",
+    "context": "145. accayanti ahorattā jīvitaṃ uparujjhati,\n⟦ayu⟧ khīyati maccānaṃ kunnadīnaṃ va odakaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 28,
+    "e": 12,
+    "printed": "āyu",
+    "start": 42,
+    "end": 45,
+    "frm": "අයු",
+    "to": "ආයු",
+    "ctx": "5. අච්චයන්ති අහොරත්තා ජීවිතං උපරුජ්ඣති,\n⟦අයු⟧ ඛීයති මච්චානං කුන්නදීනං ව ඔදකං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 61,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.148.cd p.58",
+  "files": [
+   "kn-thag",
+   "kn-thag-11"
+  ],
+  "wrong": "araddhaviriyehi",
+  "claim": "āraddhaviriyehi",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 62,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.164.cd p.64",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "chasabhassāni",
+  "claim": "chasahassāni",
+  "note": "",
+  "crops": [
+   "62.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "chasahassāni",
+    "match": "no",
+    "note": "v.164",
+    "context": "sakaṇḍo{4} satabheṇḍu{5} dhajālū haritāmayo,\nanaccuṃ tattha gandhabbā ⟦chasabhassāni⟧ sattadhā’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 31,
+    "e": 8,
+    "printed": "chasahassāni",
+    "start": 69,
+    "end": 78,
+    "frm": "ඡසභස්සානි",
+    "to": "ඡසහස්සානි",
+    "ctx": "} ධජාලූ හරිතාමයො,\nඅනච්චුං තත්ථ ගන්ධබ්බා ⟦ඡසභස්සානි⟧ සත්තධා’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 63,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.169.cd p.66",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "adāsamādāya",
+  "claim": "ādāsamādāya",
+  "note": "",
+  "crops": [
+   "63.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ādāsamādāya",
+    "match": "no",
+    "note": "v.169",
+    "context": "169. kese me olikhissa’nti kappako upasaṅkami,\ntato ⟦adāsamādāya⟧ sarīraṃ paccavekkhisaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 32,
+    "e": 1,
+    "printed": "ādāsamādāya",
+    "start": 48,
+    "end": 57,
+    "frm": "අදාසමාදාය",
+    "to": "ආදාසමාදාය",
+    "ctx": "ෙ මෙ ඔලිඛිස්ස’න්ති කප්පකො උපසඞ්කමි,\nතතො ⟦අදාසමාදාය⟧ සරීරං පච්චවෙක්ඛිසං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 64,
+  "src": "Oct 19 Theragāthā",
+  "ref": "after 200 p.74",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "isidanno",
+  "claim": "isidinno",
+  "note": "",
+  "crops": [
+   "64.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "isidinno",
+    "match": "no",
+    "note": "uddāna after v.200",
+    "context": "migasiro sīvako ca upavāno ca paṇḍito\n⟦isidanno⟧ ca kaccāno khitako ca mahāvasi\nselissariyo nisabho ca usabho kappaṭak"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 36,
+    "e": 12,
+    "printed": "isidinno",
+    "start": 33,
+    "end": 41,
+    "frm": "ඉසිදන්නො",
+    "to": "ඉසිදින්නො",
+    "ctx": "මිගසිරො සීවකො ච උපවානො ච පණ්ඩිතො\n⟦ඉසිදන්නො⟧ ච කච්චානො ඛිතකො ච මහාවසි\nසෙලිස්සරියො නි"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 65,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.212.gh p.78",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "phusāmi",
+  "claim": "phusāhi",
+  "note": "",
+  "crops": [
+   "65.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "phusāmi",
+    "match": "yes",
+    "note": "v.212",
+    "context": "\nsutikkhamo{3} sādhu subuddhasāsane,\nsusukkasukkaṃ nipuṇaṃ sududdasaṃ\n⟦phusāmi⟧ taṃ uttamamaccutaṃ padanti."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has phusāmi, as the text does (the email suggests phusāhi)."
+ },
+ {
+  "id": 66,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.221.cd p.82",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "setthiyo",
+  "claim": "sotthiyo",
+  "note": "",
+  "crops": [
+   "66.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sotthiyo",
+    "match": "no",
+    "note": "v.221",
+    "context": "ahmabandhu pure āsiṃ idāni khomhi brāhmaṇo,\ntevijjo nahātako{1} camhi ⟦setthiyo⟧ camhi vedagū’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 40,
+    "e": 4,
+    "printed": "sotthiyo",
+    "start": 76,
+    "end": 84,
+    "frm": "සෙත්ථියො",
+    "to": "සොත්ථියො",
+    "ctx": "්හි බ්රාහ්මණො,\nතෙවිජ්ජො නහාතකො{1} චම්හි ⟦සෙත්ථියො⟧ චම්හි වෙදගූ’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 67,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.242.cd p.86",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "mayuhaṃ",
+  "claim": "mayhaṃ",
+  "note": "",
+  "crops": [
+   "67.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "mayhaṃ",
+    "match": "no",
+    "note": "v.242",
+    "context": "242. te abbhatītā kālaṃkatā pattā te tividhaṃ sukhaṃ,\nbhātaro ⟦mayuhaṃ⟧ mātā ca modanti kāmakāmino’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 42,
+    "e": 9,
+    "printed": "mayhaṃ",
+    "start": 53,
+    "end": 58,
+    "frm": "මයුහං",
+    "to": "මය්හං",
+    "ctx": "ීතා කාලංකතා පත්තා තෙ තිවිධං සුඛං,\nභාතරො ⟦මයුහං⟧ මාතා ච මොදන්ති කාමකාමිනො’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 68,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.245.cd p.86",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "kolāhālaṃ",
+  "claim": "kolāhalaṃ",
+  "note": "",
+  "crops": [
+   "68.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kolāhalaṃ",
+    "match": "no",
+    "note": "v.245",
+    "context": ". yathā brahmā tathā eko yathā devo tathā duve,\nyathā gāmo tathā tayo ⟦kolāhālaṃ⟧ tatuttarinti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 42,
+    "e": 15,
+    "printed": "kolāhalaṃ",
+    "start": 61,
+    "end": 69,
+    "frm": "කොලාහාලං",
+    "to": "කොලාහලං",
+    "ctx": "එකො යථා දෙවො තථා දුවෙ,\nයථා ගාමො තථා තයො ⟦කොලාහාලං⟧ තතුත්තරින්ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 69,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.247.cd p.88",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "virajjaniti",
+  "claim": "virajjanti",
+  "note": "",
+  "crops": [
+   "69.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "virajjanti",
+    "match": "no",
+    "note": "v.247",
+    "context": "247. aniccā hi calā saddhā evaṃ diṭṭhā hi sā mayā,\nrajjantipi ⟦virajjaniti⟧ tattha kiṃ jiyyate muni."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 43,
+    "e": 2,
+    "printed": "virajjanti",
+    "start": 59,
+    "end": 69,
+    "frm": "විරජ්ජනිති",
+    "to": "විරජ්ජන්ති",
+    "ctx": " සද්ධා එවං දිට්ඨා හි සා මයා,\nරජ්ජන්තිපි ⟦විරජ්ජනිති⟧ තත්ථ කිං ජිය්යතෙ මුනි."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 70,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.272.ab p.94",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "punapāruyuha",
+  "claim": "punapāruyha",
+  "note": "",
+  "crops": [
+   "70.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "punapāruyha",
+    "match": "no",
+    "note": "v.272",
+    "context": "272. gattāni parimajjitvā ⟦punapāruyuha⟧ caṅkamaṃ,\ncaṅkame caṅkamiṃ sohaṃ ajjhattaṃ susamāhito."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 46,
+    "e": 10,
+    "printed": "punapāruyha",
+    "start": 26,
+    "end": 36,
+    "frm": "පුනපාරුයුහ",
+    "to": "පුනපාරුය්හ",
+    "ctx": "272. ගත්තානි පරිමජ්ජිත්වා ⟦පුනපාරුයුහ⟧ චඞ්කමං,\nචඞ්කමෙ චඞ්කමිං සොහං අජ්ඣත්තං සු"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 71,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.303.ab p.100",
+  "files": [
+   "kn-thag",
+   "kn-thag-11"
+  ],
+  "wrong": "rakikhati",
+  "claim": "rakkhati",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 72,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.306.ef p.100",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "niñcanaṃ",
+  "claim": "kiñcanaṃ",
+  "note": "",
+  "crops": [
+   "72.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kiñcanaṃ",
+    "match": "no",
+    "note": "v.306",
+    "context": "vipphoṭito gaṇḍamūlo{1}\ntaṇhājālo samūhato,\nso khīṇasaṃsāro na catthi ⟦niñcanaṃ⟧\ncando yathā dosinā puṇṇamāsiyāti.{2}"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 49,
+    "e": 4,
+    "printed": "kiñcanaṃ",
+    "start": 67,
+    "end": 74,
+    "frm": "නිඤ්චනං",
+    "to": "කිඤ්චනං",
+    "ctx": "\nතණ්හාජාලො සමූහතො,\nසො ඛීණසංසාරො න චත්ථි ⟦නිඤ්චනං⟧\nචන්දො යථා දොසිනා පුණ්ණමාසියාති.{2}"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 73,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.333.cd p.106",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "asavā",
+  "claim": "āsavā",
+  "note": "",
+  "crops": [
+   "73.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "āsavā",
+    "match": "no",
+    "note": "v.333",
+    "context": "333. appamattassa me sikkhā sussutā tava sāsane,\nsabbe me ⟦asavā⟧ khīṇā natthi dāni punabbhavo."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 52,
+    "e": 12,
+    "printed": "āsavā",
+    "start": 55,
+    "end": 59,
+    "frm": "අසවා",
+    "to": "ආසවා",
+    "ctx": "ස මෙ සික්ඛා සුස්සුතා තව සාසනෙ,\nසබ්බෙ මෙ ⟦අසවා⟧ ඛීණා නත්ථි දානි පුනබ්භවො."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 74,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.389.cd p.120",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "arakā",
+  "claim": "ārakā",
+  "note": "",
+  "crops": [
+   "74.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ārakā",
+    "match": "no",
+    "note": "v.389",
+    "context": "389. yassa sabrahmacārīsu gāravo nūpalabbhati,\n⟦arakā⟧ hoti nibbānā, dhammarājassa sāsane."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 59,
+    "e": 3,
+    "printed": "ārakā",
+    "start": 41,
+    "end": 45,
+    "frm": "අරකා",
+    "to": "ආරකා",
+    "ctx": "89. යස්ස සබ්රහ්මචාරීසු ගාරවො නූපලබ්භති,\n⟦අරකා⟧ හොති නිබ්බානා, ධම්මරාජස්ස සාසනෙ."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 75,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.416.ij p.124",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "vītarāso",
+  "claim": "vītarāgo",
+  "note": "",
+  "crops": [
+   "75.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "vītarāgo",
+    "match": "no",
+    "note": "v.416",
+    "context": "a,\nevampi tuvaṃ anādiyāno\nmāraṃ indasagotta niddhunāhi,\nso vedayitāsu ⟦vītarāso⟧\nkālaṃ kaṅkha idheva sītibhūto’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 61,
+    "e": 6,
+    "printed": "vītarāgo",
+    "start": 111,
+    "end": 118,
+    "frm": "වීතරාසො",
+    "to": "වීතරාගො",
+    "ctx": "ාරං ඉන්දසගොත්ත නිද්ධුනාහි,\nසො වෙදයිතාසු ⟦වීතරාසො⟧\nකාලං කඞ්ඛ ඉධෙව සීතිභූතො’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 76,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.444.ab p.128",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "Ubhikkaṃ",
+  "claim": "Ubhinnaṃ",
+  "note": "",
+  "crops": [
+   "76.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ubhinnaṃ",
+    "match": "no",
+    "note": "v.444",
+    "context": "444. ⟦ubhikkaṃ⟧ tikicchantaṃ taṃ attano ca parassa ca,\njanā maññanti bāloti ye dhamma"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 63,
+    "e": 18,
+    "printed": "ubhinnaṃ",
+    "start": 5,
+    "end": 12,
+    "frm": "උභික්කං",
+    "to": "උභින්නං",
+    "ctx": "444. ⟦උභික්කං⟧ තිකිච්ඡන්තං තං අත්තනො ච පරස්ස ච,\nජනා මඤ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 77,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.456.cd p.132",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "anacinanti",
+  "claim": "ācinanti",
+  "note": "",
+  "crops": [
+   "77.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ācinanti",
+    "match": "no",
+    "note": "v.456",
+    "context": "56. ye etā upasevanti rattacittā puthujjanā,\nvaḍḍhenti kaṭasiṃ ghoraṃ ⟦anacinanti⟧ punabbhavaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 65,
+    "e": 4,
+    "printed": "ācinanti",
+    "start": 65,
+    "end": 74,
+    "frm": "අනචිනන්ති",
+    "to": "ආචිනන්ති",
+    "ctx": "තචිත්තා පුථුජ්ජනා,\nවඩ්ඪෙන්ති කටසිං ඝොරං ⟦අනචිනන්ති⟧ පුනබ්භවං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 78,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.491.cd p.140",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "denito",
+  "claim": "desito",
+  "note": "",
+  "crops": [
+   "78.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "desito",
+    "match": "no",
+    "note": "v.491",
+    "context": "491. vītataṇhā anādānā satta buddhā khayogadhā,\nyehayaṃ ⟦denito⟧ dhammo dhammabhūtehi tādihi."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 69,
+    "e": 0,
+    "printed": "desito",
+    "start": 48,
+    "end": 54,
+    "frm": "දෙනිතො",
+    "to": "දෙසිතො",
+    "ctx": "තණ්හා අනාදානා සත්ත බුද්ධා ඛයොගධා,\nයෙහයං ⟦දෙනිතො⟧ ධම්මො ධම්මභූතෙහි තාදිහි."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 79,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.526.ab p.150",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "valakhilasokanāsano",
+  "claim": "malakhilasokanāsano",
+  "note": "",
+  "crops": [
+   "79.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "malakhilasokanāsano",
+    "match": "no",
+    "note": "v.526",
+    "context": "526. yadā sukhī ⟦valakhilasokanāsano⟧\nniraggaḷo nibbanathe visallo,\nsabbāsave byantikato’va jhāyati\ntato ra"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 74,
+    "e": 1,
+    "printed": "malakhilasokanāsano",
+    "start": 14,
+    "end": 27,
+    "frm": "වලඛිලසොකනාසනො",
+    "to": "මලඛිලසොකනාසනො",
+    "ctx": "526. යදා සුඛී ⟦වලඛිලසොකනාසනො⟧\nනිරග්ගළො නිබ්බනථෙ විසල්ලො,\nසබ්බාසවෙ බ්ය"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 80,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.526.cd p.150",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "nibbanathe",
+  "claim": "nibbanatho",
+  "note": "",
+  "crops": [
+   "80.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "nibbanatho",
+    "match": "no",
+    "note": "v.526",
+    "context": "526. yadā sukhī valakhilasokanāsano\nniraggaḷo ⟦nibbanathe⟧ visallo,\nsabbāsave byantikato’va jhāyati\ntato ratiṃ paramataraṃ na vi"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 74,
+    "e": 1,
+    "printed": "nibbanatho",
+    "start": 37,
+    "end": 45,
+    "frm": "නිබ්බනථෙ",
+    "to": "නිබ්බනථො",
+    "ctx": "526. යදා සුඛී වලඛිලසොකනාසනො\nනිරග්ගළො ⟦නිබ්බනථෙ⟧ විසල්ලො,\nසබ්බාසවෙ බ්යන්තිකතො’ව ඣායති\nතත"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 81,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.529.ef p.152",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "koliyā",
+  "claim": "koḷiyā",
+  "note": "",
+  "crops": [
+   "81.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "koḷiyā",
+    "match": "no",
+    "note": "v.529; likely ළ, confirm on crop",
+    "context": "ītaṃ na panātiuṇhaṃ\nsukhā utu addhaniyā bhadante,\npassantu taṃ sākiyā ⟦koliyā⟧ ca\npacchāmukhaṃ rohiṇiṃ tārayantaṃ.{3}"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 75,
+    "e": 4,
+    "printed": "koḷiyā",
+    "start": 74,
+    "end": 80,
+    "frm": "කොලියා",
+    "to": "කොළියා",
+    "ctx": "උතු අද්ධනියා භදන්තෙ,\nපස්සන්තු තං සාකියා ⟦කොලියා⟧ ච\nපච්ඡාමුඛං රොහිණිං තාරයන්තං.{3}"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 82,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.533.cd p.152",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "yasumiṃ",
+  "claim": "yasmiṃ",
+  "note": "",
+  "crops": [
+   "82.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "yasmiṃ",
+    "match": "no",
+    "note": "v.533",
+    "context": "533. vīro have sattayugaṃ puneti\n⟦yasumiṃ⟧ kule jāyati bhūripañño,\nmaññāmahaṃ sakkati devadevo\ntayā hi{5} jāto{6"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 75,
+    "e": 8,
+    "printed": "yasmiṃ",
+    "start": 30,
+    "end": 36,
+    "frm": "යසුමිං",
+    "to": "යස්මිං",
+    "ctx": "533. වීරො හවෙ සත්තයුගං පුනෙති\n⟦යසුමිං⟧ කුලෙ ජායති භූරිපඤ්ඤො,\nමඤ්ඤාමහං සක්කති ද"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 83,
+  "src": "Oct 19 Theragāthā",
+  "ref": "after 556 p.156",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "mahākappiko",
+  "claim": "mahākappino",
+  "note": "",
+  "crops": [
+   "83.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "mahākappino",
+    "match": "no",
+    "note": "colophon after v.556",
+    "context": "itthaṃ sudaṃ āyasmā ⟦mahākappiko⟧ thero gāthāyo abhāsitthā’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 77,
+    "e": 7,
+    "printed": "mahākappino",
+    "start": 18,
+    "end": 28,
+    "frm": "මහාකප්පිකො",
+    "to": "මහාකප්පිනො",
+    "ctx": "ඉත්ථං සුදං ආයස්මා ⟦මහාකප්පිකො⟧ ථෙරො ගාථායො අභාසිත්ථා’ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 84,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.575.cd p.158",
+  "files": [
+   "kn-thag",
+   "kn-thag-11"
+  ],
+  "wrong": "gheraṃ",
+  "claim": "ghoraṃ",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 85,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.582.cd p.160",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "saṅghavajjhamhi",
+  "claim": "saṅghamajjhamhi",
+  "note": "",
+  "crops": [
+   "85.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "saṅghamajjhamhi",
+    "match": "no",
+    "note": "v.582",
+    "context": "82. yathā jaḷo’va mūgo’va attānaṃ dassaye tathā,\nnātivelaṃ pabhāseyya ⟦saṅghavajjhamhi⟧ paṇḍito."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag",
+    "pidx": 79,
+    "e": 6,
+    "printed": "saṅghamajjhamhi",
+    "start": 60,
+    "end": 72,
+    "frm": "සඞ්ඝවජ්ඣම්හි",
+    "to": "සඞ්ඝමජ්ඣම්හි",
+    "ctx": "ව අත්තානං දස්සයෙ තථා,\nනාතිවෙලං පභාසෙය්ය ⟦සඞ්ඝවජ්ඣම්හි⟧ පණ්ඩිතො."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 86,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.591.ab p.162",
+  "files": [
+   "kn-thag"
+  ],
+  "wrong": "pasādanīyaṃ",
+  "claim": "pasādaniyaṃ",
+  "note": "",
+  "crops": [
+   "86.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "?",
+    "match": "unclear",
+    "note": "v.591; pasādaniyaṃ or pasādanīyaṃ, looks short",
+    "context": "591. cārittaṃ atha vārittaṃ iriyāpathiyaṃ ⟦pasādanīyaṃ⟧,\nadhicitte ca āyogo etaṃ samaṇassa patirūpaṃ."
+   }
+  ],
+  "cat": "review",
+  "reason": "The vowel is unclear in print (looks short: pasādaniyaṃ, the email's reading); the text has pasādanīyaṃ."
+ },
+ {
+  "id": 87,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.620.cd p.168",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "ahosi",
+  "claim": "ahosiṃ",
+  "note": "",
+  "crops": [
+   "87.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ahosiṃ",
+    "match": "no",
+    "note": "v.620",
+    "context": "620. nīce kulamhi jāto’haṃ daḷiddo appabhojano,\nhīnakammaṃ mamaṃ āsi ⟦ahosi⟧ pupphachaḍḍako."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 2,
+    "e": 1,
+    "printed": "ahosiṃ",
+    "start": 62,
+    "end": 67,
+    "frm": "අහොසි",
+    "to": "අහොසිං",
+    "ctx": "’හං දළිද්දො අප්පභොජනො,\nහීනකම්මං මමං ආසි ⟦අහොසි⟧ පුප්ඵඡඩ්ඩකො."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 88,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.627.ef p.168",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "tamekhandhaṃ",
+  "claim": "tamokhandhaṃ",
+  "note": "",
+  "crops": [
+   "88.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tamokhandhaṃ",
+    "match": "no",
+    "note": "v.627",
+    "context": "iyā majjhimaṃ yāmaṃ dibbacakkhuṃ visodhayiṃ,{2}\nrattiyā pacchime yāme ⟦tamekhandhaṃ⟧ padālayiṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 2,
+    "e": 8,
+    "printed": "tamokhandhaṃ",
+    "start": 110,
+    "end": 118,
+    "frm": "තමෙඛන්ධං",
+    "to": "තමොඛන්ධං",
+    "ctx": "ක්ඛුං විසොධයිං,{2}\nරත්තියා පච්ඡිමෙ යාමෙ ⟦තමෙඛන්ධං⟧ පදාලයිං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 89,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.716.ab p.186",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "saṅkharasantatiṃ",
+  "claim": "saṅkhārasantatiṃ",
+  "note": "",
+  "crops": [
+   "89.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "saṅkhārasantatiṃ",
+    "match": "no",
+    "note": "v.716",
+    "context": "716. suddhaṃ dhammasamuppādaṃ suddhaṃ ⟦saṅkharasantatiṃ⟧,\npassantassa yathābhūtaṃ na bhayaṃ hoti gāmaṇi."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 11,
+    "e": 13,
+    "printed": "saṅkhārasantatiṃ",
+    "start": 33,
+    "end": 45,
+    "frm": "සඞ්ඛරසන්තතිං",
+    "to": "සඞ්ඛාරසන්තතිං",
+    "ctx": "716. සුද්ධං ධම්මසමුප්පාදං සුද්ධං ⟦සඞ්ඛරසන්තතිං⟧,\nපස්සන්තස්ස යථාභූතං න භයං හොති ගාමණි."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 90,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.727.cd p.188",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "kiccakirissa",
+  "claim": "kiccakārissa",
+  "note": "",
+  "crops": [
+   "90.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kiccakārissa",
+    "match": "no",
+    "note": "v.727",
+    "context": "727. kimānupubbaṃ puriso kiṃ vataṃ{3} kiṃ samācaraṃ,\nattano ⟦kiccakirissa⟧ na ca kiñci viheṭhaye."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 12,
+    "e": 12,
+    "printed": "kiccakārissa",
+    "start": 55,
+    "end": 67,
+    "frm": "කිච්චකිරිස්ස",
+    "to": "කිච්චකාරිස්ස",
+    "ctx": "බං පුරිසො කිං වතං{3} කිං සමාචරං,\nඅත්තනො ⟦කිච්චකිරිස්ස⟧ න ච කිඤ්චි විහෙඨයෙ."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 91,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.735.cd p.190",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "sabbahetehi",
+  "claim": "sabbehetehi",
+  "note": "",
+  "crops": [
+   "91.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sabbehetehi",
+    "match": "no",
+    "note": "v.735",
+    "context": "manaṃ cetehi dhammehi yo na sakkoti rakkhituṃ,\ntato naṃ dukkhamanveti ⟦sabbahetehi⟧ pañcahi."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 13,
+    "e": 4,
+    "printed": "sabbehetehi",
+    "start": 67,
+    "end": 77,
+    "frm": "සබ්බහෙතෙහි",
+    "to": "සබ්බෙහෙතෙහි",
+    "ctx": "න සක්කොති රක්ඛිතුං,\nතතො නං දුක්ඛමන්වෙති ⟦සබ්බහෙතෙහි⟧ පඤ්චහි."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 92,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.742.ab p.190",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "saññuntaṃ",
+  "claim": "saññuttaṃ",
+  "note": "",
+  "crops": [
+   "92.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "saññuttaṃ",
+    "match": "no",
+    "note": "v.742",
+    "context": "742. yaṃ ca atthena ⟦saññuntaṃ⟧ yā ca dhammagatā rati,\ntaṃ samādāya vattetha sā hi uttamā rati."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 13,
+    "e": 11,
+    "printed": "saññuttaṃ",
+    "start": 17,
+    "end": 26,
+    "frm": "සඤ්ඤුන්තං",
+    "to": "සඤ්ඤුත්තං",
+    "ctx": "742. යං ච අත්ථෙන ⟦සඤ්ඤුන්තං⟧ යා ච ධම්මගතා රති,\nතං සමාදාය වත්තෙථ සා හ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 93,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.842.cd p.208",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "sucīmaṃsūpasecano",
+  "claim": "sucimaṃsūpasecano",
+  "note": "",
+  "crops": [
+   "93.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sucimaṃsūpasecano",
+    "match": "no",
+    "note": "v.842",
+    "context": " yātaṃ me hatthigīvāya sukhumā vatthā padhāritā,\nsālīnaṃ odano bhutto ⟦sucīmaṃsūpasecano⟧."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 22,
+    "e": 1,
+    "printed": "sucimaṃsūpasecano",
+    "start": 65,
+    "end": 79,
+    "frm": "සුචීමංසූපසෙචනො",
+    "to": "සුචිමංසූපසෙචනො",
+    "ctx": "ුඛුමා වත්ථා පධාරිතා,\nසාලීනං ඔදනො භුත්තො ⟦සුචීමංසූපසෙචනො⟧."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 94,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.878.cd p.212",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "antomhi",
+  "claim": "dantomhi",
+  "note": "",
+  "crops": [
+   "94.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "dantomhi",
+    "match": "no",
+    "note": "v.878",
+    "context": "878. daṇḍeneke damayanti aṅkusehi kasāhi ca,\nadaṇḍena asatthena ahaṃ ⟦antomhi⟧ tādinā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 24,
+    "e": 6,
+    "printed": "dantomhi",
+    "start": 62,
+    "end": 71,
+    "frm": "අන්තොම්හි",
+    "to": "දන්තොම්හි",
+    "ctx": " අඞ්කුසෙහි කසාහි ච,\nඅදණ්ඩෙන අසත්ථෙන අහං ⟦අන්තොම්හි⟧ තාදිනා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 95,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.900.ab p.216",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "dhamma",
+  "claim": "dhammā",
+  "note": "",
+  "crops": [
+   "95.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "dhammā",
+    "match": "no",
+    "note": "v.900",
+    "context": "900. tassa ⟦dhamma⟧ ime honti kusalā bodhipakkhikā,\nanāsavo ca so hoti iti vuttaṃ mahesin"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 26,
+    "e": 2,
+    "printed": "dhammā",
+    "start": 10,
+    "end": 14,
+    "frm": "ධම්ම",
+    "to": "ධම්මා",
+    "ctx": "900. තස්ස ⟦ධම්ම⟧ ඉමෙ හොන්ති කුසලා බොධිපක්ඛිකා,\nඅනාසවො ච "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 96,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.907.cd p.216",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "samubaddhe",
+  "claim": "sambuddhe",
+  "note": "",
+  "crops": [
+   "96.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sambuddhe",
+    "match": "no",
+    "note": "v.907",
+    "context": "7. ete pacchimikā dāni munino phassapañcamā,\nnāññe dhammā bhavissanti ⟦samubaddhe⟧ parinibbute."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 26,
+    "e": 9,
+    "printed": "sambuddhe",
+    "start": 67,
+    "end": 75,
+    "frm": "සමුබද්ධෙ",
+    "to": "සම්බුද්ධෙ",
+    "ctx": "ිනො ඵස්සපඤ්චමා,\nනාඤ්ඤෙ ධම්මා භවිස්සන්ති ⟦සමුබද්ධෙ⟧ පරිනිබ්බුතෙ."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 97,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.949.ab p.224",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "bhavitatte",
+  "claim": "bhāvitatte",
+  "note": "",
+  "crops": [
+   "97.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "bhāvitatte",
+    "match": "no",
+    "note": "v.949",
+    "context": "949. pāsādike bahū disvā ⟦bhavitatte⟧ susaṃvute,\nisi paṇḍarassa gotto apucchi phussasavhayaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 30,
+    "e": 2,
+    "printed": "bhāvitatte",
+    "start": 25,
+    "end": 33,
+    "frm": "භවිතත්තෙ",
+    "to": "භාවිතත්තෙ",
+    "ctx": "949. පාසාදිකෙ බහූ දිස්වා ⟦භවිතත්තෙ⟧ සුසංවුතෙ,\nඉසි පණ්ඩරස්ස ගොත්තො අපුච්ඡි ඵ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 98,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.962.cd p.224",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "gāvantesu",
+  "claim": "gāmantesu",
+  "note": "",
+  "crops": [
+   "98.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "gāmantesu",
+    "match": "no",
+    "note": "v.962",
+    "context": "2. lābhakāmā bhavissanti kusītā hīnavīriyā,\nkicchantā vanapatthāni{7} ⟦gāvantesu⟧ vasissare."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 30,
+    "e": 15,
+    "printed": "gāmantesu",
+    "start": 65,
+    "end": 74,
+    "frm": "ගාවන්තෙසු",
+    "to": "ගාමන්තෙසු",
+    "ctx": "ුසීතා හීනවීරියා,\nකිච්ඡන්තා වනපත්ථානි{7} ⟦ගාවන්තෙසු⟧ වසිස්සරෙ."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 99,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.984.ab p.228",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "tīvaraṃ",
+  "claim": "cīvaraṃ",
+  "note": "",
+  "crops": [
+   "99.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "cīvaraṃ",
+    "match": "no",
+    "note": "v.984",
+    "context": "984. kappiyaṃ taṃ ce chādeti{5} ⟦tīvaraṃ⟧ idamatthitaṃ,\nalaṃ phāsuvihārāya pahitattassa bhikkhuno."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 32,
+    "e": 10,
+    "printed": "cīvaraṃ",
+    "start": 29,
+    "end": 34,
+    "frm": "තීවරං",
+    "to": "චීවරං",
+    "ctx": "984. කප්පියං තං චෙ ඡාදෙති{5} ⟦තීවරං⟧ ඉදමත්ථිතං,\nඅලං ඵාසුවිහාරාය පහිතත්තස්ස භ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 100,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.989.cd p.230",
+  "files": [
+   "kn-thag",
+   "kn-thag-11"
+  ],
+  "wrong": "yegakkhemaṃ",
+  "claim": "yogakkhemaṃ",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 101,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.996.cd p.230",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "ididhiyā",
+  "claim": "iddhiyā",
+  "note": "",
+  "crops": [
+   "101.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "iddhiyā",
+    "match": "no",
+    "note": "v.996",
+    "context": "996. neva pubbenivāsāya na’pi dibbassa cakkhuno,\ncetopariyāya ⟦ididhiyā⟧ cutiyā upapattiyā,\nsotadhātuvisuddhiyā paṇiya me na vijjati."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 33,
+    "e": 7,
+    "printed": "iddhiyā",
+    "start": 57,
+    "end": 64,
+    "frm": "ඉදිධියා",
+    "to": "ඉද්ධියා",
+    "ctx": "වාසාය න’පි දිබ්බස්ස චක්ඛුනො,\nචෙතොපරියාය ⟦ඉදිධියා⟧ චුතියා උපපත්තියා,\nසොතධාතුවිසුද්ධියා පණි"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 102,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1012.cd p.232",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "uparāya",
+  "claim": "upamāya",
+  "note": "",
+  "crops": [
+   "102.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "upamāya",
+    "match": "no",
+    "note": "v.1012",
+    "context": "1012. mahāsamuddo paṭhavī{6} pabbato anilo’pi ca,\n⟦uparāya⟧ na yujjanti satthu varavimuttiyā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 34,
+    "e": 10,
+    "printed": "upamāya",
+    "start": 44,
+    "end": 49,
+    "frm": "උපරාය",
+    "to": "උපමාය",
+    "ctx": ". මහාසමුද්දො පඨවී{6} පබ්බතො අනිලො’පි ච,\n⟦උපරාය⟧ න යුජ්ජන්ති සත්ථු වරවිමුත්තියා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 103,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1045.cd p.238",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "desasaññā",
+  "claim": "dosasaññā",
+  "note": "",
+  "crops": [
+   "103.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "desasaññā",
+    "match": "yes",
+    "note": "v.1045; no ා visible after ද at 700% zoom: the book seems to misprint dosasaññā",
+    "context": "1045. paṇṇavīsati vassāni sekhabhūtassa me sato,\nna ⟦desasaññā⟧ uppajji passa dhammasudhammataṃ."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print reads desasaññā, as the text does; it looks like a misprint for dosasaññā (the email's reading)."
+ },
+ {
+  "id": 104,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1075.ab p.244",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "genaṅgulamigāyutā",
+  "claim": "gonaṅgulamigāyutā",
+  "note": "",
+  "crops": [
+   "104.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "gonaṅgulamigāyutā",
+    "match": "no",
+    "note": "v.1075",
+    "context": "1075. acchodikā puthusilā ⟦genaṅgulamigāyutā⟧,\nambusevālasañchannā te selā ramayanti maṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 40,
+    "e": 8,
+    "printed": "gonaṅgulamigāyutā",
+    "start": 25,
+    "end": 41,
+    "frm": "ගෙනඞ්ගුලමිගායුතා",
+    "to": "ගොනඞ්ගුලමිගායුතා",
+    "ctx": "1075. අච්ඡොදිකා පුථුසිලා ⟦ගෙනඞ්ගුලමිගායුතා⟧,\nඅම්බුසෙවාලසඤ්ඡන්නා තෙ සෙලා රමයන්ති මං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 105,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1095.ab p.248",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "Satipaṭṭhanagīvo",
+  "claim": "Satipaṭṭhānagīvo",
+  "note": "",
+  "crops": [
+   "105.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "satipaṭṭhānagīvo",
+    "match": "no",
+    "note": "v.1095",
+    "context": "1095. ⟦satipaṭṭhanagīvo⟧ so saddhāhattho mahāmuni,\npaññāsīso mahāñāṇī sadā carati nibbuto’ti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 42,
+    "e": 1,
+    "printed": "satipaṭṭhānagīvo",
+    "start": 6,
+    "end": 18,
+    "frm": "සතිපට්ඨනගීවො",
+    "to": "සතිපට්ඨානගීවො",
+    "ctx": "1095. ⟦සතිපට්ඨනගීවො⟧ සො සද්ධාහත්ථො මහාමුනි,\nපඤ්ඤාසීසො මහාඤාණ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 106,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1129.gh p.256",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "idāki",
+  "claim": "idāni",
+  "note": "",
+  "crops": [
+   "106.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "idāni",
+    "match": "no",
+    "note": "v.1129",
+    "context": "ā\nmakkhappahānaṃ vūpasamo dukhassa{4}\nitissu maṃ citta tadā niyuñjasi\n⟦idāki⟧ tvaṃ gacchasi pubbaciṇṇaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 46,
+    "e": 3,
+    "printed": "idāni",
+    "start": 97,
+    "end": 102,
+    "frm": "ඉදාකි",
+    "to": "ඉදානි",
+    "ctx": "ුඛස්ස{4}\nඉතිස්සු මං චිත්ත තදා නියුඤ්ජසි\n⟦ඉදාකි⟧ ත්වං ගච්ඡසි පුබ්බචිණ්ණං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 107,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1147.ef p.260",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "disuvā",
+  "claim": "disvā",
+  "note": "",
+  "crops": [
+   "107.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "disvā",
+    "match": "no",
+    "note": "v.1147; no u in ස්ව; i-length on ද not certain",
+    "context": "1147. paññāya chetvā vipathānusārinaṃ\nyogena niggayha pathe nivesiya,\n⟦disuvā⟧ samudayaṃ vibhavaṃ ca sambhavaṃ\ndāyādako hehisi aggavādino."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 48,
+    "e": 2,
+    "printed": "disvā",
+    "start": 62,
+    "end": 68,
+    "frm": "දිසුවා",
+    "to": "දිස්වා",
+    "ctx": "පථානුසාරිනං\nයොගෙන නිග්ගය්හ පථෙ නිවෙසිය,\n⟦දිසුවා⟧ සමුදයං විභවං ච සම්භවං\nදායාදකො හෙහිසි අග"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 108,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1150.gh p.260",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "bhavābhanandī",
+  "claim": "bhavābhinandī",
+  "note": "",
+  "crops": [
+   "108.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "bhavābhinandī",
+    "match": "no",
+    "note": "v.1150",
+    "context": "tino\nnarā ca nārī ca anubhonti yaṃ sukhaṃ,\naviddasū māravasānuvattino\n⟦bhavābhanandī⟧ tava citta sāvakā’ti.{6}"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 48,
+    "e": 5,
+    "printed": "bhavābhinandī",
+    "start": 92,
+    "end": 101,
+    "frm": "භවාභනන්දී",
+    "to": "භවාභිනන්දී",
+    "ctx": "ොන්ති යං සුඛං,\nඅවිද්දසූ මාරවසානුවත්තිනො\n⟦භවාභනන්දී⟧ තව චිත්ත සාවකා’ති.{6}"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 109,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1213.ab p.270",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "aphassasi",
+  "claim": "aphassayi",
+  "note": "",
+  "crops": [
+   "109.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "aphassayi",
+    "match": "no",
+    "note": "v.1213",
+    "context": "1213. yo mahāneruno kūṭaṃ vimokkhena ⟦aphassasi⟧\nvanaṃ pubbavidehānaṃ ye ca bhūmisayā narā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 53,
+    "e": 13,
+    "printed": "aphassayi",
+    "start": 34,
+    "end": 41,
+    "frm": "අඵස්සසි",
+    "to": "අඵස්සයි",
+    "ctx": "1213. යො මහානෙරුනො කූටං විමොක්ඛෙන ⟦අඵස්සසි⟧\nවනං පුබ්බවිදෙහානං යෙ ච භූමිසයා නරා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 110,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1217.ab p.272",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "māpo",
+  "claim": "māro",
+  "note": "",
+  "crops": [
+   "110.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "māro",
+    "match": "no",
+    "note": "v.1217",
+    "context": "1217. apuññaṃ pasavī ⟦māpo⟧ āsajjana tathāgataṃ\nkinnu maññasi pāpima na me pāpaṃ vipaccati."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 54,
+    "e": 3,
+    "printed": "māro",
+    "start": 19,
+    "end": 23,
+    "frm": "මාපො",
+    "to": "මාරො",
+    "ctx": "1217. අපුඤ්ඤං පසවී ⟦මාපො⟧ ආසජ්ජන තථාගතං\nකින්නු මඤ්ඤසි පාපිම න මෙ "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 111,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1236.cd p.276",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "ḍayihittho",
+  "claim": "ḍayhittho",
+  "note": "",
+  "crops": [
+   "111.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ḍayhittho",
+    "match": "no",
+    "note": "v.1236",
+    "context": "6. saṅkhāre parato passa dukkhato mā ca attato\nnibbāpehi mahārāgaṃ mā ⟦ḍayihittho⟧ punappunaṃ.{*}"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 56,
+    "e": 7,
+    "printed": "ḍayhittho",
+    "start": 66,
+    "end": 75,
+    "frm": "ඩයිහිත්ථො",
+    "to": "ඩය්හිත්ථො",
+    "ctx": "ක්ඛතො මා ච අත්තතො\nනිබ්බාපෙහි මහාරාගං මා ⟦ඩයිහිත්ථො⟧ පුනප්පුනං.{*}"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 112,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1241.cd p.276",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "satto",
+  "claim": "santo",
+  "note": "",
+  "crops": [
+   "112.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "santo",
+    "match": "no",
+    "note": "v.1241",
+    "context": "accaṃ ve amatā vācā esa dhammo sanantano\nsacce atthe ca dhamme ca āhu ⟦satto⟧ patiṭṭhitā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 56,
+    "e": 12,
+    "printed": "santo",
+    "start": 68,
+    "end": 73,
+    "frm": "සත්තො",
+    "to": "සන්තො",
+    "ctx": "ධම්මො සනන්තනො\nසච්චෙ අත්ථෙ ච ධම්මෙ ච ආහු ⟦සත්තො⟧ පතිට්ඨිතා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 113,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1243.cd p.278",
+  "files": [
+   "kn-thag-11",
+   "kn-thag-11"
+  ],
+  "wrong": "bhikkhūnaṃ",
+  "claim": "bhikkhunaṃ",
+  "note": "",
+  "crops": [
+   "113.png",
+   "113-2.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "bhikkhunaṃ",
+    "match": "no",
+    "note": "v.1243 (the referenced verse)",
+    "context": "pañño medhāvī maggāmaggassa kovido\nsāriputto mahāpañño dhammaṃ deseti ⟦bhikkhūnaṃ⟧."
+   },
+   {
+    "occ": 2,
+    "printed": "bhikkhūnaṃ",
+    "match": "yes",
+    "note": "v.1250 (not referenced; correct as is)",
+    "context": "1250. parosahassaṃ ⟦bhikkhūnaṃ⟧ sugataṃ payirupāsati\ndesentaṃ virajaṃ dhammaṃ nibbānaṃ akutobhayaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 57,
+    "e": 0,
+    "printed": "bhikkhunaṃ",
+    "start": 78,
+    "end": 86,
+    "frm": "භික්ඛූනං",
+    "to": "භික්ඛුනං",
+    "ctx": "කොවිදො\nසාරිපුත්තො මහාපඤ්ඤො ධම්මං දෙසෙති ⟦භික්ඛූනං⟧."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 114,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1253.cd p.278",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "vaṅgīso",
+  "claim": "vaṅgiso",
+  "note": "",
+  "crops": [
+   "114.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "?",
+    "match": "unclear",
+    "note": "v.1253; vaṅgiso or vaṅgīso, looks short",
+    "context": "vāvihārā nikkhamma satthussanakamyatā\nsāvako te mahāvīra pāde vandati ⟦vaṅgīso⟧."
+   }
+  ],
+  "cat": "review",
+  "reason": "The vowel is unclear in print (looks short: vaṅgiso, the email's reading); the text has vaṅgīso."
+ },
+ {
+  "id": 115,
+  "src": "Oct 19 Theragāthā",
+  "ref": "v.1289.cd p.284",
+  "files": [
+   "kn-thag-11"
+  ],
+  "wrong": "vaccuno",
+  "claim": "maccuno",
+  "note": "",
+  "crops": [
+   "115.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "maccuno",
+    "match": "no",
+    "note": "v.1289",
+    "context": "1289. yathāvādī tathākārī ahu buddhassa sāvako\nacchecchi ⟦vaccuno⟧ jālaṃ tataṃ māyāvino daḷhaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thag-11",
+    "pidx": 60,
+    "e": 8,
+    "printed": "maccuno",
+    "start": 51,
+    "end": 58,
+    "frm": "වච්චුනො",
+    "to": "මච්චුනො",
+    "ctx": "දී තථාකාරී අහු බුද්ධස්ස සාවකො\nඅච්ඡෙච්ඡි ⟦වච්චුනො⟧ ජාලං තතං මායාවිනො දළ්හං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 116,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "after 20 p.341",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "abharūpanandaṃ",
+  "claim": "abhirūpanandaṃ",
+  "note": "",
+  "crops": [
+   "116.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "abhirūpanandaṃ",
+    "match": "no",
+    "note": "print clearly අභි",
+    "context": "itthaṃ sudaṃ bhagavā ⟦abharūpanandaṃ⟧ sikkhamānaṃ imāhi gāthāhi abhiṇhaṃ ovadatīti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 4,
+    "e": 4,
+    "printed": "abhirūpanandaṃ",
+    "start": 16,
+    "end": 26,
+    "frm": "අභරූපනන්දං",
+    "to": "අභිරූපනන්දං",
+    "ctx": "ඉත්ථං සුදං භගවා ⟦අභරූපනන්දං⟧ සික්ඛමානං ඉමාහි ගාථාහි අභිණ්හං ඔවදතීති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 117,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.26.ef p.343",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "acchikatā",
+  "claim": "sacchikatā",
+  "note": "",
+  "crops": [
+   "117.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sacchikatā",
+    "match": "no",
+    "note": "v.26",
+    "context": "virajjahaṃ,\nmā puna jātisaṃsāraṃ sandhāveyyaṃ punappunaṃ,\ntisso vijjā ⟦acchikatā⟧ kataṃ buddhassa sāsananti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 5,
+    "e": 2,
+    "printed": "sacchikatā",
+    "start": 102,
+    "end": 110,
+    "frm": "අච්ඡිකතා",
+    "to": "සච්ඡිකතා",
+    "ctx": "රං සන්ධාවෙය්යං පුනප්පුනං,\nතිස්සො විජ්ජා ⟦අච්ඡිකතා⟧ කතං බුද්ධස්ස සාසනන්ති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 118,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.36.ab p.345",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "dikkhadhammehi",
+  "claim": "dukkhadhammehi",
+  "note": "",
+  "crops": [
+   "118.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "dukkhadhammehi",
+    "match": "no",
+    "note": "v.36",
+    "context": "36. bahūhi ⟦dikkhadhammehi⟧ appamādaratāya me,\ntaṇhakkhayo anuppatto kataṃ buddhassa sāsananti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 6,
+    "e": 7,
+    "printed": "dukkhadhammehi",
+    "start": 10,
+    "end": 22,
+    "frm": "දික්ඛධම්මෙහි",
+    "to": "දුක්ඛධම්මෙහි",
+    "ctx": "36. බහූහි ⟦දික්ඛධම්මෙහි⟧ අප්පමාදරතාය මෙ,\nතණ්හක්ඛයො අනුප්පත්තො කත"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 119,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.71.cd p.355",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "ididhipi",
+  "claim": "iddhipi",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 120,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.71.cd p.355",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "āvakkhayo",
+  "claim": "āsavakkhayo",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 121,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.76.ab p.355",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "sibbā",
+  "claim": "dibbā",
+  "note": "",
+  "crops": [
+   "121.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "dibbā",
+    "match": "no",
+    "note": "v.76",
+    "context": "76. sabbe yogā samucchinnā ye ⟦sibbā⟧ ye ca mānusā,\nkhepetvā āsave sabbe sītibhūtāmhi nibbutāti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 11,
+    "e": 14,
+    "printed": "dibbā",
+    "start": 30,
+    "end": 36,
+    "frm": "සිබ්බා",
+    "to": "දිබ්බා",
+    "ctx": "76. සබ්බෙ යොගා සමුච්ඡින්නා යෙ ⟦සිබ්බා⟧ යෙ ච මානුසා,\nඛෙපෙත්වා ආසවෙ සබ්බෙ සීතිභූ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 122,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.80.ab p.357",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "ajjuṃ",
+  "claim": "rajjuṃ",
+  "note": "",
+  "crops": [
+   "122.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "rajjuṃ",
+    "match": "no",
+    "note": "v.80",
+    "context": "80. tato ⟦ajjuṃ⟧ gahetvāna pāvisiṃ vanamantaraṃ,\nvaraṃ me idha ubbandhaṃ yañca hīnaṃ p"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 12,
+    "e": 4,
+    "printed": "rajjuṃ",
+    "start": 8,
+    "end": 14,
+    "frm": "අජ්ජුං",
+    "to": "රජ්ජුං",
+    "ctx": "80. තතො ⟦අජ්ජුං⟧ ගහෙත්වාන පාවිසිං වනමන්තරං,\nවරං මෙ ඉධ උබ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 123,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.83.ab p.357",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "Yachā",
+  "claim": "Yathā",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 124,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.89.cd p.359",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "upākāsiṃ",
+  "claim": "upakāsiṃ",
+  "note": "",
+  "crops": [
+   "124.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "upakāsiṃ",
+    "match": "no",
+    "note": "v.89",
+    "context": "89. vibhūsāmaṇḍanaratā nahāpanucchāsanehi ca\n⟦upākāsiṃ⟧ imaṃ kāyaṃ kāmarāgena aṭṭitā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 13,
+    "e": 3,
+    "printed": "upakāsiṃ",
+    "start": 37,
+    "end": 45,
+    "frm": "උපාකාසිං",
+    "to": "උපකාසිං",
+    "ctx": "89. විභූසාමණ්ඩනරතා නහාපනුච්ඡාසනෙහි ච\n⟦උපාකාසිං⟧ ඉමං කායං කාමරාගෙන අට්ටිතා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 125,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.113.cd p.363",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "akusitā",
+  "claim": "akusītā",
+  "note": "",
+  "crops": [
+   "125.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "akusītā",
+    "match": "no",
+    "note": "v.113",
+    "context": "113. kimahaṃ sīlasampannā satthusāsanakārikā,\nnibbānaṃ nādhigacchāmi ⟦akusitā⟧ anuddhatā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 15,
+    "e": 10,
+    "printed": "akusītā",
+    "start": 61,
+    "end": 68,
+    "frm": "අකුසිතා",
+    "to": "අකුසීතා",
+    "ctx": "ා සත්ථුසාසනකාරිකා,\nනිබ්බානං නාධිගච්ඡාමි ⟦අකුසිතා⟧ අනුද්ධතා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 126,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.114.ab p.363",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "Pade",
+  "claim": "Pāde",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 127,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.114.cd p.363",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "padodakañca",
+  "claim": "pādodakañca",
+  "note": "",
+  "crops": [],
+  "cat": "done",
+  "reason": "The text already has the corrected form on this page."
+ },
+ {
+  "id": 128,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.133.cd p.367",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "pakiṇṇakesi",
+  "claim": "pakiṇṇakesī",
+  "note": "",
+  "crops": [
+   "128.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "pakiṇṇakesī",
+    "match": "no",
+    "note": "v.133",
+    "context": "133. puttasokenahaṃ aṭṭā khittacittā visaññinī,\nnaggā ⟦pakiṇṇakesi⟧ ca tena tena vicārihaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 17,
+    "e": 11,
+    "printed": "pakiṇṇakesī",
+    "start": 53,
+    "end": 63,
+    "frm": "පකිණ්ණකෙසි",
+    "to": "පකිණ්ණකෙසී",
+    "ctx": "ෙනහං අට්ටා ඛිත්තචිත්තා විසඤ්ඤිනී,\nනග්ගා ⟦පකිණ්ණකෙසි⟧ ච තෙන තෙන විචාරිහං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 129,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.138.ab p.367",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "etadantīkā",
+  "claim": "etadantikā",
+  "note": "",
+  "crops": [
+   "129.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "etadantīkā",
+    "match": "yes",
+    "note": "v.138; vowel looks like ī (moderately sure)",
+    "context": "138. sabbe sokā samucchinnā pahīnā ⟦etadantīkā⟧\npariññātā hi me vatthu yato sokānasambhavo."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has etadantīkā, as the text does (the email suggests etadantikā)."
+ },
+ {
+  "id": 130,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.139.cd p.369",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "turuyena",
+  "claim": "turiyena",
+  "note": "",
+  "crops": [
+   "130.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "turiyena",
+    "match": "no",
+    "note": "v.139",
+    "context": "139. daharā tvaṃ rūpavatī ahampi daharo yuvā,\npañcaṅgikena ⟦turuyena⟧ ehi kheme ramāmase."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 18,
+    "e": 1,
+    "printed": "turiyena",
+    "start": 52,
+    "end": 59,
+    "frm": "තුරුයෙන",
+    "to": "තුරියෙන",
+    "ctx": "වං රූපවතී අහම්පි දහරො යුවා,\nපඤ්චඞ්ගිකෙන ⟦තුරුයෙන⟧ එහි ඛෙමෙ රමාමසෙ."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 131,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.147.ab p.369",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "āgacchanti",
+  "claim": "āgacchantī",
+  "note": "",
+  "crops": [
+   "131.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "āgacchantī",
+    "match": "no",
+    "note": "v.147",
+    "context": "147. tattha ramitvā kīḷitvā ⟦āgacchanti⟧ sakaṃ gharaṃ\nvihāraṃ daṭṭhuṃ{4} pavisiṃ sākete añjanaṃ vanaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 18,
+    "e": 12,
+    "printed": "āgacchantī",
+    "start": 27,
+    "end": 36,
+    "frm": "ආගච්ඡන්ති",
+    "to": "ආගච්ඡන්තී",
+    "ctx": "147. තත්ථ රමිත්වා කීළිත්වා ⟦ආගච්ඡන්ති⟧ සකං ඝරං\nවිහාරං දට්ඨුං{4} පවිසිං සාකෙතෙ "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 132,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.158.cd p.371",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "nirodhe",
+  "claim": "nirodho",
+  "note": "",
+  "crops": [
+   "132.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "nirodho",
+    "match": "no",
+    "note": "v.158",
+    "context": "abbadukkhaṃ pariññātaṃ hetutaṇhā visositā\nbhāvito aṭṭhaṅgiko{3} maggo ⟦nirodhe⟧ phusito mayā"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 19,
+    "e": 11,
+    "printed": "nirodho",
+    "start": 72,
+    "end": 78,
+    "frm": "නිරොධෙ",
+    "to": "නිරොධො",
+    "ctx": "්හා විසොසිතා\nභාවිතො අට්ඨඞ්ගිකො{3} මග්ගො ⟦නිරොධෙ⟧ ඵුසිතො මයා"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 133,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "after 162 p.371",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "mahāpajāpatigotami",
+  "claim": "mahāpajāpatīgotamī",
+  "note": "",
+  "crops": [
+   "133.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "mahāpajāpatīgotamī",
+    "match": "no",
+    "note": "colophon after v.162",
+    "context": "itthaṃ sudaṃ ⟦mahāpajāpatigotami⟧ therī gāthāyo abhāsīti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 19,
+    "e": 16,
+    "printed": "mahāpajāpatīgotamī",
+    "start": 11,
+    "end": 25,
+    "frm": "මහාපජාපතිගොතමි",
+    "to": "මහාපජාපතීගොතමී",
+    "ctx": "ඉත්ථං සුදං ⟦මහාපජාපතිගොතමි⟧ ථෙරී ගාථායො අභාසීති."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 134,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.164.ab p.373",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "cañcitā",
+  "claim": "vañcitā",
+  "note": "",
+  "crops": [
+   "134.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "vañcitā",
+    "match": "no",
+    "note": "v.164",
+    "context": "164. cittena ⟦cañcitā⟧ sattā mārassa visaye ratā\nanekajātisaṃsāraṃ sandhāvanti aviddasū."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 20,
+    "e": 2,
+    "printed": "vañcitā",
+    "start": 13,
+    "end": 20,
+    "frm": "චඤ්චිතා",
+    "to": "වඤ්චිතා",
+    "ctx": "164. චිත්තෙන ⟦චඤ්චිතා⟧ සත්තා මාරස්ස විසයෙ රතා\nඅනෙකජාතිසංසාරං ස"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 135,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.178.ab p.375",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "vacānaṃ",
+  "claim": "vacanaṃ",
+  "note": "",
+  "crops": [
+   "135.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "vacanaṃ",
+    "match": "no",
+    "note": "v.178",
+    "context": "178. tassāhaṃ ⟦vacānaṃ⟧ sutvā paṭācārānusāsaniṃ,\npāde pakkhālayitvāna ekamante upāvisiṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 21,
+    "e": 5,
+    "printed": "vacanaṃ",
+    "start": 13,
+    "end": 18,
+    "frm": "වචානං",
+    "to": "වචනං",
+    "ctx": "178. තස්සාහං ⟦වචානං⟧ සුත්වා පටාචාරානුසාසනිං,\nපාදෙ පක්ඛාලයිත්"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 136,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.183.cd p.375",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "nimidaṃ",
+  "claim": "kimidaṃ",
+  "note": "",
+  "crops": [
+   "136.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kimidaṃ",
+    "match": "no",
+    "note": "v.183",
+    "context": "183. kannu uddissa muṇḍāsi samaṇī viya dissasi,\nna ca rocesi pāsaṇḍe ⟦nimidaṃ⟧ carasi momuhā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 21,
+    "e": 13,
+    "printed": "kimidaṃ",
+    "start": 66,
+    "end": 72,
+    "frm": "නිමිදං",
+    "to": "කිමිදං",
+    "ctx": "සි සමණී විය දිස්සසි,\nන ච රොචෙසි පාසණ්ඩෙ ⟦නිමිදං⟧ චරසි මොමුහා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 137,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.184.cd p.375",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "vijatanti",
+  "claim": "vijātanti",
+  "note": "",
+  "crops": [
+   "137.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "vijānanti",
+    "match": "no",
+    "note": "v.184; print vijānanti (email: vijātanti)",
+    "context": "184. ito bahiddhā pāsaṇḍā diṭṭhiyo upanissitā,\nna te dhammaṃ ⟦vijatanti⟧ na te dhammassa kovidā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 21,
+    "e": 14,
+    "printed": "vijānanti",
+    "start": 57,
+    "end": 65,
+    "frm": "විජතන්ති",
+    "to": "විජානන්ති",
+    "ctx": "පාසණ්ඩා දිට්ඨියො උපනිස්සිතා,\nන තෙ ධම්මං ⟦විජතන්ති⟧ න තෙ ධම්මස්ස කොවිදා."
+   }
+  ],
+  "reason": "The print differs from the email's spelling; the printed reading will be applied."
+ },
+ {
+  "id": 138,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.188.ab p.377",
+  "files": [
+   "kn-thig",
+   "kn-thig"
+  ],
+  "wrong": "Sabbattha",
+  "claim": "Sabbatthi",
+  "note": "",
+  "crops": [
+   "138.png",
+   "138-2.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sabbattha",
+    "match": "yes",
+    "note": "v.188",
+    "context": "188. ⟦sabbattha⟧ vihatā nandī tamokkhandhe padālito.\nevaṃ jānāhi pāpima nihato tvamasi"
+   },
+   {
+    "occ": 2,
+    "printed": "sabbattha",
+    "match": "yes",
+    "note": "v.195",
+    "context": "195. ⟦sabbattha⟧ vihatā nandi tamokkhandho padālito,\nevaṃ jānāhi pāpima nihato tvamasi"
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has sabbattha in v.188 (and v.195), as the text does (the email suggests sabbatthi)."
+ },
+ {
+  "id": 139,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.188.ab p.377",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "tamokkhandhe",
+  "claim": "tamokkhandho",
+  "note": "",
+  "crops": [
+   "139.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tamokkhandho",
+    "match": "no",
+    "note": "v.188",
+    "context": "188. sabbattha vihatā nandī ⟦tamokkhandhe⟧ padālito.\nevaṃ jānāhi pāpima nihato tvamasi antakāti."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 22,
+    "e": 2,
+    "printed": "tamokkhandho",
+    "start": 25,
+    "end": 35,
+    "frm": "තමොක්ඛන්ධෙ",
+    "to": "තමොක්ඛන්ධො",
+    "ctx": "188. සබ්බත්ථ විහතා නන්දී ⟦තමොක්ඛන්ධෙ⟧ පදාලිතො.\nඑවං ජානාහි පාපිම නිහතො ත්වමසි "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 140,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.194.cd p.377",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "Sisso",
+  "claim": "Tisso",
+  "note": "",
+  "crops": [
+   "140.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tisso",
+    "match": "no",
+    "note": "v.194",
+    "context": "194. tassāhaṃ vacanaṃ sutvā viharaṃ sāsane ratā.\n⟦sisso⟧ vijjā anuppattā kataṃ buddhassa sāsanaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 22,
+    "e": 11,
+    "printed": "tisso",
+    "start": 42,
+    "end": 48,
+    "frm": "සිස්සො",
+    "to": "තිස්සො",
+    "ctx": "4. තස්සාහං වචනං සුත්වා විහරං සාසනෙ රතා.\n⟦සිස්සො⟧ විජ්ජා අනුප්පත්තා කතං බුද්ධස්ස සාසනං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 141,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.196.ab p.379",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "sūlasampannā",
+  "claim": "sīlasampannā",
+  "note": "",
+  "crops": [
+   "141.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sīlasampannā",
+    "match": "no",
+    "note": "v.196",
+    "context": "196. bhikkhunī ⟦sūlasampannā⟧ indriyesu susaṃvutā,\nadhigacche padaṃ santaṃ asecanakamojavaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 23,
+    "e": 2,
+    "printed": "sīlasampannā",
+    "start": 14,
+    "end": 25,
+    "frm": "සූලසම්පන්නා",
+    "to": "සීලසම්පන්නා",
+    "ctx": "196. භික්ඛුනී ⟦සූලසම්පන්නා⟧ ඉන්ද්රියෙසු සුසංවුතා,\nඅධිගච්ඡෙ පදං සන්ත"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 142,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.218.ab p.383",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "gacchanti",
+  "claim": "gacchantī",
+  "note": "",
+  "crops": [
+   "142.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "gacchantī",
+    "match": "no",
+    "note": "v.218",
+    "context": "218. upavijaññā ⟦gacchanti⟧ addasāhaṃ patiṃ mataṃ\npanthamhi vijāyitvāna appattāva sakaṃ gharaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 25,
+    "e": 7,
+    "printed": "gacchantī",
+    "start": 15,
+    "end": 23,
+    "frm": "ගච්ඡන්ති",
+    "to": "ගච්ඡන්තී",
+    "ctx": "218. උපවිජඤ්ඤා ⟦ගච්ඡන්ති⟧ අද්දසාහං පතිං මතං\nපන්ථම්හි විජායිත්වාන "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 143,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.222.ab p.383",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "amatagāmi",
+  "claim": "amatagāmī",
+  "note": "",
+  "crops": [
+   "143.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "amatagāmī,",
+    "match": "no",
+    "note": "v.222; print has a comma where the text has a full stop",
+    "context": "222. bhāvito me maggo ariyo aṭṭhaṅgiko ⟦amatagāmi⟧.\nnibbānaṃ sacchikataṃ dhammādāsaṃ apekkhihaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 25,
+    "e": 11,
+    "printed": "amatagāmī,",
+    "start": 38,
+    "end": 46,
+    "frm": "අමතගාමි.",
+    "to": "අමතගාමී,",
+    "ctx": "222. භාවිතො මෙ මග්ගො අරියො අට්ඨඞ්ගිකො ⟦අමතගාමි.⟧\nනිබ්බානං සච්ඡිකතං ධම්මාදාසං අපෙක්ඛිහං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 144,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.255.ef p.391",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "khajitaṃ",
+  "claim": "khalitaṃ",
+  "note": "",
+  "crops": [
+   "144.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "khalitaṃ",
+    "match": "no",
+    "note": "v.255",
+    "context": "aṇhakhandhanasuvaṇṇamaṇḍitaṃ\nsobhate{3} suveṇīhi laṅkataṃ,\ntaṃ jarāya ⟦khajitaṃ⟧ siraṃ kataṃ\nsaccavādivacanaṃ anaññathā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 29,
+    "e": 5,
+    "printed": "khalitaṃ",
+    "start": 62,
+    "end": 67,
+    "frm": "ඛජිතං",
+    "to": "ඛලිතං",
+    "ctx": "්ඩිතං\nසොභතෙ{3} සුවෙණීහි ලඞ්කතං,\nතං ජරාය ⟦ඛජිතං⟧ සිරං කතං\nසච්චවාදිවචනං අනඤ්ඤථා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 145,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.263.cd p.393",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "subāhā",
+  "claim": "sukhāhā",
+  "note": "",
+  "crops": [
+   "145.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "subāhā",
+    "match": "yes",
+    "note": "v.263",
+    "context": "263. vaṭṭapalighasadisopamā ubho\nsusobhare ⟦subāhā⟧ pure mama\ntā jarāya yathā pāṭalippalitā\nsaccavādivacanaṃ anaññathā."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has subāhā, as the text does (the email suggests sukhāhā)."
+ },
+ {
+  "id": 146,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.266.ab p.393",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "phalanaṃva",
+  "claim": "phalakaṃva",
+  "note": "",
+  "crops": [
+   "146.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "phalakaṃva",
+    "match": "no",
+    "note": "v.266",
+    "context": "266. kañcanassa ⟦phalanaṃva⟧ sumaṭṭaṃ\nsobhate sukāyo pure mama\nso valīhi sukhumāhi otato\nsaccavādi"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 30,
+    "e": 4,
+    "printed": "phalakaṃva",
+    "start": 14,
+    "end": 19,
+    "frm": "ඵලනංව",
+    "to": "ඵලකංව",
+    "ctx": "266. කඤ්චනස්ස ⟦ඵලනංව⟧ සුමට්ටං\nසොභතෙ සුකායො පුරෙ මම\nසො වලීහි ස"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 147,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.270.ef p.393",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "jarāghāro",
+  "claim": "jarāgharo",
+  "note": "",
+  "crops": [
+   "147.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "jarāgharo",
+    "match": "no",
+    "note": "v.270",
+    "context": "0. ediso ahu ayaṃ samussayo\njajjaro bahu dukhānamālayo\nsopalepapatito ⟦jarāghāro⟧\nsaccavādivacanaṃ anaññathā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 30,
+    "e": 8,
+    "printed": "jarāgharo",
+    "start": 62,
+    "end": 69,
+    "frm": "ජරාඝාරො",
+    "to": "ජරාඝරො",
+    "ctx": "ස්සයො\nජජ්ජරො බහු දුඛානමාලයො\nසොපලෙපපතිතො ⟦ජරාඝාරො⟧\nසච්චවාදිවචනං අනඤ්ඤථා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 148,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.274.ab p.395",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "tātaṃ",
+  "claim": "tāta",
+  "note": "",
+  "crops": [
+   "148.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "tāta",
+    "match": "no",
+    "note": "v.274",
+    "context": "274. cirassaṃ vata maṃ ⟦tātaṃ⟧ samaṇānaṃ paripucchasi\ntesaṃ te kittayissāmi paññāsīlaparakkamaṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 31,
+    "e": 4,
+    "printed": "tāta",
+    "start": 19,
+    "end": 23,
+    "frm": "තාතං",
+    "to": "තාත",
+    "ctx": "274. චිරස්සං වත මං ⟦තාතං⟧ සමණානං පරිපුච්ඡසි\nතෙසං තෙ කිත්තයිස්සාමි"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 149,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.286.ab p.397",
+  "files": [
+   "kn-thig",
+   "kn-thig"
+  ],
+  "wrong": "rohiṇī",
+  "claim": "rohiṇi",
+  "note": "",
+  "crops": [
+   "149.png",
+   "149-2.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "rohiṇī",
+    "match": "yes",
+    "note": "v.286",
+    "context": "286. atthāya vata no bhoti kule jātāsi ⟦rohiṇī⟧\nsaddhā buddhe ca dhamme ca saṅghe ca tibbagāravā."
+   },
+   {
+    "occ": 2,
+    "printed": "rohiṇī",
+    "match": "yes",
+    "note": "colophon",
+    "context": "itthaṃ sudaṃ ⟦rohiṇī⟧ therī gāthāyo abhāsīti."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has rohiṇī (long ī), as the text does (the email suggests rohiṇi)."
+ },
+ {
+  "id": 150,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.320.cd p.401",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "dukkhasamuppāsaṃ",
+  "claim": "dukkhasamuppādaṃ",
+  "note": "",
+  "crops": [
+   "150.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "dukkhasamuppādaṃ",
+    "match": "no",
+    "note": "v.320",
+    "context": "320. sossa dhammamadesesi muni dukkhassa pāragū,\ndukkhaṃ ⟦dukkhasamuppāsaṃ⟧ dukkhassa ca atikkamaṃ,\nariyañcaṭṭhaṅginaṃ maggaṃ dukkhūpasamagāminaṃ"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 34,
+    "e": 14,
+    "printed": "dukkhasamuppādaṃ",
+    "start": 51,
+    "end": 65,
+    "frm": "දුක්ඛසමුප්පාසං",
+    "to": "දුක්ඛසමුප්පාදං",
+    "ctx": "ධම්මමදෙසෙසි මුනි දුක්ඛස්ස පාරගූ,\nදුක්ඛං ⟦දුක්ඛසමුප්පාසං⟧ දුක්ඛස්ස ච අතික්කමං,\nඅරියඤ්චට්ඨඞ්ගිනං ම"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 151,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.325.ab p.403",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "brāhmaṇī",
+  "claim": "brāhmaṇi",
+  "note": "",
+  "crops": [
+   "151.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "brāhmaṇī",
+    "match": "yes",
+    "note": "v.325",
+    "context": "325. tuyheva hotvassaratho{2} sahassaṃ cāpi ⟦brāhmaṇī⟧,\nahampi pabbajissāmi varapaññassa santike."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has brāhmaṇī, as the text does (the email suggests brāhmaṇi)."
+ },
+ {
+  "id": 152,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.326.gh p.403",
+  "files": [
+   "kn-thig",
+   "kn-thig",
+   "kn-thig",
+   "kn-thig"
+  ],
+  "wrong": "sundarī",
+  "claim": "sundari",
+  "note": "",
+  "crops": [
+   "152.png",
+   "152-2.png",
+   "152-3.png",
+   "152-4.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sundarī",
+    "match": "yes",
+    "note": "v.326",
+    "context": "phītañcimaṃ gahavibhavaṃ pahāya,\npitā pabbajito tuyhaṃ\nbhuñja bhogāni ⟦sundarī⟧ tuvaṃ dāyādikā kule."
+   },
+   {
+    "occ": 2,
+    "printed": "sundarī",
+    "match": "yes",
+    "note": "v.328",
+    "context": "328. so te ijjhatu saṅkappo yaṃ tvaṃ patthesi ⟦sundarī⟧,\nuttiṭṭhapiṇḍo uñchā ca paṃsukūlaṃ ca cīvaraṃ,\netāni abhisambhonti pa"
+   },
+   {
+    "occ": 3,
+    "printed": "sundarī",
+    "match": "yes",
+    "note": "v.332",
+    "context": "332. passa ⟦sundarī⟧ satthāraṃ hemavaṇṇaṃ harittavaṃ,\nadantānaṃ dametāraṃ sambuddhamakutob"
+   },
+   {
+    "occ": 4,
+    "printed": "sundarī",
+    "match": "yes",
+    "note": "v.334",
+    "context": "āṇasito nikkhamma tava santikamāgatā,\nsāvikā te mahāvīra pāde vandati ⟦sundarī⟧."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has sundarī in v.326, 328, 332 and 334, as the text does (the email suggests sundari)."
+ },
+ {
+  "id": 153,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.332.cd p.403",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "sambuddhamakutobhāyaṃ",
+  "claim": "sambuddhamakutobhayaṃ",
+  "note": "",
+  "crops": [
+   "153.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "sambuddhamakutobhayaṃ",
+    "match": "no",
+    "note": "v.332",
+    "context": "2. passa sundarī satthāraṃ hemavaṇṇaṃ harittavaṃ,\nadantānaṃ dametāraṃ ⟦sambuddhamakutobhāyaṃ⟧."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 35,
+    "e": 10,
+    "printed": "sambuddhamakutobhayaṃ",
+    "start": 62,
+    "end": 79,
+    "frm": "සම්බුද්ධමකුතොභායං",
+    "to": "සම්බුද්ධමකුතොභයං",
+    "ctx": "ාරං හෙමවණ්ණං හරිත්තවං,\nඅදන්තානං දමෙතාරං ⟦සම්බුද්ධමකුතොභායං⟧."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 154,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.350.ab p.407",
+  "files": [
+   "kn-thig",
+   "kn-thig"
+  ],
+  "wrong": "Sāhaṃ",
+  "claim": "Nāhaṃ",
+  "note": "",
+  "crops": [
+   "154.png",
+   "154-2.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "nāhaṃ",
+    "match": "no",
+    "note": "v.350 (the referenced verse)",
+    "context": "350. ⟦sāhaṃ⟧ kāmehi saṅgacchiṃ yesu tāṇaṃ na vijjati,\namittā vadhakā kāmā aggikkha"
+   },
+   {
+    "occ": 2,
+    "printed": "sāhaṃ",
+    "match": "yes",
+    "note": "v.358 (not the referenced verse; correct as is)",
+    "context": "358. ⟦sāhaṃ⟧ etādisaṃ katvā vyasanaṃ kāmahetukaṃ,\nna taṃ paccāgamissāmi nibbānābhi"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 37,
+    "e": 4,
+    "printed": "nāhaṃ",
+    "start": 5,
+    "end": 9,
+    "frm": "සාහං",
+    "to": "නාහං",
+    "ctx": "350. ⟦සාහං⟧ කාමෙහි සඞ්ගච්ඡිං යෙසු තාණං න විජ්ජති,\nඅ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 155,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.381.ab p.413",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "Uppalasikharoparāni",
+  "claim": "Uppalasikharopamāni",
+  "note": "",
+  "crops": [
+   "155.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "uppalasikharopamāni",
+    "match": "no",
+    "note": "v.381",
+    "context": "381. ⟦uppalasikharoparāni⟧ te vimale hāṭakasannibhe mukhe\ntava me nayanānudikkhiya bhiyyo kāmagu"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 40,
+    "e": 5,
+    "printed": "uppalasikharopamāni",
+    "start": 5,
+    "end": 20,
+    "frm": "උප්පලසිඛරොපරානි",
+    "to": "උප්පලසිඛරොපමානි",
+    "ctx": "381. ⟦උප්පලසිඛරොපරානි⟧ තෙ විමලෙ හාටකසන්නිභෙ මුඛෙ\nතව මෙ නයනානුද"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 156,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.398.ab p.415",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "bhikkhuṇī",
+  "claim": "bhikkhuṇi",
+  "note": "",
+  "crops": [
+   "156.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "bhikkhuṇī",
+    "match": "yes",
+    "note": "v.398",
+    "context": "398. muttā ca tato sā ⟦bhikkhuṇī⟧ agamī buddhavarassa santikaṃ,\npassiya varapuññalakkhaṇaṃ cakkhu āsi y"
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has bhikkhuṇī, as the text does (the email suggests bhikkhuṇi)."
+ },
+ {
+  "id": 157,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.409.cd p.419",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "sampagamāmi",
+  "claim": "samupagamāmi",
+  "note": "",
+  "crops": [
+   "157.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "samupagamāmi",
+    "match": "no",
+    "note": "v.409",
+    "context": "409. kālena upaṭṭhahitvā\ngharaṃ ⟦sampagamāmi⟧ ummāre,\ndhovanti hatthapāde\npañjalikā sāmikaṃ upemi ca."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 43,
+    "e": 1,
+    "printed": "samupagamāmi",
+    "start": 27,
+    "end": 36,
+    "frm": "සම්පගමාමි",
+    "to": "සමුපගමාමි",
+    "ctx": "409. කාලෙන උපට්ඨහිත්වා\nඝරං ⟦සම්පගමාමි⟧ උම්මාරෙ,\nධොවන්ති හත්ථපාදෙ\nපඤ්ජලිකා සාමි"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 158,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.414.cd p.419",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "vaṇḍitā",
+  "claim": "paṇḍitā",
+  "note": "",
+  "crops": [
+   "158.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "paṇḍitā",
+    "match": "no",
+    "note": "v.414",
+    "context": "414. mā evaṃ putta avaca\nisidāsī ⟦vaṇḍitā⟧ parivyattā,\nuṭṭhāyikā analasā\nkiṃ tuyhaṃ na rocate putta."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 43,
+    "e": 6,
+    "printed": "paṇḍitā",
+    "start": 30,
+    "end": 37,
+    "frm": "වණ්ඩිතා",
+    "to": "පණ්ඩිතා",
+    "ctx": "414. මා එවං පුත්ත අවච\nඉසිදාසී ⟦වණ්ඩිතා⟧ පරිව්යත්තා,\nඋට්ඨායිකා අනලසා\nකිං තුය්හං "
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 159,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.422.gh p.421",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "bhakkhaṃ",
+  "claim": "bhikkhaṃ",
+  "note": "",
+  "crops": [
+   "159.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "bhikkhaṃ",
+    "match": "no",
+    "note": "v.422",
+    "context": "matha{3}\ntātaṃ bhaṇati dehi me pontiṃ{2}\nghaṭikañca mallakañca\npunapi ⟦bhakkhaṃ⟧ carissāmi."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 44,
+    "e": 4,
+    "printed": "bhikkhaṃ",
+    "start": 80,
+    "end": 85,
+    "frm": "භක්ඛං",
+    "to": "භික්ඛං",
+    "ctx": "හි මෙ පොන්තිං{2}\nඝටිකඤ්ච මල්ලකඤ්ච\nපුනපි ⟦භක්ඛං⟧ චරිස්සාමි."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 160,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.435.ef p.423",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "uṭṭhahitivā",
+  "claim": "uṭṭhahitvā",
+  "note": "",
+  "crops": [
+   "160.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "uṭṭhahitvā",
+    "match": "no",
+    "note": "v.435",
+    "context": "435. sohaṃ tato cavitvā\nnirayamhi apaccisaṃ ciraṃ,\npakko tato ca ⟦uṭṭhahitivā⟧\nmakkaṭiyā kucchamhi okkamiṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 45,
+    "e": 7,
+    "printed": "uṭṭhahitvā",
+    "start": 58,
+    "end": 68,
+    "frm": "උට්ඨහිතිවා",
+    "to": "උට්ඨහිත්වා",
+    "ctx": "්වා\nනිරයම්හි අපච්චිසං චිරං,\nපක්කො තතො ච ⟦උට්ඨහිතිවා⟧\nමක්කටියා කුච්ඡම්හි ඔක්කමිං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 161,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.438.ef p.425",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "kimināvaṭṭā",
+  "claim": "kimināvaṭṭo",
+  "note": "",
+  "crops": [
+   "161.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kimināvaṭṭo",
+    "match": "no",
+    "note": "v.438",
+    "context": "438. dvādasavassāni ahaṃ\nnillacchito dārake parivahitvā,\n⟦kimināvaṭṭā⟧ akallo\nyathāpi gantvāna paradāraṃ."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 46,
+    "e": 0,
+    "printed": "kimināvaṭṭo",
+    "start": 53,
+    "end": 64,
+    "frm": "කිමිනාවට්ටා",
+    "to": "කිමිනාවට්ටො",
+    "ctx": "්සානි අහං\nනිල්ලච්ඡිතො දාරකෙ පරිවහිත්වා,\n⟦කිමිනාවට්ටා⟧ අකල්ලො\nයථාපි ගන්ත්වාන පරදාරං."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 162,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.451.cd p.427",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "pāpabuddhito",
+  "claim": "pāpabuddhino",
+  "note": "",
+  "crops": [
+   "162.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "pāpabuddhino",
+    "match": "no",
+    "note": "v.451; footnote 3 may give pāpāvuddhino (Sīmu)",
+    "context": "451. socanti pāpakammā\nvinipāte ⟦pāpabuddhito⟧,\nsadā kāyena vācāya\nmanasā ca asaṃvutā."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 47,
+    "e": 6,
+    "printed": "pāpabuddhino",
+    "start": 31,
+    "end": 42,
+    "frm": "පාපබුද්ධිතො",
+    "to": "පාපබුද්ධිනො",
+    "ctx": "451. සොචන්ති පාපකම්මා\nවිනිපාතෙ ⟦පාපබුද්ධිතො⟧,\nසදා කායෙන වාචාය\nමනසා ච අසංවුතා."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 163,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.468.cd p.431",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "nahāyanti",
+  "claim": "nhāyanti",
+  "note": "",
+  "crops": [
+   "163.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "nahāyanti",
+    "match": "yes",
+    "note": "v.468",
+    "context": "468. chuddhuna taṃ susāne\nparabhattaṃ ⟦nahāyanti⟧ jigucchantā,\nniyakā mātāpitaro\nkiṃ pana sādhāraṇā janatā."
+   }
+  ],
+  "cat": "review",
+  "reason": "The print has nahāyanti, as the text does (the email suggests nhāyanti)."
+ },
+ {
+  "id": 164,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.473.ab p.431",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "Ajjhapagacche",
+  "claim": "Ajjhupagacche",
+  "note": "",
+  "crops": [
+   "164.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ajjhupagacche",
+    "match": "no",
+    "note": "v.473",
+    "context": "473. ⟦ajjhapagacche⟧ ghātaṃ\nyo viññāyevaṃ{5} satthuno vacanaṃ,\ndīgho tesaṃ saṃsāro\npunappu"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 49,
+    "e": 7,
+    "printed": "ajjhupagacche",
+    "start": 5,
+    "end": 15,
+    "frm": "අජ්ඣපගච්ඡෙ",
+    "to": "අජ්ඣුපගච්ඡෙ",
+    "ctx": "473. ⟦අජ්ඣපගච්ඡෙ⟧ ඝාතං\nයො විඤ්ඤායෙවං{5} සත්ථුනො වචනං,\nදීඝ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 165,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.477.ab p.433",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "Ajjeva",
+  "claim": "ajjeva",
+  "note": "",
+  "crops": [
+   "165.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "ajjeva",
+    "match": "yes",
+    "note": "v.477; Sinhala script has no capitals: nothing to change",
+    "context": "477. ⟦ajjeva⟧ tātabhinikkhamissaṃ\nbhogehi kiṃ asārehi,\nnibbinnā me kāmā\nvantasamā t"
+   }
+  ],
+  "cat": "review",
+  "reason": "Ajjeva → ajjeva is only a capital letter; Sinhala script has none, so there is nothing to change."
+ },
+ {
+  "id": 166,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.478.ef p.433",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "upayāsa",
+  "claim": "upayāsi",
+  "note": "",
+  "crops": [
+   "166.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "upayāsi",
+    "match": "no",
+    "note": "v.478",
+    "context": "478. sācevaṃ bhaṇati pitaraṃ\naṇīkadatto ca yassa sā dinnā{1}\n⟦upayāsa⟧ vāraṇavate\nvāreyyaṃ upaṭṭhite kāle."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 50,
+    "e": 2,
+    "printed": "upayāsi",
+    "start": 53,
+    "end": 58,
+    "frm": "උපයාස",
+    "to": "උපයාසි",
+    "ctx": "ණති පිතරං\nඅණීකදත්තො ච යස්ස සා දින්නා{1}\n⟦උපයාස⟧ වාරණවතෙ\nවාරෙය්යං උපට්ඨිතෙ කාලෙ."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 167,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.501.cd p.437",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "kumbhīgabhayāni",
+  "claim": "kumbhīlabhayāni",
+  "note": "",
+  "crops": [
+   "167.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "kumbhīlabhayāni",
+    "match": "no",
+    "note": "v.501",
+    "context": "501. sara kaṭasīvaḍḍhante punappunaṃ tāsu tāsu jātisu,\nsara ⟦kumbhīgabhayāni⟧ ca sarāhi cattāri saccāni."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 52,
+    "e": 3,
+    "printed": "kumbhīlabhayāni",
+    "start": 52,
+    "end": 64,
+    "frm": "කුම්භීගභයානි",
+    "to": "කුම්භීලභයානි",
+    "ctx": "වඩ්ඪන්තෙ පුනප්පුනං තාසු තාසු ජාතිසු,\nසර ⟦කුම්භීගභයානි⟧ ච සරාහි චත්තාරි සච්චානි."
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 168,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.509.ab p.439",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "dukkha",
+  "claim": "dukkhaṃ",
+  "note": "",
+  "crops": [
+   "168.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "dukkhaṃ",
+    "match": "no",
+    "note": "v.509",
+    "context": "509. aparimitaṃ ca ⟦dukkha⟧ bahūni ca cittadomanassāni,\nanubhohisi kāmesu yutto paṭinissaja addhu"
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 53,
+    "e": 0,
+    "printed": "dukkhaṃ",
+    "start": 16,
+    "end": 21,
+    "frm": "දුක්ඛ",
+    "to": "දුක්ඛං",
+    "ctx": "509. අපරිමිතං ච ⟦දුක්ඛ⟧ බහූනි ච චිත්තදොමනස්සානි,\nඅනුභොහිසි කාමෙ"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ },
+ {
+  "id": 169,
+  "src": "Oct 19 Therīgāthā",
+  "ref": "v.516.ab p.439",
+  "files": [
+   "kn-thig"
+  ],
+  "wrong": "rājataññāya",
+  "claim": "rājakaññāya",
+  "note": "",
+  "crops": [
+   "169.png"
+  ],
+  "readings": [
+   {
+    "occ": 1,
+    "printed": "rājakaññāya",
+    "match": "no",
+    "note": "v.516",
+    "context": "516. acchariyaṃ abbhutaṃ taṃ nibbānaṃ āsi ⟦rājataññāya⟧,\npubbenivāsacaritaṃ yathā byākari pacchime kāle."
+   }
+  ],
+  "cat": "auto",
+  "changes": [
+   {
+    "occ": 1,
+    "file": "kn-thig",
+    "pidx": 53,
+    "e": 7,
+    "printed": "rājakaññāya",
+    "start": 38,
+    "end": 47,
+    "frm": "රාජතඤ්ඤාය",
+    "to": "රාජකඤ්ඤාය",
+    "ctx": "516. අච්ඡරියං අබ්භුතං තං නිබ්බානං ආසි ⟦රාජතඤ්ඤාය⟧,\nපුබ්බෙනිවාසචරිතං යථා බ්යාකරි පච්ඡිමෙ ක"
+   }
+  ],
+  "reason": "The print agrees with the email."
+ }
+]

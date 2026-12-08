@@ -1,0 +1,582 @@
+[
+ {
+  "id": "PLA-002",
+  "head": "**PLA-002** · [sn-1.json line 11](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L11) · the heading of the Devatā saṃyutta",
+  "given": "1. දෙවතා සංයූත්තය",
+  "should": "1. දෙවතා සංයුත්තය",
+  "search": "දෙවතා සංයූත්තය",
+  "hits": []
+ },
+ {
+  "id": "PLA-006",
+  "head": "**PLA-006** · [sn-1.json line 282](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L282) · Devatā saṃyutta, Phusati sutta (§22), the opening",
+  "given": "එකල වනාහි රක්තරා දෙවියෙක්",
+  "should": "එක්තරා දෙවියෙක් (a certain deity; aññatarā devatā)",
+  "search": "රක්තරා දෙවියෙක්",
+  "hits": []
+ },
+ {
+  "id": "PLA-007",
+  "head": "**PLA-007** · [sn-1.json line 283](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L283) · Devatā saṃyutta, Phusati sutta (§22), de Zoysa's bracketed gloss",
+  "given": "(කර්‍ම ත්‍නාකරන්නාහට විපාක නොලැ…",
+  "should": "නොකරන්නාහට (to one who does not do; the letters are garbled)",
+  "search": "ත්‍නාකරන්නාහට",
+  "hits": []
+ },
+ {
+  "id": "PLA-008",
+  "head": "**PLA-008** · [sn-1.json line 283](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L283) · Devatā saṃyutta, Phusati sutta (§22), de Zoysa's bracketed gloss",
+  "given": "(කර්‍ම ඛරන්නාහටම විපාකය වේ.)",
+  "should": "කරන්නාහටම (to the one who does)",
+  "search": "ඛරන්නාහටම",
+  "hits": []
+ },
+ {
+  "id": "PLA-009",
+  "head": "**PLA-009** · [sn-1.json line 284](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L284) · Devatā saṃyutta, Phusati sutta (§22), the speaker line",
+  "given": "(භාග්‍යන්‍තුන් වහන්සේ",
+  "should": "භාග්‍යවතුන් වහන්සේ",
+  "search": "භාග්‍යන්‍තුන්",
+  "hits": []
+ },
+ {
+  "id": "PLA-010",
+  "head": "**PLA-010** · [sn-1.json line 306](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L306) · Devatā saṃyutta, Manonivāraṇa sutta (§24)",
+  "given": "සිත වළක්වා රැකගන්ාන්ය.”",
+  "should": "රැකගන්නාහුය / රැකගන්නාන්ය (the letters are out of order)",
+  "search": "රැකගන්ාන්ය",
+  "hits": []
+ },
+ {
+  "id": "PLA-011",
+  "head": "**PLA-011** · [sn-1.json line 310](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L310) · Devatā saṃyutta, Arahanta sutta (§25), the opening",
+  "given": "පැ්මිණ, භාග්‍යවතු…",
+  "should": "පැමිණ (a stray virāma)",
+  "search": "පැ්මිණ",
+  "hits": []
+ },
+ {
+  "id": "PLA-012",
+  "head": "**PLA-012** · `sn-1.json` lines [327](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L327), [506](https://github.com/pathnirvana/tipitaka.lk/blob/master/public",
+  "given": "භාග්‍යවතුන් වශන්සේ",
+  "should": "භාග්‍යවතුන් වහන්සේ",
+  "search": "වශන්සේ",
+  "hits": []
+ },
+ {
+  "id": "PLA-003",
+  "head": "**PLA-003** · [sn-1.json line 368](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L368) · the closing line of the Satti vagga (after CST §30)",
+  "given": "තෙවැනි සත්ති වර්‍ගසසි.",
+  "should": "තෙවැනි සත්ති වර්‍ගයයි.",
+  "search": "වර්‍ගසසි",
+  "hits": []
+ },
+ {
+  "id": "PLA-005",
+  "head": "**PLA-005** · [sn-1.json line 780](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L780) · the closing line of the Jarā vagga (after CST §60)",
+  "given": "සවන ජරා වර්‍ගයයි.",
+  "should": "සයවන ජරා වර්‍ගයයි. (sixth)",
+  "search": "සවන ජරා වර්‍ගයයි",
+  "hits": []
+ },
+ {
+  "id": "PLA-013",
+  "head": "**PLA-013** · [sn-1.json line 895](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L895) · Devatā saṃyutta, Vuṭṭhi sutta (§74)",
+  "given": "after the question, only one answering verse: “නැගෙන්නවුන් අතුරෙන් ප්‍රඥාව ශ්‍රේෂ්ඨය. වැටෙන්නවුන් අතුරෙන් අවිද්‍යාව ප්‍රධානය. …”",
+  "should": "two answering verses, as in CST and BJT: first “Bījaṃ uppatataṃ seṭṭhaṃ, vuṭṭhi nipatataṃ varā; Gāvo pavajamānānaṃ, putto pavadataṃ varo” (seed, rain, cattle, son), then “Vijjā uppatataṃ seṭṭhā …”; the first is missing",
+  "search": "නැගෙන්නවුන් අතුරෙන් ප්‍රඥාව ශ්‍රේෂ්ඨය",
+  "hits": [
+   [
+    "sn-1",
+    38,
+    21
+   ]
+  ]
+ },
+ {
+  "id": "PLA-015",
+  "head": "**PLA-015** · [sn-1.json line 1223](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1.json#L1223) · Devaputta saṃyutta, Nānātitthiya vagga, the Siva sutta (§102), the ",
+  "given": "සත්පුරුෂයන්ගේ ද්‍ධර්‍මය දැන පිළිපදින්නේ නෑයන් මැද බබළයි.",
+  "should": "සද්‍ධර්‍මය (as the verses before and after read)",
+  "search": "සත්පුරුෂයන්ගේ ද්‍ධර්‍මය",
+  "hits": []
+ },
+ {
+  "id": "PLA-016",
+  "head": "**PLA-016** · [sn-1-3.json line 1059](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-3.json#L1059) · Brahma saṃyutta, Paṭhama vagga, the Gārava sutta (§173), the co",
+  "given": "ඇසුරුකොට ඇසුරුකොට වසන්නෙම් නම්",
+  "should": "ඇසුරුකොට වසන්නෙම් නම් (the word once, as in the other four paragraphs)",
+  "search": "ඇසුරුකොට ඇසුරුකොට",
+  "hits": []
+ },
+ {
+  "id": "PLA-017",
+  "head": "**PLA-017** · `sn-1-3.json` lines [1058](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-3.json#L1058), [1059](https://github.com/pathnirvana/tipitaka.lk/blob/master",
+  "given": "lines 41–43 read “වැඩි තරම් ශීලසම්පන්නවූ” (more accomplished in virtue) in the concentration, wisdom and liberation paragraphs; line 44 lists “වැඩි තරම් සමාධිසම්පන්නවූ, වැඩි තරම් ප්‍රඥාසම්පන්නවූ, වැඩි තරම් විමුක්තිසම්පන්නවූ, වැඩි තරම් විමුක්තිඥාන දර්‍ශනසම්පන්නවූ” in the last",
+  "should": "each paragraph its own quality, as the Pāli: samādhisampannataraṃ, paññāsampannataraṃ, vimuttisampannataraṃ, vimuttiñāṇadassanasampannataraṃ",
+  "search": "වැඩි තරම් ශීලසම්පන්නවූ",
+  "hits": [
+   [
+    "sn-1-3",
+    61,
+    6
+   ]
+  ]
+ },
+ {
+  "id": "PLA-018",
+  "head": "**PLA-018** · [sn-1-7.json line 62](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L62) · Brāhmaṇa saṃyutta, Arahanta vagga, the Asurinda sutta (§189), lines",
+  "given": "අසුන්‍දරිකභාරවාජ (three times)",
+  "should": "අසුරින්දකභාරද්වාජ (CST asurindakabhāradvājo; de Zoysa’s own heading on line 54 reads “අසුරින්‍ද සූත්‍රය”)",
+  "search": "අසුන්‍දරිකභාරවාජ",
+  "hits": []
+ },
+ {
+  "id": "PLA-019",
+  "head": "**PLA-019** · [sn-1-7.json line 84](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L84) · Brāhmaṇa saṃyutta, Arahanta vagga, the Jaṭā sutta (§192), the quest",
+  "given": "ලෞතමයන් වහන්ස",
+  "should": "ගෞතමයන් වහන්ස",
+  "search": "ලෞතමයන්",
+  "hits": []
+ },
+ {
+  "id": "PLA-022",
+  "head": "**PLA-022** · `sn-1-7.json` lines [94](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L94), [103](https://github.com/pathnirvana/tipitaka.lk/blob/master/publ",
+  "given": "භාභ්‍යවත් / භාභ්‍යවතුන්",
+  "should": "භාග්‍යවත් / භාග්‍යවතුන්",
+  "search": "භාභ්‍යව",
+  "hits": []
+ },
+ {
+  "id": "PLA-020",
+  "head": "**PLA-020** · [sn-1-7.json line 102](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L102) · Brāhmaṇa saṃyutta, Arahanta vagga, the Suddhika sutta (§193), the",
+  "given": "නිවන් පිණඍ මෙහෙයූ ඍිත් ඇති",
+  "should": "නිවන් පිණිස මෙහෙයූ සිත් ඇති",
+  "search": "පිණඍ මෙහෙයූ ඍිත්",
+  "hits": []
+ },
+ {
+  "id": "PLA-021",
+  "head": "**PLA-021** · [sn-1-7.json line 103](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L103) · Brāhmaṇa saṃyutta, Arahanta vagga, the Suddhika sutta (§193), aft",
+  "given": "සුද්ධිනභාරවාජ",
+  "should": "සුද්ධිකභාරවාජ (CST suddhikabhāradvājo)",
+  "search": "සුද්ධිනභාරවාජ",
+  "hits": []
+ },
+ {
+  "id": "PLA-023",
+  "head": "**PLA-023** · [sn-1-7.json line 134](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L134) · Brāhmaṇa saṃyutta, Arahanta vagga, the Mānatthaddha sutta (§195),",
+  "given": "එතැනින්ම ((වහාම)",
+  "should": "එතැනින්ම (වහාම) (one opening bracket)",
+  "search": "((වහාම)",
+  "hits": []
+ },
+ {
+  "id": "PLA-024",
+  "head": "**PLA-024** · `sn-1-7.json` lines [363](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L363), [376](https://github.com/pathnirvana/tipitaka.lk/blob/master/pu",
+  "given": "යම් තැනෙකද එකැනට පැමිණියේය",
+  "should": "එතැනට",
+  "search": "එකැනට",
+  "hits": []
+ },
+ {
+  "id": "PLA-025",
+  "head": "**PLA-025** · [sn-1-7.json line 753](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-1-7.json#L753) · Yakkha saṃyutta, the Indaka sutta (§235), the yakkha’s question",
+  "given": "ඉදික් මේ (සත්ත්‍වවකෙම)",
+  "should": "(සත්ත්‍වතෙම)",
+  "search": "සත්ත්‍වවකෙම",
+  "hits": []
+ },
+ {
+  "id": "PLA-026",
+  "head": "**PLA-026** · [sn-2-1-5.json line 768](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-1-5.json#L768) · Antarapeyyāla (§73), closing line of the fifth set",
+  "given": "තුන්වෙනි උස්සොළ්හී වර්ගයයි.",
+  "should": "පස්වෙනි (the fifth; the sets run සත්ථු, සික්ඛා, යෝග, ඡන්ද, උස්සොළ්හී …)",
+  "search": "තුන්වෙනි උස්සොළ්හී",
+  "hits": []
+ },
+ {
+  "id": "PLA-027",
+  "head": "**PLA-027** · [sn-2-1-5.json line 772](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-1-5.json#L772) · Antarapeyyāla (§73), closing line of the sixth set",
+  "given": "හතරවෙනි අප්පටිවානි වර්ගයයි",
+  "should": "හයවෙනි (the sixth)",
+  "search": "හතරවෙනි අප්පටිවානි",
+  "hits": []
+ },
+ {
+  "id": "PLA-028",
+  "head": "**PLA-028** · [sn-2-1-5.json line 776](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-1-5.json#L776) · Antarapeyyāla (§73), closing line of the seventh set",
+  "given": "තුන්වෙනි ආතප්ප වර්ගයයි.",
+  "should": "හත්වෙනි (the seventh; the eighth follows as අටවෙනි විරිය)",
+  "search": "තුන්වෙනි ආතප්ප",
+  "hits": []
+ },
+ {
+  "id": "PLA-030",
+  "head": "**PLA-030** · [sn-2-2.json line 284](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-2.json#L284) · Dhātu saṃyutta §107, the run on the future",
+  "given": "එකඟ නොවූ සිත් නැත්තෝ එකඟ නොවූ සිත් නැත්තන් හා සමග එක්වන්නාහුය",
+  "should": "එකඟ නොවූ සිත් ඇත්තෝ … ඇත්තන් (as in the present and past runs; Pāli asamāhitā)",
+  "search": "එකඟ නොවූ සිත් නැත්තෝ",
+  "hits": []
+ },
+ {
+  "id": "PLA-031",
+  "head": "**PLA-031** · [sn-2-5.json line 142](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-5.json#L142) · Lābhasakkāra saṃyutta §170 (Mātugāma sutta)",
+  "given": "…එහිදී, තනිව සිටින්නාවූ ඔහුගේ සිත එක් ස්ත්‍රියක් මැඩගෙන සිටින්නීය.",
+  "should": "a negative (Pāli “na tassa … mātugāmo eko ekassa cittaṃ pariyādāya tiṭṭhati”; BJT “නො සිටී”)",
+  "search": "සිත එක් ස්ත්‍රියක් මැඩගෙන සිටින්නීය",
+  "hits": []
+ },
+ {
+  "id": "PLA-032",
+  "head": "**PLA-032** · [sn-2-5.json line 148](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-5.json#L148) · Lābhasakkāra saṃyutta §171 (Kalyāṇī sutta)",
+  "given": "…ඔහුගේ සිත එක් ජනපද කල්‍යාණියක් (ජනපදයෙහිවූ උතුම් ස්ත්‍රියක්) මැඩගෙන සිටින්නීය.",
+  "should": "a negative (Pāli “na tassa … janapadakalyāṇī ekā ekassa cittaṃ pariyādāya tiṭṭhati”)",
+  "search": "(ජනපදයෙහිවූ උතුම් ස්ත්‍රියක්) මැඩගෙන සිටින්නීය",
+  "hits": []
+ },
+ {
+  "id": "PLA-033",
+  "head": "**PLA-033** · [sn-2-5.json line 218](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-5.json#L218) · Lābhasakkāra saṃyutta §179 (Bhikkhu sutta), the closing words to ",
+  "given": "“මහණෙනි, මෙසේ ලාභ සත්කාර … ’ මහණෙනි, තොප විසින් මෙසේ වනාහි හික්මිය යුතුයි.”",
+  "should": "ආනන්දය (Pāli “Evaṃ dāruṇo kho, ānanda …”, “Evañhi vo, ānanda, sikkhitabban”; the paragraph's other addresses are ආනන්දය)",
+  "search": "ආනන්දය, ඒ නිසා මෙහිදී මෙසේ හික්මියයුතු",
+  "hits": [
+   [
+    "sn-2-5",
+    10,
+    12
+   ]
+  ]
+ },
+ {
+  "id": "PLA-034",
+  "head": "**PLA-034** · [sn-2-5.json line 242](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-5.json#L242) · Lābhasakkāra saṃyutta §182 (Dhamma sutta)",
+  "given": "දේවදත්ත මහණහුගේ කුසල මූලය කුශල ධර්මය විනාශයට ගියේය",
+  "should": "කුශල ධර්මය (the Pāli of §182 is kusalo dhammo; “කුසල මූලය” is §181’s word)",
+  "search": "කුසල මූලය කුශල ධර්මය",
+  "hits": []
+ },
+ {
+  "id": "PLA-035",
+  "head": "**PLA-035** · [sn-2-5.json line 258](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-5.json#L258) · Lābhasakkāra saṃyutta §184 (Pakkanta sutta), the reed simile",
+  "given": "කීර්ති ප්‍රශංස පහළවිය",
+  "should": "ප්‍රශංසා (as elsewhere in the paragraph)",
+  "search": "කීර්ති ප්‍රශංස පහළවිය",
+  "hits": []
+ },
+ {
+  "id": "PLA-036",
+  "head": "**PLA-036** · [sn-2-5.json line 348](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-2-5.json#L348) · Rāhula saṃyutta §193 (Saññā sutta), the perception of tastes",
+  "given": "‘රස සංඥාව නිත්‍ය හෝ අනිත්‍ය හෝ වේද?’ … ‘යමක් වනාහි අනිත්‍යද, එය දුක් හෝ සැප හෝ වේද?’-‘ස්වාමීනි, අනිත්‍යය.’ followed by the same question with ‘ස්වාමීනි, දුකය.’",
+  "should": "the question once, answered ‘ස්වාමීනි, දුකය.’ (line 177 is a repeated line with the wrong answer)",
+  "search": "‘යමක් වනාහි අනිත්‍යද, එය දුක් හෝ සැප හෝ වේද?’-‘ස්වාමීනි, අනිත්‍යය.’",
+  "hits": []
+ },
+ {
+  "id": "PLA-044",
+  "head": "**PLA-044** · [sn-3-7.json line 1013](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-3-7.json#L1013) · Jhāna saṃyutta §689–695, de Zoysa’s sutta 28, the second medita",
+  "given": "(2) සමාධියෙහි සිත ශක්තිමත් කිරීමෙහි සමත්වෙයි. සමාධියෙන් සමවතින් නැගී සිටීමෙහි සමත් වෙයි.",
+  "should": "… සමවතින් නැගී සිටීමෙහි සමත් නොවෙයි (CST: “samādhismiṃ kallitakusalo hoti, na samādhismiṃ vuṭṭhānakusalo”; his (2) of suttas 29, 32 and 33 has නොවෙයි)",
+  "search": "සමාධියෙහි සිත ශක්තිමත් කිරීමෙහි සමත්වෙයි. සමාධියෙන් සමවතින් නැගී සිටීමෙහි සමත් වෙයි.",
+  "hits": []
+ },
+ {
+  "id": "PLA-047",
+  "head": "**PLA-047** · [sn-4.json line 1006](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-4.json#L1006) · Saḷāyatana saṃyutta §88 (the Puṇṇa sutta), the end",
+  "given": "එම වස තුළදීම පන්සියයක් පමණ උපාසකවරුන්ට ධර්‍මාවබෝධය කරවීය. එම වස තුළදීම ත්‍රිවිද්‍යාව …",
+  "should": "also the five hundred lay women (CST: “Tenevantaravassena pañcamattāni upāsikāsatāni paṭivedesi”; BJT has them)",
+  "search": "උපාසකවරුන්ට ධර්‍මාවබෝධය කරවීය. එම වස තුළදීම ත්‍රිවිද්‍යාව",
+  "hits": []
+ },
+ {
+  "id": "PLA-062",
+  "head": "**PLA-062** · `sn-5-12.json` lines [469](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-5-12.json#L469), [518](https://github.com/pathnirvana/tipitaka.lk/blob/master/",
+  "given": "After “කවර සතරක්ද?” no list of the four truths; then \\[4\\] “මහණෙනි, කුමක් මා විසින් කියන ලදද? … මේ දුක නැති කිරීමට පැමිණෙන මාර්ගයයි මා විසින් කියන ලදී.” and \\[5\\] “මහණෙනි, කුමක් නිසා මා විසින් මෙය කියන ලදද? … නිවන පිණිස පවතියි.”",
+  "should": "The four truths and CST's close “Tasmātiha, bhikkhave, ‘idaṃ dukkha’nti yogo karaṇīyo …” (as BJT's Sinhala); the \\[4\\]–\\[5\\] passage belongs to §1101",
+  "search": "[4] “මහණෙනි, කුමක් මා විසින් කියන ලදද?",
+  "hits": []
+ },
+ {
+  "id": "PLA-056",
+  "head": "**PLA-056** · `sn-5-7.json` lines [311](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-5-7.json#L311), [329](https://github.com/pathnirvana/tipitaka.lk/blob/master/pu",
+  "given": "සම්‍යක් ආජීවය, සම්‍යක් සතිය, සම්‍යක් සමාධිය",
+  "should": "සම්‍යක් ආජීවය, සම්‍යක් ව්‍යායාමය, සම්‍යක් සතිය … (right effort is missing; his wrong way in the same sutta has all eight, “මිථ්‍යා ව්‍යායාමය, මිථ්‍යා සතිය”)",
+  "search": "සම්‍යක් ආජීවය, සම්‍යක් සතිය",
+  "hits": [
+   [
+    "sn-5-7",
+    25,
+    3
+   ],
+   [
+    "sn-5-7",
+    26,
+    3
+   ]
+  ]
+ },
+ {
+  "id": "PLA-057",
+  "head": "**PLA-057** · [sn-5-2.json line 313](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-5-2.json#L313) · Bojjhaṅga saṃyutta, Nīvaraṇa vagga, §216–219",
+  "given": "para 216 under “5. යෝනිසෝ සූත්‍රය” holds CST §216 and §217; para 217 “6. බුද්ධි සූත්‍රය” = CST §218; paras 218 “7. ආවරණ සූත්‍රය” and 219 “8. අනීවරණ සූත්‍රය” = CST §219",
+  "should": "paragraph numbers by CST: §217 for the second part of his sutta 5, §218 for his sutta 6, §219 for his suttas 7 and 8 (his division of the suttas is his own and is kept)",
+  "search": "6. බුද්ධි සූත්‍රය",
+  "hits": [
+   [
+    "sn-5-2",
+    24,
+    8
+   ]
+  ]
+ },
+ {
+  "id": "PLA-060",
+  "head": "**PLA-060** · [sn-5-3.json line 24](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-5-3.json#L24) · [sn-5-7.json line 514](https://github.com/pathnirvana/tipitaka.lk/b",
+  "given": "එක් සමයෙක්හි භාග්‍යවතුන් වහන්සේ විසාලා මහනුවර අම්බපාලි වනයෙහි වාසය කරන සේක.",
+  "should": "සැවැත්නුවර … ජේතවනාරාමයෙහි (CST sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme; the Vesālī setting is §367’s)",
+  "search": "විසාලා මහනුවර අම්බපාලි වනයෙහි",
+  "hits": [
+   [
+    "sn-5-7",
+    36,
+    4
+   ]
+  ]
+ },
+ {
+  "id": "PLA-061",
+  "head": "**PLA-061** · [sn-5-3.json line 215](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-5-3.json#L215) · Satipaṭṭhāna saṃyutta, Nālanda vagga, §384 (his Brahma sutta), th",
+  "given": "යහපත් නුවණ ඇතිව වීර්‍ය්‍යයෙන් යුක්තව මේ ලෝකයෙහි",
+  "should": "යහපත් නුවණ ඇතිව සිහියෙන් යුක්තව (CST sampajāno satimā; his other lines have සිහියෙන් යුක්තව)",
+  "search": "නුවණ ඇතිව වීර්‍ය්‍යයෙන් යුක්තව මේ ලෝකයෙහි ලෝභයද",
+  "hits": []
+ },
+ {
+  "id": "PLA-052",
+  "head": "**PLA-052** · `sn-5-4.json` lines [742](https://github.com/pathnirvana/tipitaka.lk/blob/master/public/static/text-apz/sn-5-4.json#L742), [754](https://github.com/pathnirvana/tipitaka.lk/blob/master/pu",
+  "given": "ඵසනා (four times: “4. ඵසනා වර්ගය”, “1-10. ඵසනා ආදී සූත්‍ර දසය”, “ඵසනා සූත්‍රය.”, “(ඵසනා වර්ගයේ …”)",
+  "should": "ඒසනා (as his Esanā vagga of the Satipaṭṭhāna saṃyutta, “9. ඒසනා වර්ගය”)",
+  "search": "ඵසනා",
+  "hits": []
+ },
+ {
+  "id": "PLA-004",
+  "head": "**PLA-004** · [vagga_2110.xml line 679](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2110.xml#L679) · the closing line of the Satullapakāyika vagga (after CST ",
+  "given": "සිවු වන සතුල්ලපකායික වර්‍ගයයි.” (a closing quotation mark with no opening one)",
+  "should": "සිවු වන සතුල්ලපකායික වර්‍ගයයි.",
+  "search": "වර්‍ගයයි.”",
+  "hits": []
+ },
+ {
+  "id": "PLA-014",
+  "head": "**PLA-014** · [vagga_2110.xml line 789](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2110.xml#L789) · Devatā saṃyutta, Macchari sutta (§49), the questioners' a",
+  "given": "‘ගෞකමයන් වහන්ස,",
+  "should": "ගෞතමයන් වහන්ස (Pāli “gotama”)",
+  "search": "ගෞකමයන්",
+  "hits": []
+ },
+ {
+  "id": "PLA-001",
+  "head": "**PLA-001** · [vagga_2116.xml line 454](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2116.xml#L454) · Brāhmaṇa saṃyutta, Upāsaka vagga, the last sutta (CST §20",
+  "given": "the paragraph holds only its number under the sutta’s heading",
+  "should": "the sutta’s translation",
+  "search": "<span class=\"paranum\">208</span>",
+  "hits": [
+   [
+    "sn-1-7",
+    21,
+    9
+   ],
+   [
+    "sn-3-2",
+    21,
+    21
+   ],
+   [
+    "sn-5-3",
+    29,
+    2
+   ]
+  ]
+ },
+ {
+  "id": "PLA-029",
+  "head": "**PLA-029** · [vagga_2211.xml line 135](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2211.xml#L135) · Abhisamaya saṃyutta, closing line of §83",
+  "given": "(දසවෙනි පබ්බතූපාම සූත්‍රය නිමි.)",
+  "should": "පබ්බතූපමා (as at §82 and §84)",
+  "search": "පබ්බතූපාම",
+  "hits": []
+ },
+ {
+  "id": "PLA-042",
+  "head": "**PLA-042** · [vagga_2310.xml line 1641](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2310.xml#L1641) · Khandha saṃyutta §75 (CST Dutiyasamudayasuttaṃ, Khajjan",
+  "given": "3. අරහන්ත සූත්‍රය … (තුන්වෙනි අරහන්ත සූත්‍රය නිමි.)",
+  "should": "a Samudaya heading: the text under it (“… රූපයාගේ හටගැණීමද, විනාශයද, ආස්වාදයද …”) is the second Samudaya sutta (CST §75); the Arahanta suttas are §76–77, each also headed අරහන්ත සූත්‍රය, so his vagga has three “Arahanta” headings against the two his own closing summary counts (“අරහන්ත සූත්‍ර දෙකද”)",
+  "search": "3. අරහන්ත සූත්‍රය",
+  "hits": []
+ },
+ {
+  "id": "PLA-037",
+  "head": "**PLA-037** · [vagga_2318.xml line 76](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2318.xml#L76) · Supaṇṇa saṃyutta §408–437, de Zoysa’s instruction for his s",
+  "given": "17. මේ වර්ගයේ 17 වෙනි සූත්‍රයේ “අණ්ඩජ ගුරුළන්” වෙනුවට ‘ජලාබුජ ගුරුළන්” කියා 17 වෙනි සූත්‍රය යොදාගත යුතුයි.",
+  "should": "“මේ වර්ගයේ 7 වෙනි සූත්‍රයේ”: the sutta to be repeated is his 7th (the first of §398–407, “7. දානුපකාර සූත්‍රය”), as the Nāga saṃyutta’s like instructions name its 11th",
+  "search": "මේ වර්ගයේ 17 වෙනි සූත්‍රයේ",
+  "hits": []
+ },
+ {
+  "id": "PLA-038",
+  "head": "**PLA-038** · `vagga_2318.xml` lines [86](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2318.xml#L86), [96](https://github.com/pathnirvana/pitaka.lk-archive/blo",
+  "given": "27. 6 වෙනි සූත්‍රයේ “අණ්ඩජ ගුරුළන්” වෙනුවට “සංසේදජ ගුරුළන්” … / 37. 6 වෙනි සූත්‍රයේ “අණ්ඩජ ගුරුළන්” වෙනුවට “ ඕපපාතික ගුරුළන්” …",
+  "should": "“7 වෙනි සූත්‍රයේ” in both: suttas 27 and 37 are giving suttas (his 37 is headed “අන්නදායක ඕපපාතික සූත්‍රය”), which repeat his 7th, the first giving sutta (“7. දානුපකාර සූත්‍රය”), as the Nāga saṃyutta’s like instructions repeat its first giving sutta (11); his 6th is a ද්වයකාරී sutta",
+  "search": "6 වෙනි සූත්‍රයේ “අණ්ඩජ ගුරුළන්”",
+  "hits": []
+ },
+ {
+  "id": "PLA-039",
+  "head": "**PLA-039** · [vagga_2318.xml line 97](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2318.xml#L97) · Supaṇṇa saṃyutta §408–437, de Zoysa’s last instruction",
+  "given": "38 සිට 46 දක්වා සූත්‍රවලට යොදා ගතයුතු වචන 28 සිට 37 වෙනි සූත්‍රවලට යොදාගත් වචන මෙන් විය යුතුයි.",
+  "should": "“28 සිට 36 වෙනි”: nine suttas (38–46) take the words of the nine suttas 28–36; his 37 is the first of the opapātika set",
+  "search": "28 සිට 37 වෙනි",
+  "hits": []
+ },
+ {
+  "id": "PLA-043",
+  "head": "**PLA-043** · [vagga_2320.xml line 59](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2320.xml#L59) · Valāhaka saṃyutta §562–601, de Zoysa’s instruction for the ",
+  "given": "33. … “වාත වලාහක කොටසට අයත් දෙවියන්” යන වචන යෙදීමෙන් ඇතිවන්නේ 23 වෙනි සූත්‍රයයි.",
+  "should": "… ඇතිවන්නේ 33 වෙනි සූත්‍රයයි (the paragraph is numbered 33; his instructions for 13, 23 and 43 each name their own number, and the next line builds 34–42)",
+  "search": "“වාත වලාහක කොටසට අයත් දෙවියන්” යන වචන යෙදීමෙන් ඇතිවන්නේ 23 වෙනි සූත්‍රයයි.",
+  "hits": []
+ },
+ {
+  "id": "PLA-040",
+  "head": "**PLA-040** · [vagga_2321.xml line 89](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2321.xml#L89) · Vacchagotta saṃyutta §622–626 (Ananubodha), de Zoysa’s line",
+  "given": "16. රූපයෙහි අවබෝධය නැති නිසා ”",
+  "should": "“රූපයෙහි අනුබොධය නැති නිසා”, as his lines 17–20 (CST ananubodhā); “අවබෝධය” is his word for anabhisamaya (§617–621, line 11)",
+  "search": "16. රූපයෙහි අවබෝධය නැති නිසා",
+  "hits": []
+ },
+ {
+  "id": "PLA-041",
+  "head": "**PLA-041** · [vagga_2321.xml line 167](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2321.xml#L167) · Vacchagotta saṃyutta §652–656 (Appaccupekkhaṇa), de Zoysa",
+  "given": "46. රූපය නැවත නැවත නොලැබීම නිසා (නොබැලීම ලෙස නිවැරදි විය යුතුද?)",
+  "should": "an editor’s question left in the text (“should this be corrected to නොබැලීම?”); CST appaccupekkhaṇā, “not looking at again and again”, so නොබැලීම",
+  "search": "(නොබැලීම ලෙස නිවැරදි විය යුතුද?)",
+  "hits": []
+ },
+ {
+  "id": "PLA-046",
+  "head": "**PLA-046** · [vagga_2410.xml line 227](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2410.xml#L227) · Saḷāyatana saṃyutta §15, the mind",
+  "given": "… සිත පිළිබඳ යම්තාක් ආදීනවයක් වේද, එය මා විසින් ප්‍රඥාවෙන් මනාව දක්නා ලදී. මහණෙනි, මම යම්තාක් මේ සවැදෑරුම්වූ …",
+  "should": "the escape (නිස්සරණය) for the mind, as for the eye … the body in the paragraphs before it (CST: “Manassāhaṃ, bhikkhave, nissaraṇapariyesanaṃ acariṃ …”)",
+  "search": "මනාව දක්නා ලදී. මහණෙනි, මම යම්තාක් මේ සවැදෑරුම්වූ",
+  "hits": []
+ },
+ {
+  "id": "PLA-045",
+  "head": "**PLA-045** · [vagga_2412.xml line 264](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2412.xml#L264) · Mātugāma saṃyutta, Bala vagga (§304–307): the paragraph n",
+  "given": "304 “1. සුද්ධ සූත්‍රය” (a sutta CST does not have), 305 “2. විසාරද සූත්‍රය”, 306 “3. පසය්හ සූත්‍රය”, 307 “4. අභිභූය්‍ය සූත්‍රය” (with the Eka sutta inside it)",
+  "should": "CST numbers the Visārada sutta 304, Pasayha 305, Abhibhuyya 306 and Eka 307; the archive’s numbers for these three suttas are one too low (shown under CST’s numbers by plk\\_map)",
+  "search": "<span class=\"paranum\">305</span>",
+  "hits": [
+   [
+    "sn-2-5",
+    3,
+    8
+   ],
+   [
+    "sn-3-2",
+    52,
+    9
+   ],
+   [
+    "sn-4-2",
+    37,
+    11
+   ]
+  ]
+ },
+ {
+  "id": "PLA-048",
+  "head": "**PLA-048** · `vagga_2510.xml` lines [1525](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2510.xml#L1525), [1540](https://github.com/pathnirvana/pitaka.lk-archi",
+  "given": "para=\"171\" twice: an empty paragraph under “11. තසිනාසුත්තං” (line 1525), then the Ogha sutta (line 1540); the Ogha vagga's suttas numbered 171–180",
+  "should": "the Ogha vagga's suttas numbered 172–181, as CST",
+  "search": "para=\"171\"",
+  "hits": []
+ },
+ {
+  "id": "PLA-058",
+  "head": "**PLA-058** · [vagga_2511.xml line 1052](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2511.xml#L1052) · Bojjhaṅga saṃyutta, Ānāpāna vagga, §238 (his Saṃvega su",
+  "given": "…නිරෝධය ඇසුරුකළ, නිවනට නැමුණාවූ උපෙක්ඛා සම්බොජ්ඣංගය වඩයිද…",
+  "should": "…නිවනට නැමුණාවූ අට්ඨික සඤ්ඤාවෙන් යුත් උපෙක්ඛා සම්බොජ්ඣංගය… (as every other factor line of the six suttas; CST aṭṭhikasaññāsahagataṃ upekkhāsambojjhaṅgaṃ)",
+  "search": "නිවනට නැමුණාවූ උපෙක්ඛා සම්බොජ්ඣංගය වඩයිද, මහණෙනි, මෙසේ වඩනා ලද්දාවූ, මෙසේ බහුල කරන ලද්දාවූ අට්ඨිකසඤ්ඤාව මහත්වූ සංවේගය",
+  "hits": []
+ },
+ {
+  "id": "PLA-059",
+  "head": "**PLA-059** · [vagga_2511.xml line 1041](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2511.xml#L1041) · Bojjhaṅga saṃyutta, Ānāpāna vagga, §238 (his Yogakkhema",
+  "given": "මහණෙනි, මෙසේ බහුල කරන ලද අට්ඨික සඤ්ඤාව…",
+  "should": "මහණෙනි, මෙසේ වඩනා ලද්දාවූ, මෙසේ බහුල කරන ලද්දාවූ අට්ඨික සඤ්ඤාව… (CST evaṃ bhāvitā kho, bhikkhave, aṭṭhikasaññā evaṃ bahulīkatā; his other five suttas have both)",
+  "search": "උපෙක්ඛා සම්බොජ්ඣංගය වඩයිද, මහණෙනි, මෙසේ බහුල කරන ලද අට්ඨික සඤ්ඤාව",
+  "hits": []
+ },
+ {
+  "id": "PLA-049",
+  "head": "**PLA-049** · [vagga_2511.xml line 1353](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2511.xml#L1353) · Bojjhaṅga saṃyutta, Ogha vagga, the last sutta (CST §31",
+  "given": "the paragraph holds only its number under the sutta’s heading “10. උද්ධම්භාගිය සූත්‍රය”",
+  "should": "the sutta’s translation (CST writes this sutta out)",
+  "search": "<span class=\"paranum\">311</span>",
+  "hits": [
+   [
+    "sn-3-2",
+    54,
+    2
+   ],
+   [
+    "sn-4-2",
+    39,
+    6
+   ]
+  ]
+ },
+ {
+  "id": "PLA-050",
+  "head": "**PLA-050** · [vagga_2513.xml line 1033](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2513.xml#L1033) · Indriya saṃyutta, the second Gaṅgā peyyāla vagga (CST v",
+  "given": "the paragraph holds only its number under the heading “1-12. පාචීනාදිසුත්තද්වාදසකං” (the vagga heading “13. ගඞ්ගාපෙය්‍යාලවග්ගො” and the heading in Pāli)",
+  "should": "the translation (or de Zoysa’s instruction) for these suttas",
+  "search": "<span class=\"paranum\">597-608</span>",
+  "hits": []
+ },
+ {
+  "id": "PLA-051",
+  "head": "**PLA-051** · [vagga_2513.xml line 1050](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2513.xml#L1050) · Indriya saṃyutta, the last Ogha vagga (CST vagga 17, §6",
+  "given": "the paragraph holds only its number under the heading “1-10. ඕඝාදිසුත්තදසකං” (the vagga heading “17. ඕඝවග්ගො” and the heading in Pāli)",
+  "should": "the translation (or de Zoysa’s instruction) for these suttas",
+  "search": "<span class=\"paranum\">641-650</span>",
+  "hits": []
+ },
+ {
+  "id": "PLA-053",
+  "head": "**PLA-053** · [vagga_2515.xml line 40](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2515.xml#L40) · Bala saṃyutta, the closing lines after the Gaṅgā peyyāla va",
+  "given": "ඵසනා (“ඵසනා වර්ගය. (1-12. …”)",
+  "should": "ඒසනා (as his “9.පුනඒසනා වර්ගය” of the same saṃyutta, §792–802)",
+  "search": "ඵසනා වර්ගය. (1-12",
+  "hits": []
+ },
+ {
+  "id": "PLA-055",
+  "head": "**PLA-055** · [vagga_2521.xml line 1260](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2521.xml#L1260) · Sacca saṃyutta, the heading of vagga 11 (CST Pañcagatip",
+  "given": "“11. පක්‍ද්චම ආමකධඤ්ඤ වර්ගය”",
+  "should": "පඤ්චම (a slip of letters)",
+  "search": "පක්‍ද්චම ආමකධඤ්ඤ වර්ගය",
+  "hits": []
+ },
+ {
+  "id": "PLA-054",
+  "head": "**PLA-054** · `vagga_2521.xml` lines [1354](https://github.com/pathnirvana/pitaka.lk-archive/blob/master/main/text/sinh-aps/vagga_2521.xml#L1354), [1363](https://github.com/pathnirvana/pitaka.lk-archi",
+  "given": "§1187–1189: suttas 16 and 17 only, then “(මෙහි කොටසක් අඩුය)”; §1190–1192: only “(මෙහි කොටසක් අඩුය)”",
+  "should": "de Zoysa’s translation of sutta 18 and of suttas 19–21 (the file itself says a part is missing)",
+  "search": "(මෙහි කොටසක් අඩුය)",
+  "hits": []
+ }
+]

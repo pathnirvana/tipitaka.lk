@@ -1,0 +1,394 @@
+0	F		rendered later in the sentence (ලාමක අකුශලධර්මයෝ)
+1	G		පිණ්ඩාය not rendered
+2	G		උට්ඨායාසනා not rendered
+3	G		first සඞ්ඝෙ not rendered | SIDE typed චිරරාත්රයන්ගෙන් ×2, print චිරරාත්රඥයන්ගෙන්; මහත්වයට / මහත්ත්වයට
+4	G		the name සුදින්න not rendered
+5	C	පුත	print reads පුත
+6	G		කලන්දගාමං පිණ්ඩාය පාවිසි merged into the next clause
+7	G		සපදානං not rendered
+8	F		print කොම; on the ignore list
+9	F		free rendering
+10	G		අනෙකපරියායෙන රාගවිරාගාය not rendered
+11	G		දස අත්ථවසෙ පටිච්ච not rendered
+12	B	දිට්ඨධම්මිකානං	print has the same slip; Pāḷi
+13	A	කරන්නී	
+14	A	ජීවත්වන්නෙමි	
+15	C	සමානෝපාධ්‍යායයා	print has ...පාධ්යායයා
+16	A	හෙළිකිරීම	
+17	C		typed has තිරච්ඡානගත before පුරුෂයෝ, OCR not
+18	F		
+19	F		peyyāla
+20	F		peyyāla expansion
+21	A	භික්ෂූහු	
+22	F		peyyāla
+23	F		peyyāla
+24	C		number 25 / 24
+25	F		ignore list
+26	F		
+27	F		
+28	F		
+29	F		
+30	F		
+31	F		
+32	C		number 78 / 1
+33	C		number 79 / 2
+34	F		
+35	C		is the king's question in the Sinhala of the paragraph before?
+36	F		
+37	F		
+38	C	ඕචරකය	print ඕචරකය
+39	F		යේ නම් = if he goes
+40	C	+විහාර වස්තු	print has වස්තු විහාර වස්තු
+41	F		
+42	G		භික්ඛුං not rendered
+43	F		
+44	G		විස්සාස not in the uddāna rendering
+45	F		
+46	C	33	Pāḷi number: print 33
+47	F		
+48	F		
+49	F		
+50	F		
+51	F		
+52	F		
+53	C		number 146 / 148
+54	C		rendered at the end of the simile?
+55	A	වග්ගුමුදා	Pāḷi; print and list 5
+56	C		as 54
+57	F		
+58	F		
+59	C	+sentence	typed lost: තෙපි කෙසේ නම් උවසුහට මරණයෙහි ගුණ වැණූහු ද හිස් පුරුෂයෙනි
+60	A	ජීවිතා	
+61	A	සත්ථහාරකං	
+62	A	දුජ්ජීවිතෙන	
+63	B	බිහිසුණු	print same
+64	F		
+65	C	කීර්‍ත්තිය?	print කීර්ත්තිය with a conjunct?
+66	C	=65	
+67	C	=65	
+68	B	දූතෙන	print same; Pāḷi word quoted
+69	C	=65	
+70	C	=65	
+71	C		pācittiya / pārājika - which case
+72	F		
+73	F		
+74	F		
+75	F		
+76	F		
+77	B	සමයෙන	Pāḷi; print same
+78	F		
+79	C		number 65 / 63 64
+80	F		| SIDE typed පරිජිඇවත් print පරිජිඇවැත්
+81	F		
+82	F		
+83	A	ලාභී	
+84	C	+sentence	typed lost: මෙ කරුණෙන් කාබුන් මරණින් මතු ... නිරයට පැමිණෙන්නේ ය හිස් පුරුෂයෙනි
+85	F		
+86	C	පාරාජිකෝ	
+87	C	තෘතීයධ්‍යානය	
+88	C	සම්‍යක්ප්‍රධානය	
+89	F		
+90	F		
+91	F		
+92	F		
+93	F		
+94	F		
+95	F		
+96	F		
+97	F		
+98	A	නිරාවරණය	
+99	F		
+100	F		
+101	F		
+102	F		
+103	B	සකදාගාමිඵලයට	print same
+104	A	මහණහට	
+105	F		uddāna
+106	A	නිච්ඡවිඅතිචාරිණි	
+107	A	සම්භාවනා	
+108	F		translator's addition
+109	F		
+110	C		ඇවත = āvuso? print OCR ඇවැත
+111	C	අනුල්ලපනාධිප්‍රාය	split word
+112	F		
+113	F		
+114	G		අනුපතිත්වා අනුපතිත්වා not rendered
+115	C	+අසුචි	print: දෙ අතින් අසුචි බුදින
+116	G		වෙහාසං ගච්ඡන්තිං not rendered
+117	F		
+118	G		තස්ස කම්මස්ස විපාකෙන not rendered | SIDE හෙරණ / print හෙරණක්
+119	F		කැසුබු = turtle
+120	G		සඞ්ගාමෙ not rendered
+121	F		
+122	A	සුපිනන්තා	
+123	G		අධිවචනං not rendered
+124	F		
+125	C	රාගූපත්ථම්භේ	
+126	C	උච්චාලිඞ්ගපාණකදට්ඨූපත්ථම්භේ	
+127	C	සඟවෙසෙස්	ignore list has සඟවෙසස් as correct; OCR සඟවෙසෙස්
+128	F		peyyāla
+129	C		paragraph boundary: the Sinhala of this sentence opens the next entry
+130	C	=129	
+131	F		
+132	F		
+133	F		
+134	G		මොචනාධිප්පායස්ස not rendered
+135	C		number 35 / 36
+136	C	බිම්බෝහන	
+137	F		කා = kāya (as in කාබුන්)
+138	G		විගරහි බුද්ධො භගවා not rendered
+139	F		
+140	C	උපාදාය	Pāḷi; print උපාදාය
+141	F		
+142	A	අභිනිප්පීළනා	
+143	C	ඡුපන	
+144	A	අභිනිප්පීළනා	
+145	C	ඡුපන	
+146	A	ප්‍රතිකර්ෂණය	
+147	C		paṇḍakassa / itthiyā
+148	C		
+149	F		
+150	C	-ස්පර්ශ කෙරෙයි ද	typed repeats it
+151	F		
+152	F		uddāna
+153	C	දුහිතෘප්‍රේමයෙන්	
+154	C		බුහුනැනියන්ගේ?
+155	F		
+156	F		
+157	F		
+158	F		
+159	F		
+160	G		ආචික්ඛති පි not rendered
+161	C	ඕභාසෙය්‍ය	
+162	G		ද්වෙ මග්ගෙ not rendered
+163	G		ආදිස්ස not rendered
+164	F		
+165	C	රළුලොම්	
+166	F		
+167	G		කුලූපගො not rendered
+168	C	+උත්සාහවත් කරවීය	print has it
+169	G		විගරහි not rendered
+170	C		appatirūpaṃ not rendered; typed Pāḷi අප්පති රූපං split
+171	A	පරිචරෙය්‍ය	
+172	C		dukkaṭa / thullaccaya - which case
+173	A	තිරිසන්ගතයා	
+174	F		
+175	F		
+176	F		
+177	A	සමාපජ්ජෙය්‍ය	
+178	F		ignore list
+179	C	පහිණාති	Pāḷi
+180	C		
+181	F		
+182	C		
+183	F		
+184	C		
+185	C		
+186	F		
+187	C		
+188	A	භෝගවාසිනී	
+189	G		වීමංසති පච්චාහරති not rendered | SIDE print has ඔදපත්තකිනී before ඔහටචුම්බටා
+190	C		
+191	B	මාතාපිතුරක්ඛිතාවක්	
+192	F		
+193	C		
+194	G		රාජගහෙ not rendered
+195	G		ධමනිසන්ථතගත්තං not rendered
+196	F		
+197	F		
+198	G		සඤ්ඤාචිකාය not rendered
+199	B	කාරෙය්‍ය	print same
+200	F		translator adds හෝ කරවා throughout
+201	F		
+202	F		
+203	F		
+204	A	සඟවෙසෙස්	
+205	C	දෙ දුකුළාඇවැතෙක්	
+206	A	අදෙසිතවත්ථුක	
+207	C	කාරකානං	Pāḷi
+208	C	කාරකානං	Pāḷi
+209	G		අනාරම්භා not rendered
+210	C		
+211	C		
+212	A	අත්තුද්දෙසං	
+213	G		සස්සාමිකං not rendered
+214	F		
+215	C		Pāḷi payoge once or twice
+216	F		
+217	F		
+218	F		
+219	F		
+220	C		
+221	F		| SIDE දුකුළැඇවැත් / print දුකුළාඇවැත්
+222	C		second sentence: print සපරික්කමන, typed අපරික්කමන again
+223	G		සඞ්ඝස්ස not rendered
+224	C		Sinhala has a sentence the Pāḷi entry lacks - paragraph boundary?
+225	G		සපුත්තදාරො not rendered
+226	F		print same; old 3rd plural
+227	G		අධොමුඛා not rendered
+228	F		
+229	C	+භික්ෂූහු ඒ	print: මෙත්තියභුම්මජක භික්ෂූහු ඒ භික්ෂූන්ට
+230	F		
+231	G		පාරාජිකං ධම්මං අජ්ඣාපන්නොති not rendered
+232	C	-අසන ලද්දෙහි	typed has it, OCR not
+233	F		
+234	F		
+235	F		
+236	F		
+237	F		
+238	A	අනොකාසං	Pāḷi
+239	F		
+240	F		
+241	A	මෛථුනධර්මපාරාජිකාපත්තිය	| SIDE අදින්නාදානපරාජිකාපත්තියට / print අදින්නාදානපාරාජිකාපත්තියට
+242	A	අදත්තාදානපාරාජිකාපත්තියට	
+243	A	ක්ෂත්‍රියයෙක්	
+244	C		Pāḷi: print has ඉත්ථන්නාමස්ස සද්ධිවිහාරිකො මයා දිට්ඨො ?
+245	G		තපොගුණා චාවෙය්යං not rendered
+246	C	කොචි	
+247	C	උපාදින්නො	
+248	A	කටමොරකතිස්සකං	Pāḷi
+249	F		
+250	G		පඤ්චහි not rendered
+251	A	දක්වා	
+252	A	ම	
+253	G		දුතියම්පි වත්තබ්බො තතියම්පි වත්තබ්බො not rendered
+254	F		
+255	F		
+256	F		
+257	C	ලජ්ජී	print ලජ්ජී; ignore list has ලජ්ජි
+258	C	උද්දේසපරියාපන්නේසු සික්ඛාපදේසු	
+259	G		අත්තානං අවචනීයං කරොති not rendered
+260	C		
+261	C		
+262	C		
+263	C		Pāḷi lacks නච්චන්තියාපි ගායන්ති
+264	G		පුබ්බෙ not rendered
+265	F		
+266	F		
+267	F		| SIDE පබ්බාජනියකර්මය / print පබ්බාජනීයකර්මය
+268	A	හමු	and වූවාහු joined
+269	A	ධර්මකර්මයෙහි	
+270	A	කුලයක්	
+271	A	කුමරිය	
+272	C	එකුල	print එකුල (that family)
+273	F		පිළින = acknowledging
+274	A	අලංකම්මනියේ	
+275	A	නිසජ්ජං	
+276	F		
+277	C		second sentence: print සිටියෙමි ?
+278	A	පටිච්ඡන්නං	
+279	F		
+280	A	අලඤ්ච	
+281	A	දුට්ඨුල්ලාහි	
+282	A	ඔභාසිතුං	
+283	A	නිසජ්ජං	
+284	F		
+285	A	යුත්තේ	
+286	C		
+287	F		
+288	G		භික්ඛූනං not rendered
+289	C		Pāḷi spacing / ූ
+290	G		අඤ්ජලිං පග්ගහෙත්වා not rendered
+291	A	අවිප්පවාසසම්මුතිය	
+292	A	සඞ්ඝයාට	
+293	A	නිට්ඨිතචීවරස්මිං	
+294	A	තිචීවරෙන	| SIDE විප්පවස්යෙය / print විප්පවසෙය්‍ය
+295	F		list 14 lengthened it
+296	F		
+297	G		ද්වාරමූලෙ වා not rendered
+298	A	අවිප්‍රයුක්ත	
+299	A	නිට්ඨිතචීවරස්මිං	
+300	A	උබ්භතස්මිං	
+301	A	ඛිප්පමෙව	
+302	A	චීවරං	
+303	A	නික්ඛිපිතබ්බං	
+304	F		උනු = ūna
+305	C		නො misplaced: avilutte viluttasaññī
+306	F		
+307	F		
+308	A	සික්ඛමානාවක	
+309	C	+භික්ෂූන්ට	print has භික්ෂූන්ට
+310	A	පාරිවට්ටකචීවරං	Pāḷi
+311	X		already corrected
+312	A	පාරිවට්ටකා	Pāḷi
+313	A	මහඇගියකින්	
+314	C		paragraph boundary
+315	C	=314	
+316	F		
+317	A	තුච්ඡ	
+318	X		already corrected
+319	A	නිසැඟි	
+320	F		translator's addition
+321	C	චෙසො	
+322	A	අප්පවාරිතො	
+323	F		
+324	F		translation choice
+325	F		
+326	F		
+327	A	පනෙව	
+328	A	උද්දිස්ස	
+329	A	කරණු	
+330	F		
+331	C	චෙසො	
+332	A	චීවරචේතාපන්නෙහි	
+333	A	උභෝව	
+334	A	සන්තා	
+335	A	පනෙව	
+336	A	තබා	
+337	G		the Buddha's question සච්චං කිර තුම්හෙ ... කාතුන්ති not rendered
+338	F		
+339	F		
+340	F		
+341	G		පරෙහි විප්පකතං පරෙහි පරියොසාපෙති not rendered
+342	F		
+343	F		
+344	A	ද්වෙ	
+345	C		Pāḷi lacks අඤ්ඤෙන කතං පටිලභිත්වා පරිභුඤ්ජති ආපත්ති දුක්කටස්ස ?
+346	G		අඤ්ජලිං පග්ගහෙත්වා not rendered
+347	A	ඡබ්බස්සානි	
+348	G		අඤ්ඤස්සත්ථාය කරොති වා කාරාපෙති වා not rendered
+349	C	+නො	print: නො එළඹෙයි
+350	C	අපි	
+351	C	+භාග්‍යවතුන් විසින්	
+352	C		Pāḷi ථිරභාවාය: typed has it, OCR and Sinhala not
+353	A	එළකලෝමානි	
+354	A	විජටාපෙන්තිපි	Pāḷi
+355	C	+මහණෙනි	
+356	F		
+357	F		
+358	C		Pāḷi ඡබ්බග්ගියෙ භික්ඛූ: typed has it, OCR and Sinhala not
+359	C	මී හෝ පැණි හෝ	
+360	C	ඡඩ්ඩෙහි	Pāḷi
+361	F		ලිය යුතු
+362	A	ගණුදෙනුවට	
+363	A	වූ	
+364	A	අතික්කාමයතො	
+365	A	ම	
+366	A	විඤ්ඤත්තිය	
+367	F		
+368	C		Pāḷi නිස්සග්ගියං missing?
+369	A	බිම්සර	
+370	A	දැකුම්කලු	
+371	A	තණසුඹුළුව	
+372	C	සන්නිධිකාරකං	
+373	A	පරිභුඤ්ජිතබ්බානි	
+374	C		නො ඉක්මිනැ: atikkantasaññī
+375	C		
+376	C		
+377	A	ගණී නම්	
+378	C	=358	
+379	G		සාමං not rendered
+380	A	සුවීත	
+381	A	සුවිතච්ඡිත	
+382	A	වායාපෙය්‍ය	
+383	C	අප්පවාරිතො	print same?
+384	F		
+385	C	ඡාරත්තපරමං	
+386	F		
+387	A	ජානන්ති	
+388	C	පරිත්‍යාග	pariccattaṃ; print same?
+389	A	සිත	
+390	F		
+391	F		
+392	A	උබ්භතස්මිං	
+393	F		print form throughout
