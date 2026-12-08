@@ -45,6 +45,21 @@
         </div>
       </div>
     </template>
+    <!-- the discussion forum: another site, so it opens in a new window (in the apps: in the device's browser, as every
+         link to another site does). Shown in the apps too: it is not another way of getting the app -->
+    <h2 class="mb-2 mt-6 text-[1.15em] text-primary">දහම් සාකච්ඡා</h2>
+    <p class="mb-2">ධර්මය පිළිබඳ ප්‍රශ්න ඇසීමට හා සාකච්ඡා කිරීමට දහම් සාකච්ඡා වෙබ් අඩවියට පිවිසෙන්න.</p>
+    <div class="-mx-1.5 flex flex-wrap">
+      <div class="w-full p-1.5 sm:w-1/2">
+        <a :href="FORUM_URL" target="_blank" rel="noopener" data-testid="forum-link" class="card flex h-full items-center hover:border-primary">
+          <IconForum class="mr-2.5 shrink-0 text-[28px] text-primary" />
+          <span class="min-w-0 leading-tight">
+            <span class="block text-[0.8em] text-muted">ask.tipitaka.lk</span>
+            <span class="block truncate">දහම් සාකච්ඡා - ප්‍රශ්න හා පිළිතුරු</span>
+          </span>
+        </a>
+      </div>
+    </div>
     <p class="mt-6 text-[0.85em] text-muted">
       සරල සිංහල පරිවර්තනය දැනට සූත්‍ර පිටකයේ දීඝ, මජ්ඣිම, සංයුත්ත සහ අඞ්ගුත්තර නිකාය සහ ඛුද්දක නිකායේ බොහෝ ග්‍රන්ථ සඳහා ඇත.
       විනය සහ අභිධර්ම පිටක වල පාළි පාඨය පමණක් ඇත.
@@ -58,6 +73,7 @@ import IconMenu from '~icons/mdi/menu'
 import IconAndroid from '~icons/mdi/android'
 import IconApple from '~icons/mdi/apple'
 import IconWindows from '~icons/mdi/microsoft-windows'
+import IconForum from '~icons/mdi/forum-outline'
 import { isStoreApp } from '@/data/source'
 import { useSettings } from '@/stores/settings'
 import { SITE_NAME } from '@p/site'
@@ -66,6 +82,7 @@ useHead({ title: 'මුල් පිටුව / Home' })
 const settings = useSettings()
 const asset = (p: string) => import.meta.env.BASE_URL + p
 const storeApp = isStoreApp()
+const FORUM_URL = 'https://ask.tipitaka.lk/'
 const downloads = [
   { name: 'Android', from: 'Google Play', icon: IconAndroid, href: 'https://play.google.com/store/apps/details?id=lk.pitaka.saralatipitaka' },
   { name: 'iPhone / iPad', from: 'App Store', icon: IconApple, href: 'https://apps.apple.com/app/id1434955293' },

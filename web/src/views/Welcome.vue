@@ -33,6 +33,20 @@
       </div>
     </div>
     </template>
+    <!-- the discussion forum: another site, so it opens in a new window (in the apps: in the device's browser, as every
+         link to another site does). Shown in the apps too: it is not another way of getting the app -->
+    <div class="banner mb-4 mt-6 border-info">ධර්මය පිළිබඳ ප්‍රශ්න ඇසීමට හා සාකච්ඡා කිරීමට දහම් සාකච්ඡා වෙබ් අඩවියට පිවිසෙන්න.</div>
+    <div class="-mx-1.5 flex flex-wrap">
+      <div class="w-full p-1.5 sm:w-1/2">
+        <a :href="FORUM_URL" target="_blank" rel="noopener" data-testid="forum-link" class="flex items-center rounded-lg border border-line bg-surface px-3 py-2 hover:border-primary hover:bg-surface2">
+          <IconForum class="mr-2.5 shrink-0 text-[28px] text-primary" />
+          <span class="min-w-0 leading-tight">
+            <span class="block text-xs text-muted">ask.tipitaka.lk</span>
+            <span class="block truncate">දහම් සාකච්ඡා - ප්‍රශ්න හා පිළිතුරු</span>
+          </span>
+        </a>
+      </div>
+    </div>
   </div>
 </template>
 
@@ -42,12 +56,14 @@ import IconAndroid from '~icons/mdi/android'
 import IconApple from '~icons/mdi/apple'
 import IconWindows from '~icons/mdi/microsoft-windows'
 import IconLaptop from '~icons/mdi/laptop'
+import IconForum from '~icons/mdi/forum-outline'
 import LogoBuddhaJayanthi from '@/components/LogoBuddhaJayanthi.vue'
 import LogoBoLeaf from '@/components/LogoBoLeaf.vue'
 import { isStoreApp } from '@/data/source'
 useHead({ title: 'Welcome / පිළිගනිමු' })
 const storeApp = isStoreApp()
 const asset = (p: string) => import.meta.env.BASE_URL + p
+const FORUM_URL = 'https://ask.tipitaka.lk/'
 const downloads = [
   { name: 'Android', from: 'Google Play', icon: IconAndroid, href: 'https://play.google.com/store/apps/details?id=lk.tipitaka.main' },
   { name: 'iPhone / iPad', from: 'App Store', icon: IconApple, href: 'https://apps.apple.com/app/id6615068500' },
