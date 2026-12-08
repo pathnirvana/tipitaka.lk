@@ -231,7 +231,8 @@ log(`done; $${spent.toFixed(2)} used in this run; ${ledger.size} terms`)
 // was made. It measures the error rate of the book; an entry with a major error takes the auditor's correction.
 if (!pages) {
   const RATE = Number(arg('--audit-rate') ?? 0.02), RUN = 4
-  const auditFile = path.join(dir, 'audit.jsonl')
+  // (--audit-keys <keys.json>: audit exactly these entries, e.g. the first occurrences of repeated passages; its own record file)
+  const auditFile = path.join(dir, arg('--audit-keys') ? 'audit-keys.jsonl' : 'audit.jsonl')
   type Au = { batch: string; keys: string[]; items: { i: number; errors: { kind: string; severity: string; note: string }[]; si?: string }[]; applied: string[]; refused: string[]; usage: { costUsd: number } }
   const audits = new Map(readJsonl<Au>(auditFile).map(a => [a.batch, a]))
   // (the same sample on every run: a generator seeded by the prefix)
@@ -245,6 +246,7 @@ if (!pages) {
     for (const b of byFile) { if (at < b.es.length) { x = b; break } at -= b.es.length }
     for (let i = at; i < Math.min(at + RUN, x.es.length); i++) if (!picked.get(x.f)!.has(i)) { picked.get(x.f)!.add(i); n++ }
   }
+  if (arg('--audit-keys')) { const ks = new Set<string>(JSON.parse(fs.readFileSync(arg('--audit-keys')!, 'utf-8'))); for (const x of byFile) picked.set(x.f, new Set(x.es.map((e, i) => ks.has(e.key) ? i : -1).filter(i => i >= 0))) }
   const AUDIT_TASK = `## Task: audit
 Each entry under # ENTRIES has a NEW text: a rewrite of its BJT made under the rules above. The entries are a sample of a
 book: they come in short runs, and one run does not follow from the one before it. For every entry list the errors of NEW
