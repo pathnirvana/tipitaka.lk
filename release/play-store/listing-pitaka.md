@@ -5,22 +5,16 @@ Signed with the same upload key as lk.tipitaka.main (`scripts/android-assets.sh 
 bundle in `/Volumes/2TB/Android/SaralaTipitaka-v3`, README-v3.md there).
 
 ## Release (Production → Create new release)
-Upload `/Volumes/2TB/Android/SaralaTipitaka-v3/app/build/outputs/bundle/release/app-release.aab` (version 3.0.2, code 31;
+Upload `/Volumes/2TB/Android/SaralaTipitaka-v3/app/build/outputs/bundle/release/app-release.aab` (version 3.0.3, code 32;
 the store app was 2.2, code 22).
 
 **Release notes** (si-LK, 500):
 
-• සරල සිංහල පරිවර්තනය දැන් මුළු ත්‍රිපිටකයටම: විනය පිටකය, අභිධර්ම පිටකය සහ ඛුද්දක නිකායේ ඉතිරි ග්‍රන්ථ එක් කළා
-• පාළි පෙළ මුද්‍රිත බුද්ධ ජයන්ති සංස්කරණය සමඟ සසඳා අකුරු වැරදි දහස් ගණනක් නිවැරදි කළා
-• තවත් සජ්ඣායනා
-• දහම් සාකච්ඡා වෙබ් අඩවියට (ask.tipitaka.lk) සබැඳියක්
+• පෙර සංස්කරණයේ ඔබ තරු යෙදූ සූත්‍ර යාවත්කාලීන කිරීමෙන් පසුවත් තරු යෙදූ සූත්‍ර ලැයිස්තුවේ දිස්වෙයි
 
 **Release notes** (en-US):
 
-• The simple Sinhala translation now covers the whole Tipiṭaka: the Vinaya, the Abhidhamma and the rest of the Khuddaka Nikāya added
-• The Pāḷi text checked against the printed Buddha Jayanthi edition, with thousands of typing errors corrected
-• More recitations
-• A link to the discussion forum ask.tipitaka.lk
+• The suttas you starred in the earlier version of the app are in your starred list again after the update
 
 ## Main store listing (Grow → Store presence → Main store listing)
 

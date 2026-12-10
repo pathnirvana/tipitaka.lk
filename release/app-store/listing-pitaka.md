@@ -43,10 +43,7 @@ Light, sepia, green and dark themes, adjustable text size, bookmarks and a readi
 
 **What's new** (4000):
 
-• The simple Sinhala translation now covers the whole Tipiṭaka: the Vinaya, the Abhidhamma and the rest of the Khuddaka Nikāya added
-• The Pāḷi text checked against the printed Buddha Jayanthi edition, with thousands of typing errors corrected
-• More recitations
-• A link to the discussion forum ask.tipitaka.lk
+• The suttas you starred in the earlier version of the app are in your starred list again after the update
 
 - Support URL: https://pitaka.lk · Marketing URL: https://pitaka.lk/main/
 - Copyright: 2026 Path Nirvana Foundation
