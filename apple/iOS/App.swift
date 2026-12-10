@@ -77,7 +77,7 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
             config.userContentController.addUserScript(WKUserScript(source: js, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         }
         #endif
-        webView.load(URLRequest(url: URL(string: start)!))
+        OldStorage.read(for: webView) { [weak webView] in webView?.load(URLRequest(url: URL(string: start)!)) }
     }
 
     override var preferredStatusBarStyle: UIStatusBarStyle { lightContent ? .lightContent : .darkContent }
@@ -109,6 +109,81 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
 
     // the web content process can be ended by the system (memory): reload instead of a blank page
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) { webView.reload() }
+}
+
+/// The apps before 3.0 showed their pages from file URLs, so their stars and settings are in the localStorage of
+/// file://, which app://tipitaka can not see. It is read once from a file page in a hidden web view (the first start
+/// after the update) and given to the web app as window.__oldStorage, a JSON string of {key: value}
+/// (web/src/composables/oldStorage.ts; pitaka.lk: web-pitaka/src/composables/oldBookmarks.ts).
+enum OldStorage {
+    static let done = "old-storage-read"
+    private static var reader: Reader? // alive while it reads
+    #if DEBUG
+    private static var seeder: WKWebView?
+    #endif
+
+    static func read(for webView: WKWebView, then: @escaping () -> Void) {
+        let page = FileManager.default.temporaryDirectory.appendingPathComponent("old-storage.html")
+        #if DEBUG // a test of the update: simctl launch … -seedOldStorage 15100,15110 leaves those ids as the old app would; the next start reads them
+        if let ids = UserDefaults.standard.string(forKey: "seedOldStorage") {
+            let seed = "[" + ids + "]"
+            UserDefaults.standard.removeObject(forKey: done)
+            try? "<script>var r;try{localStorage.setItem('main-bookmarks', \(jsString(seed)));r='seeded '+localStorage.getItem('main-bookmarks')}catch(e){r='seed failed '+e}window.webkit.messageHandlers.seeded.postMessage(r)</script>".write(to: page, atomically: true, encoding: .utf8)
+            let config = WKWebViewConfiguration()
+            config.userContentController.add(SeedLog(), name: "seeded")
+            seeder = WKWebView(frame: .zero, configuration: config)
+            seeder?.loadFileURL(page, allowingReadAccessTo: page.deletingLastPathComponent())
+            return then()
+        }
+        #endif
+        guard !UserDefaults.standard.bool(forKey: done) else { return then() }
+        let html = "<script>var o={};try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);o[k]=localStorage.getItem(k)}}catch(e){}"
+            + "window.webkit.messageHandlers.oldStorage.postMessage(JSON.stringify(o))</script>"
+        guard (try? html.write(to: page, atomically: true, encoding: .utf8)) != nil else { return then() }
+        let r = Reader(webView: webView, then: then)
+        reader = r
+        let config = WKWebViewConfiguration() // the default data store, as the old app's
+        config.userContentController.add(r, name: "oldStorage")
+        r.hidden = WKWebView(frame: .zero, configuration: config)
+        r.hidden?.loadFileURL(page, allowingReadAccessTo: page.deletingLastPathComponent())
+        DispatchQueue.main.asyncAfter(deadline: .now() + 4) { r.finish(nil) } // never wait longer; tried again next start
+    }
+
+    #if DEBUG
+    final class SeedLog: NSObject, WKScriptMessageHandler {
+        func userContentController(_ c: WKUserContentController, didReceive m: WKScriptMessage) { NSLog("old storage: %@", String(describing: m.body)) }
+    }
+    #endif
+
+    final class Reader: NSObject, WKScriptMessageHandler {
+        weak var webView: WKWebView?
+        var hidden: WKWebView?
+        private var then: (() -> Void)?
+        init(webView: WKWebView, then: @escaping () -> Void) { self.webView = webView; self.then = then }
+
+        func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {
+            finish(message.body as? String ?? "{}")
+        }
+
+        func finish(_ json: String?) {
+            guard let then else { return }
+            #if DEBUG
+            NSLog("old storage: %@", json ?? "timeout")
+            #endif
+            self.then = nil
+            hidden?.configuration.userContentController.removeScriptMessageHandler(forName: "oldStorage")
+            hidden = nil
+            OldStorage.reader = nil
+            if let json {
+                UserDefaults.standard.set(true, forKey: OldStorage.done)
+                if json != "{}", let webView { // to one page load only
+                    let js = "try{if(location.protocol=='app:'&&!localStorage.getItem('old-storage-given')){localStorage.setItem('old-storage-given','1');window.__oldStorage=\(jsString(json))}}catch(e){}"
+                    webView.configuration.userContentController.addUserScript(WKUserScript(source: js, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+                }
+            }
+            then()
+        }
+    }
 }
 
 /// window.webkit.messageHandlers.tipitaka.postMessage({id, request}) → engine.query on a background queue →

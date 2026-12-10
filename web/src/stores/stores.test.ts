@@ -166,6 +166,27 @@ describe('bookmarks', () => {
     b.toggle(fromList)
     expect(Object.values(b.bookmarks).map(x => x.type)).toEqual(['paragraph']) // the paragraph's own star stays
   })
+  it('stars of the app before the update (handed over by the shell) come back once, older first', () => {
+    const star = (key: string) => ({ key, language: 'pali', eInd: null, type: null, text: null, hText: null })
+    localStorage.setItem(BOOKMARKS_KEY, JSON.stringify({ 'an-3::pali': star('an-3') }))
+    const w = window as unknown as { __oldStorage?: string }
+    w.__oldStorage = JSON.stringify({ [BOOKMARKS_KEY]: JSON.stringify({ 'an-2::pali': star('an-2'), 'an-3::pali': star('an-3') }), other: 'x' })
+    setActivePinia(createPinia())
+    expect(Object.keys(useBookmarks().bookmarks)).toEqual(['an-2::pali', 'an-3::pali'])
+    expect(Object.keys(JSON.parse(localStorage.getItem(BOOKMARKS_KEY)!))).toEqual(['an-2::pali', 'an-3::pali'])
+    w.__oldStorage = 'not json'
+    setActivePinia(createPinia())
+    expect(useBookmarks().count).toBe(2)
+    delete w.__oldStorage
+  })
+  it('addOlder: stars from an older list, without the suttas already starred', () => {
+    const b = useBookmarks()
+    const star = (key: string) => ({ key, language: 'sinh' as const, eInd: null, type: null, text: null, hText: null, file: key })
+    b.toggle({ ...star('an-2'), eInd: [0, 3], type: 'heading', text: 'x' })
+    expect(b.addOlder([star('an-1'), star('an-2'), star('an-3')])).toBe(2)
+    expect(Object.keys(b.bookmarks)).toEqual(['an-1::sinh', 'an-3::sinh', 'an-2:0-3:sinh'])
+    expect(b.addOlder([star('an-1')])).toBe(0)
+  })
   it('stars saved twice for a sutta (before 2026-10) are shown once, the heading kept', () => {
     localStorage.setItem(BOOKMARKS_KEY, JSON.stringify({
       'an-2::pali': { key: 'an-2', language: 'pali', eInd: null, type: null, text: null, hText: null },

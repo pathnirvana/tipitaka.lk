@@ -114,3 +114,20 @@ test('next / previous sutta: one sutta at a time, its url under /main', async ({
   await expect(page).toHaveURL(/\/main\/dn-1$/)
   await expect(page.locator(text)).toHaveCount(1)
 })
+
+test('the stars of the old Sarala Tipitaka site and app (main-bookmarks: its node ids) become stars here, once', async ({ page }) => {
+  await page.goto('./')
+  // 15100 = dn-1-1; 15110 = dn-1-2 is not in the fixture; 99999999 was never an id
+  await page.evaluate(() => { localStorage.removeItem('pitaka.lk-old-bookmarks-migrated'); localStorage.setItem('main-bookmarks', '[15100,15110,99999999,15100]') })
+  await page.goto('bookmarks')
+  const items = page.getByTestId('bookmark-item')
+  await expect(items).toHaveCount(1)
+  await expect(items.first().getByTestId('tipitaka-link')).toBeVisible()
+  expect(await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('pitaka.lk-bookmarks-1')!)))).toEqual(['dn-1-1::sinh'])
+  // a star taken off does not come back
+  await items.first().getByTestId('bookmark').click()
+  await expect(items).toHaveCount(0)
+  await page.reload()
+  await expect(page.getByTestId('bookmarks-message')).toBeVisible()
+  await expect(items).toHaveCount(0)
+})

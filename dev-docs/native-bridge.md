@@ -43,6 +43,17 @@ The macOS App Store app is the Wails desktop app (`server/desktop.go`) in the sa
 (universal purchase): the Go universal binary replaces the placeholder executable of the `Tipitaka-macOS` target, so Xcode
 signs, archives and uploads it. The Windows app is the same Wails app in an MSIX (`scripts/build-desktop.sh windows`).
 
+### The storage of the apps before 3.0
+
+The apps before 3.0 showed their pages from file URLs; 3.0 serves them at `app://tipitaka`, another origin, so the old
+localStorage (stars, settings) is out of the web app's reach. On the first start after the update `OldStorage` in
+`App.swift` reads it from a file page in a hidden web view and gives it to the next page load as `window.__oldStorage`
+(a JSON string of `{key: value}`, once). The web app takes from it what it knows: tipitaka.lk its stars
+(`web/src/stores/bookmarks.ts`), pitaka.lk the old Sarala Tipitaka stars (`main-bookmarks`, numeric node ids:
+`web-pitaka/src/composables/oldBookmarks.ts`, which also reads that key from its own localStorage on the website and
+on Android, where the origin did not change). Test on a simulator (debug build): `simctl launch <device> com.pitaka.lk
+-seedOldStorage 15100,15110` writes the ids as the old app would, the next launch (`-start /bookmarks`) shows the stars.
+
 ## Apple's text engine
 Safari, every iOS browser and app, and the Mac app shape text with CoreText. Abhaya Uni builds before 2026-10-26 lost the
 second consonant of a bandi pair there when a vowel sign followed ("සමූහන්ති" read "සමූහන"); the fonts repo

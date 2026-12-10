@@ -33,6 +33,7 @@ import { viewport } from '@/composables/breakpoints'
 import { useLayout, TREE_WIDTH, APP_BAR } from '@/composables/layout'
 import { startStats } from '@/composables/stats'
 import { SITE_NAME } from './site'
+import { migrateOldBookmarks } from './composables/oldBookmarks'
 
 const ui = useUi(), route = useRoute(), router = useRouter()
 useSettings()
@@ -44,6 +45,7 @@ const { narrow, treeColumn, contentRight, dictBottom } = useLayout()
 
 onMounted(() => {
   useAudio().init()
+  migrateOldBookmarks()
   if (route.name !== 'Home') document.getElementById('ssr')?.remove()
 })
 </script>

@@ -7,6 +7,7 @@ import { ref, computed } from 'vue'
 import { BOOKMARKS_KEY } from '@shared/constants'
 import { bookmarkKey, type EInd } from '@shared/routes'
 import { loadJson, saveJson } from '@/composables/storage'
+import { oldJson } from '@/composables/oldStorage'
 import { useTree } from './tree'
 import { countFeature } from '@/composables/stats'
 
@@ -39,6 +40,12 @@ function dedupeSuttas(all: Record<string, Bookmark>): Record<string, Bookmark> {
 
 export const useBookmarks = defineStore('bookmarks', () => {
   const bookmarks = ref<Record<string, Bookmark>>(dedupeSuttas(loadJson<Record<string, Bookmark>>(BOOKMARKS_KEY) || {}))
+  // the stars of the app before the update, where its storage is handed over (given once: composables/oldStorage.ts)
+  const before = oldJson<Record<string, Bookmark>>(BOOKMARKS_KEY)
+  if (before && typeof before === 'object' && !Array.isArray(before)) {
+    const merged = dedupeSuttas({ ...before, ...bookmarks.value })
+    if (Object.keys(merged).length > Object.keys(bookmarks.value).length) { bookmarks.value = merged; saveJson(BOOKMARKS_KEY, merged) }
+  }
   const resolvedFiles = ref<Record<string, string>>({}) // node key -> file for legacy bookmarks without `file`
   const byPos = computed(() => {
     const m = new Map<string, string>()
@@ -80,5 +87,14 @@ export const useBookmarks = defineStore('bookmarks', () => {
     saveJson(BOOKMARKS_KEY, next)
   }
 
-  return { bookmarks, count, isStarred, toggle, resolveLegacy }
+  /** stars from elsewhere (an older app's list) placed before the present ones; the suttas already starred are left out */
+  function addOlder(list: Bookmark[]): number {
+    const older: Record<string, Bookmark> = {}
+    for (const b of list) if (!isStarred(b)) older[b.eInd ? bookmarkKey(b.key, b.eInd, b.language) : `${b.key}::${b.language}`] = b
+    const n = Object.keys(older).length
+    if (n) { bookmarks.value = { ...older, ...bookmarks.value }; saveJson(BOOKMARKS_KEY, bookmarks.value) }
+    return n
+  }
+
+  return { bookmarks, count, isStarred, toggle, addOlder, resolveLegacy }
 })
