@@ -215,7 +215,7 @@ func (s *stats) handlePage(w http.ResponseWriter, r *http.Request) {
 		}
 		crows.Close()
 	}
-	ct := statTable{Title: "Countries", Note: "unique visitors (DB-IP country lite)"}
+	ct := statTable{Title: "Countries", Note: "unique visitors (the country Cloudflare names)"}
 	for c, ns := range countries {
 		ct.Rows = append(ct.Rows, row(countryFlag(c), func(p string) int64 { return ns[col[p]] }))
 	}
@@ -361,5 +361,5 @@ footer { margin: 32px 0 8px; color: var(--muted); font-size: 12px; } footer a { 
 <h2>Top search terms – {{short .Period}}</h2><p class="note">choose another {{.By}} with the column headers above</p>
 <div class="terms">{{range .Terms}}<div><h3>{{.Title}}</h3>{{if .Top}}<ol>{{range .Top}}<li>{{.Q}} <span>{{.N}}</span></li>{{end}}</ol>{{else}}<p class="note">none</p>{{end}}</div>{{end}}</div>
 
-<footer>Anonymous counts only: no addresses or visitor ids are stored. Countries: <a href="https://db-ip.com">IP Geolocation by DB-IP</a> (CC BY 4.0).</footer>
+<footer>Anonymous counts only: no addresses or visitor ids are stored. Countries: as named by Cloudflare.</footer>
 </main></body></html>`))

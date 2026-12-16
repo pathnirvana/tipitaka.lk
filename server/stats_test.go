@@ -4,69 +4,41 @@ import (
 	"io"
 	"net/http"
 	"net/http/httptest"
-	"net/netip"
-	"os"
 	"path/filepath"
 	"strings"
 	"testing"
-	"time"
 )
 
-const testGeo = `0.0.0.0,0.255.255.255,ZZ
-1.0.0.0,1.0.0.255,AU
-1.0.1.0,1.255.255.255,LK
-2.0.0.0,255.255.255.255,ZZ
-::,2001:db7:ffff:ffff:ffff:ffff:ffff:ffff,ZZ
-2001:db8::,2001:db8:ffff:ffff:ffff:ffff:ffff:ffff,TH
-2001:db9::,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,ZZ
-`
-
-func TestGeo(t *testing.T) {
-	path := filepath.Join(t.TempDir(), "country.csv")
-	os.WriteFile(path, []byte(testGeo), 0o644)
-	g, err := loadGeo(path)
-	if err != nil {
-		t.Fatal(err)
-	}
-	for ip, want := range map[string]string{"1.0.0.7": "AU", "1.0.1.0": "LK", "1.200.3.4": "LK", "8.8.8.8": "", "0.1.2.3": "",
-		"2001:db8::1": "TH", "::ffff:1.0.0.9": "AU", "2001:db9::1": ""} {
-		if got := g.country(netip.MustParseAddr(ip)); got != want {
-			t.Errorf("%s: %q, want %q", ip, got, want)
+func TestCountry(t *testing.T) {
+	s := &stats{}
+	for _, c := range []struct{ remote, header, want string }{
+		{"127.0.0.1:4000", "LK", "LK"}, {"127.0.0.1:4000", "th", "TH"}, {"127.0.0.1:4000", "XX", ""}, {"127.0.0.1:4000", "T1", ""},
+		{"127.0.0.1:4000", "", ""}, {"127.0.0.1:4000", "LKA", ""},
+		{"203.0.113.5:4000", "LK", ""}, // not through nginx: the header is anybody's
+	} {
+		r := httptest.NewRequest("GET", "/", nil)
+		r.RemoteAddr = c.remote
+		if c.header != "" {
+			r.Header.Set("CF-IPCountry", c.header)
 		}
-	}
-	if (*geoDB)(nil).country(netip.MustParseAddr("1.0.0.7")) != "" {
-		t.Error("no database: no country")
-	}
-
-	r := httptest.NewRequest("GET", "/", nil)
-	r.RemoteAddr = "203.0.113.5:4000"
-	r.Header.Set("X-Real-IP", "1.0.0.7")
-	if clientIP(r).String() != "203.0.113.5" {
-		t.Error("X-Real-IP is only trusted from nginx on this machine")
-	}
-	r.RemoteAddr = "127.0.0.1:4000"
-	if clientIP(r).String() != "1.0.0.7" {
-		t.Error("X-Real-IP through nginx")
+		if got := s.country(r); got != c.want {
+			t.Errorf("%s %q: %q, want %q", c.remote, c.header, got, c.want)
+		}
 	}
 }
 
 func TestStats(t *testing.T) {
 	dir := t.TempDir()
-	geo := filepath.Join(dir, "country.csv")
-	os.WriteFile(geo, []byte(testGeo), 0o644)
 	app := newTestApp(t, "../e2e/fixtures")
-	if err := app.stats.start(filepath.Join(dir, "metrics.db"), geo, "secret"); err != nil {
+	if err := app.stats.start(filepath.Join(dir, "metrics.db"), "secret"); err != nil {
 		t.Fatal(err)
-	}
-	for deadline := time.Now().Add(5 * time.Second); app.stats.geo.Load() == nil && time.Now().Before(deadline); {
-		time.Sleep(10 * time.Millisecond)
 	}
 	h := app.Handler()
 	const browser = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/141.0 Safari/537.36"
 	do := func(method, url, ua, body string) (*http.Response, string) {
 		req := httptest.NewRequest(method, url, strings.NewReader(body))
 		req.RemoteAddr = "127.0.0.1:5000"
-		req.Header.Set("X-Real-IP", "1.0.1.9") // LK
+		req.Header.Set("CF-IPCountry", "LK")
 		req.Header.Set("User-Agent", ua)
 		rec := httptest.NewRecorder()
 		h.ServeHTTP(rec, req)

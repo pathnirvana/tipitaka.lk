@@ -155,12 +155,6 @@ fi
 for db in $DBS; do upload_db "$db" "$PREV_DB"; done
 "$RSYNC" -az server/bin/tipitaka_lk_linux_amd64 "$HOST:$REL/tipitaka_lk"
 remote "chmod +x $REL/tipitaka_lk"
-# the country database of the statistics (server/geo.go): DB-IP's country lite file of the month, fetched on the
-# server once it is out (as tipitaka.app's deploy)
-[ "$FLAVOR" != lk ] || remote "mkdir -p $BASE/geo && cd $BASE/geo && f=dbip-country-lite-\$(date -u +%Y-%m).csv.gz && { [ -s \$f ] \
-  || { curl -fsS -o \$f.part https://download.db-ip.com/free/\$f && mv \$f.part \$f && ln -sfn \$f country.csv.gz \
-       && ls -1 dbip-*.csv.gz | grep -vx \$f | xargs -r rm -f; } \
-  || { rm -f \$f.part; echo 'geoip: no DB-IP file for this month yet, keeping the last one'; }; }"
 
 say "3/6 testing the new release on port $STAGE_PORT"
 if [ "$FLAVOR" = pitaka ]; then
@@ -229,7 +223,8 @@ if remote "grep -q 'proxy_pass http://localhost:8400;' $NGINX"; then
       || { echo "nginx change failed - restoring"; remote_tty "sudo cp /tmp/tipitaka.lk.conf.bak $NGINX"; exit 1; }
   fi
 fi
-# the statistics need the visitor's address for the country (server/geo.go: X-Real-IP from nginx on this machine)
+# nginx passes the visitor's address on (X-Real-IP; since Cloudflare proxies the site that is Cloudflare's address and the
+# country of the statistics is Cloudflare's CF-IPCountry header, server/stats.go)
 if remote "grep -q 'proxy_pass http://127.0.0.1:8400;' $NGINX && ! grep -q 'X-Real-IP' $NGINX"; then
   echo "nginx does not pass the visitor's address (the countries of /stats). Proposed change:"
   echo "    proxy_pass http://127.0.0.1:8400;  ->  proxy_pass http://127.0.0.1:8400; proxy_set_header X-Real-IP \$remote_addr;"

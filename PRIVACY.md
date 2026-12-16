@@ -19,9 +19,12 @@ Android, iPhone සහ iPad මෘදුකාංග) සඳහා ද මෙම
 - වෙබ් අඩවිය වැඩිදියුණු කිරීමට, එහි භාවිතය නිර්නාමිකව ගණන් කෙරේ: දිනපතා මුළු ගණන් පමණි – පැමිණි අය (නව හෝ නැවත
   පැමිණි), ඔවුන්ගේ රටවල්, ඔවුන්ගේ උපාංග වර්ගය (Android, iPhone / iPad, Mac, Windows, Linux; දුරකථන, ටැබ්ලට් හෝ පරිගණක),
   විවෘත කළ පිටු, භාවිත කළ අංග, සෙවූ සහ තේරුම බැලූ වචන. ඔබේ IP ලිපිනය, හැඳුනුම් අංකයක් හෝ එක් අයෙකු තවත් අයෙකුගෙන් වෙන්
-  කර හඳුනා ගත හැකි කිසිවක් ගබඩා නොකෙරේ. රට, අපගේ සේවාදායකයේ ඇති DB-IP දත්ත ගබඩාවකින් සොයා ගනී
-  ([IP Geolocation by DB-IP](https://db-ip.com)); වෙනත් සේවාවකින් නොවිමසයි. Android, iOS සහ පරිගණක මෘදුකාංග කිසිවක් නොයවයි.
-- වෙබ් අඩවිය cookies භාවිතා නොකරයි; සැකසුම් සහ තරු යෙදූ සූත්‍ර ඔබේ බ්‍රවුසරයේ ගබඩා වේ.
+  කර හඳුනා ගත හැකි කිසිවක් ගබඩා නොකෙරේ. වෙබ් අඩවිය ඔබ වෙත ළඟා වන්නේ Cloudflare හරහා ය (ස්වයංක්‍රීය
+  bot වලින් අපගේ සේවාදායකය ආරක්ෂා කිරීමට): ඕනෑම වෙබ් අඩවියක සේවාදායකයක් මෙන් Cloudflare ඔබේ IP ලිපිනය දකින අතර එය
+  [ඔවුන්ගේ රහස්‍යතා ප්‍රතිපත්තිය](https://www.cloudflare.com/privacypolicy/) අනුව හසුරුවයි; ඔබේ රට අපගේ සේවාදායකයට දන්වන්නේ ද
+  Cloudflare ය. වෙනත් සේවාවකින් නොවිමසයි. Android, iOS සහ පරිගණක මෘදුකාංග කිසිවක් නොයවයි.
+- වෙබ් අඩවිය තමන්ගේ cookies භාවිතා නොකරයි; සැකසුම් සහ තරු යෙදූ සූත්‍ර ඔබේ බ්‍රවුසරයේ ගබඩා වේ. Cloudflare හි bot ආරක්ෂාවට
+  අවශ්‍ය cookie එකක් Cloudflare විසින් තැබිය හැක.
 
 ## ළමයින්
 මෙය සියලු වයස් සඳහා සුදුසු වන අතර ළමයින් ඇතුළු කිසිවෙකුගෙන් පෞද්ගලික තොරතුරු එකතු නොකරයි.
@@ -53,10 +56,12 @@ its use.
 - The website counts its use anonymously, to see which parts are used and how to improve them: daily totals of
   visitors (new or returning), their countries, their kind of device (Android, iPhone / iPad, Mac, Windows, Linux;
   phone, tablet or computer), the pages opened, the features used, and the words searched for or looked up. Only these
-  totals are kept, never your IP address, an id or anything that tells one visitor from another. Our server finds the
-  country of your IP address in a copy of the DB-IP country database ([IP Geolocation by DB-IP](https://db-ip.com)); no
-  other service is asked. The Android, iOS and desktop apps send nothing.
-- The website sets no cookies; settings and bookmarks are stored in your browser.
+  totals are kept, never your IP address, an id or anything that tells one visitor from another. The website reaches you through
+  Cloudflare, which keeps automated traffic away from our server: Cloudflare sees your IP address, as the server of any
+  website does, handles it under [its privacy policy](https://www.cloudflare.com/privacypolicy/), and tells our server
+  the country; no other service is asked. The Android, iOS and desktop apps send nothing.
+- The website sets no cookies of its own; settings and bookmarks are stored in your browser. Cloudflare may set a
+  cookie that its protection against automated traffic needs.
 
 ### Children
 The Buddha Jayanthi Tipitaka is suitable for all ages and collects no personal data from anyone, including children.

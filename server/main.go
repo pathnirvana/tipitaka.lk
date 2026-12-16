@@ -37,7 +37,7 @@ func serverMain() {
 	flavorName := flag.String("flavor", "lk", "lk: tipitaka.lk; pitaka: the pitaka.lk reader, served under /main; open: open.tipitaka.lk, the pāḷi in other scripts (flavor.go)")
 	flag.StringVar(&PublishedVersion, "published-version", PublishedVersion, "version reported to apps by /tipitaka-query/version")
 	metrics := flag.String("metrics", "", "sqlite db for the usage statistics of the website (empty: none, as in the desktop app)")
-	geo := flag.String("geoip", "", "DB-IP country csv(.gz) for the countries of the statistics")
+	flag.String("geoip", "", "not used any more (the country comes from Cloudflare); still in the systemd unit")
 	flag.Parse()
 	// collect when the heap has grown by half, not Go's default of doubling: the droplet is short of memory, not of
 	// CPU (2026-12: about 30 MB less for 1.5% more CPU on tipitaka.app). GOGC in the environment still decides.
@@ -60,7 +60,7 @@ func serverMain() {
 	if err != nil {
 		log.Fatal(err)
 	}
-	if err := app.stats.start(*metrics, *geo, os.Getenv("STATS_PASSWORD")); err != nil {
+	if err := app.stats.start(*metrics, os.Getenv("STATS_PASSWORD")); err != nil {
 		log.Fatal(err)
 	}
 	// localhost, not 127.0.0.1: the recitation CDN allows only the origins http://localhost:8400 (and tipitaka.lk) - CORS
