@@ -240,7 +240,7 @@ func (a *App) renderIndex(ctx context.Context, path string) ssrPage {
 	}
 	art.WriteString(`</article>`)
 
-	var dataJSON bytes.Buffer
+	var dataJSON strings.Builder
 	enc := json.NewEncoder(&dataJSON) // escapes < > & so the payload can not close the script tag
 	enc.Encode(data)
 
@@ -273,10 +273,8 @@ func (a *App) renderIndex(ctx context.Context, path string) ssrPage {
 	}
 	fmt.Fprintf(&head, `<script type="application/ld+json">%s</script>`, jsonStr(ld))
 
-	out := titleRe.ReplaceAllLiteralString(base, "<title>"+html.EscapeString(fullTitle)+"</title>")
-	out = descRe.ReplaceAllLiteralString(out, "")
-	out = strings.Replace(out, "</head>", head.String()+"</head>", 1)
-	out = appDivRe.ReplaceAllLiteralString(out, art.String()+`<div id="app"></div><script type="application/json" id="ssr-data">`+strings.TrimSpace(dataJSON.String())+`</script>`)
+	out := fillPage(base, "<title>"+html.EscapeString(fullTitle)+"</title>", head.String(),
+		art.String(), `<div id="app"></div><script type="application/json" id="ssr-data">`, strings.TrimSpace(dataJSON.String()), `</script>`)
 	return ssrPage{200, out}
 }
 
@@ -366,5 +364,5 @@ func (a *App) serveIndex(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "text/html; charset=utf-8")
 	w.Header().Set("Cache-Control", "no-cache")
 	w.WriteHeader(page.status)
-	w.Write([]byte(page.html))
+	w.Write(stringBytes(page.html))
 }

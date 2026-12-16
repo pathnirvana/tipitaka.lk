@@ -115,6 +115,10 @@ type ssrCache struct {
 	items    map[string]ssrPage
 }
 
+// ssrCacheBytes: small, because the cache is most of what the server keeps in memory and it answers few requests
+// (crawlers ask for every page once; tipitaka.app: 8% hits with 32 MB), 2026-12
+const ssrCacheBytes = 4 << 20
+
 func newSSRCache(maxBytes int) *ssrCache {
 	return &ssrCache{maxBytes: maxBytes, items: map[string]ssrPage{}}
 }

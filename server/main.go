@@ -10,6 +10,7 @@ import (
 	"net/http"
 	"os"
 	"path/filepath"
+	"runtime/debug"
 	"strings"
 	"sync"
 	"time"
@@ -38,6 +39,11 @@ func serverMain() {
 	metrics := flag.String("metrics", "", "sqlite db for the usage statistics of the website (empty: none, as in the desktop app)")
 	geo := flag.String("geoip", "", "DB-IP country csv(.gz) for the countries of the statistics")
 	flag.Parse()
+	// collect when the heap has grown by half, not Go's default of doubling: the droplet is short of memory, not of
+	// CPU (2026-12: about 30 MB less for 1.5% more CPU on tipitaka.app). GOGC in the environment still decides.
+	if os.Getenv("GOGC") == "" {
+		debug.SetGCPercent(50)
+	}
 	if u := os.Getenv("TIPITAKA_LATEST_VERSION_URL"); u != "" {
 		LatestVersionURL = u
 	}
@@ -162,7 +168,7 @@ func NewApp(cfg Config) (*App, error) {
 	if !ok {
 		return nil, fmt.Errorf("unknown flavor %q", cfg.Flavor)
 	}
-	a := &App{cfg: cfg, fl: fl, site: strings.TrimRight(cfg.Site, "/"), guard: newGuard(), ssr: newSSRCache(32 << 20)}
+	a := &App{cfg: cfg, fl: fl, site: strings.TrimRight(cfg.Site, "/"), guard: newGuard(), ssr: newSSRCache(ssrCacheBytes)}
 	if a.site == "" {
 		a.site = fl.site
 	}

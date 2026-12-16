@@ -191,9 +191,7 @@ func (a *App) renderScriptPage(ctx context.Context, base string, r route, node e
 	fmt.Fprintf(&head, `<script type="application/ld+json">%s</script>`, jsonStr(ld))
 
 	out := htmlTagOpenRe.ReplaceAllLiteralString(base, fmt.Sprintf(`<html lang="%s" data-script="%s">`, tag, script))
-	out = titleRe.ReplaceAllLiteralString(out, "<title>"+html.EscapeString(fullTitle)+"</title>")
-	out = descRe.ReplaceAllLiteralString(out, "")
-	out = strings.Replace(out, "</head>", head.String()+"</head>", 1)
-	out = appDivRe.ReplaceAllLiteralString(out, art.String()+`<div id="app"></div><script type="application/json" id="ssr-data">`+jsonStr(data)+`</script>`)
+	out = fillPage(out, "<title>"+html.EscapeString(fullTitle)+"</title>", head.String(),
+		art.String(), `<div id="app"></div><script type="application/json" id="ssr-data">`, jsonStr(data), `</script>`)
 	return ssrPage{200, out}
 }
