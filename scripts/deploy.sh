@@ -28,7 +28,7 @@ while [ $# -gt 0 ]; do
   esac
 done
 HOST=${DEPLOY_HOST:-tipitaka.lk}
-KEEP=${DEPLOY_KEEP:-3}                          # releases kept on the server
+KEEP=${DEPLOY_KEEP:-2}                          # releases kept on the server
 case "$FLAVOR" in
   lk) BASE=${DEPLOY_BASE:-www/tipitaka.lk}      # relative to the remote home
     SITE=${DEPLOY_SITE:-https://tipitaka.lk} SERVICE=tipitaka_lk STAGE_PORT=8499 PORT=8400

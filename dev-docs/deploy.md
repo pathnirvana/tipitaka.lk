@@ -12,7 +12,7 @@ files are hard linked from the previous release. A failed upload or staging test
 leaves the live site untouched; a failed health check after the switch rolls back automatically.
 
 Server layout: `~/www/tipitaka.lk/releases/<ts>/{tipitaka_lk,dist,db}`, `~/www/tipitaka.lk/current` -> live release,
-the last 3 releases are kept. nginx proxies to `127.0.0.1:8400`.
+the last 2 releases are kept. nginx proxies to `127.0.0.1:8400`.
 
 systemd (same scheme as tipitaka.app, which shares the 1 GB droplet): `server/tipitaka_lk.service` (`Restart=always`,
 `GOMEMLIMIT`, `MemoryHigh`/`MemoryMax` so a crawler surge can not push the other sites into swap) and a watchdog
