@@ -26,7 +26,7 @@ for lst, title in (('auto', 'Auto list: the typed text departs from the print (p
 G = [(n, c) for n, c in sorted(dec.items()) if c[1] == 'G' and n not in edited]
 out += [f'## Gaps in the book: Pāḷi words the printed Sinhala does not render (no change, {len(G)})', '', '| # | place | Pāḷi | note |', '|--|--|--|--|']
 for n, c in G: out.append(f"| {n} | {link(fl[n])} | {cell(fl[n]['pali'])} | {cell(c[3].split('| SIDE')[0])} |")
-T = {190: 'the Sinhala repeats the ඡන්දවාසිනී cycle; the Pāḷi is the ධනක්කීතා cycle', 220: 'third case: Sinhala අනාරම්භ වූ සපරික්කමන වූ ... සඟවෙසෙස්ඇවැත්; Pāḷi අනාරම්භං අපරික්කමනං ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස', 184: 'Sinhala lacks භෝගවාසිනී ද in the first pair (so in the print)', 187: 'as 184', 193: 'the 7th combination (න පතිගණ්හාති න වීමංසති පච්චාහරති) is not in the printed Sinhala', 261: 'ලාසෙන්තියාපි ගායන්ති / වාදෙන්ති are not in the printed Sinhala', 262: 'as 261', 148: 'තිරච්ඡානගතසඤ්ඤී is not in the printed Sinhala', 185: 'ඉත්ථන්නාමං සපරිදණ්ඩං බ්රූහි not rendered'}
+T = {int(k): v for k, v in json.load(open(f'{HERE}/{prefix}/book.json')).get('notes', {}).items()}
 out += ['', f'## Other errors of the printed Sinhala, no simple fix proposed ({len(T)})', '', '| # | place | note |', '|--|--|--|']
 for n, t in sorted(T.items()): out.append(f"| {n} | {link(fl[n])} | {cell(t)} |")
 rest = [n for n in sorted(dec) if n not in edited and dec[n][1] != 'G' and n not in T]

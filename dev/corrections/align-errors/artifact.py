@@ -9,12 +9,13 @@ sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', 'pali-prin
 from diff import BOOK, OCR, TEXT
 from pdiff import words, k
 from view import links, find, tokenize
-from apply import load, pat, LAST, ZW, zwj
+from apply import load, pat, tables, ZW, zwj
 SCANS = '/Volumes/2TB/node/pitaka.lk/bjt/newbooks'
 ALIGN = os.path.join(HERE, '..', '..', 'alignments')
-CSTF = '/Volumes/2TB/node/critical/pali-sources/cst/deva master/vin01m.mul.xml'
+CSTD = '/Volumes/2TB/node/critical/pali-sources/cst/deva master/'
 WORD = re.compile(r'\{[^}\n]+\}|[඀-෿‍]+(?:(?:\*\*|__)[඀-෿‍]+)*|\d+')
 prefix, out = sys.argv[1], sys.argv[2]; os.makedirs(out + '/crops', exist_ok=True)
+CFG = json.load(open(f'{HERE}/{prefix}/book.json')); LAST, _ = tables(prefix)
 tree = json.load(open(os.path.join(HERE, '..', '..', '..', 'e2e', 'legacy', 'goldens', 'tree.json')))
 by = collections.defaultdict(list)
 for kk, v in tree.items(): by[v[5]].append((tuple(v[3]), kk, v[0]))
@@ -66,9 +67,11 @@ def crop(name, f, para, side, t0, t1):
 
 # ---- CST
 DEVA = dict(zip('अआइईउऊएओकखगघङचछजझञटठडढणतथदधनपफबभमयरलवसहळंािीुूेो्', 'අආඉඊඋඌඑඔකඛගඝඞචඡජඣඤටඨඩඪණතථදධනපඵබභමයරලවසහළංාිීුූෙෝ'))
-raw = open(CSTF, 'rb').read().decode('utf-16'); raw = raw[raw.find('<body'):]
-raw = re.sub(r'<note>.*?</note>', '', raw, flags=re.S); raw = re.sub(r'<[^>]+>', ' ', raw)
-cst = re.findall('[඀-෿]+', ''.join(DEVA.get(c, c) for c in re.sub('[​-‍]', '', raw)))
+cst = []
+for cf in CFG['cst']:
+    raw = open(CSTD + cf, 'rb').read().decode('utf-16'); raw = raw[raw.find('<body'):]
+    raw = re.sub(r'<note>.*?</note>', '', raw, flags=re.S); raw = re.sub(r'<[^>]+>', ' ', raw)
+    cst += re.findall('[඀-෿]+', ''.join(DEVA.get(c, c) for c in re.sub('[​-‍]', '', raw)))
 def cn(w):   # comparison form: BJT nasal letters against CST, vowel length
     w = re.sub('\\*\\*|__|‍', '', w)
     return w.replace('ූ', 'ු').replace('ී', 'ි').replace('ඞ්', 'ං').replace('ඤ්', 'ං').replace('ණ්', 'ං').replace('න්', 'ං').replace('ම්', 'ං')
@@ -100,24 +103,28 @@ def cst_at(toks, t0, t1):
 # ---- items
 EV = {'print': 'Typing slip: the print has the proposed word.'}
 fl = json.load(open(f'{HERE}/{prefix}/flags.json')); items = []; seen = collections.Counter()
+DEC = {int(l.split('\t')[0]): l.rstrip('\n').split('\t') for l in open(f'{HERE}/{prefix}/dec.tsv')}
 for e in load(prefix):
     d = doc(e['file']); pi, ei = map(int, e['para'].split(':')); sidek = 'pali' if e['side'] == 'p' else 'sinh'
     text = d['pages'][pi][sidek]['entries'][ei]['text']; ms = list(pat(e['frm']).finditer(text))
     m = ms[-1] if e['n'] in LAST else ms[0]
     sp = spans(text); ts = [i for i, (a, b) in enumerate(sp) if a < m.end() and b > m.start()] or [min(range(len(sp)), key=lambda i: abs(sp[i][0] - m.start()))]
-    seen[e['n']] += 1; iid = f"{e['n']}" + ('' if seen[e['n']] == 1 else 'b')
+    seen[e['n']] += 1; iid = re.sub('[^0-9A-Za-z-]', '-', f"{e['n']}") + ('' if seen[e['n']] == 1 else 'b')
     kf = crop(iid, e['file'], e['para'], e['side'], ts[0], ts[-1])
     kk, name = key(e['file'], e['para'])
     ev = e['ev'].strip(); reason = EV.get(ev, ev[0].upper() + ev[1:])
+    if not reason.endswith('.'): reason += '.'
+    if e.get('every') and len(ms) > 1: reason += f' The word is corrected at all {len(ms)} places in this paragraph.'
     if reason.startswith('Scan'): reason = 'Read on the scan' + reason[4:]
     if reason.startswith('Print'): reason = 'Typing slip: the print has the proposed word' + (reason[5:] or '.')
     it = dict(id=iid, cat=e['list'], side=e['side'], file=e['file'], key=kk, name=name, page=e['page'], frm=m.group(0), to=zwj(e['to'], e['side']),
               a=text[max(0, m.start() - 70):m.start()], b=text[m.end():m.end() + 70], reason=reason, scan=kf, crop=bool(kf))
+    it['book'] = (DEC.get(e['n'], ['', ''])[1] == 'B') if isinstance(e['n'], int) else not ev.lower().startswith('print')
     if e['side'] == 'p':
         toks = tokenize(text); c = cst_at(toks, ts[0], ts[-1]); it['cst'] = c if c and '⟦' in c else None
     items.append(it)
 dec = {int(l.split('\t')[0]): l.rstrip('\n').split('\t') for l in open(f'{HERE}/{prefix}/dec.tsv')}
-T = {190: 'The Sinhala repeats the ඡන්දවාසිනී cycle; the Pāḷi is the ධනක්කීතා cycle.', 220: 'Third case: the Sinhala has අනාරම්භ වූ සපරික්කමන වූ ... සඟවෙසෙස්ඇවැත්; the Pāḷi අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.', 184: 'The Sinhala lacks භෝගවාසිනී ද in the first pair.', 187: 'The Sinhala lacks භෝගවාසිනී in the first pair.', 193: 'The seventh combination (න පතිගණ්හාති න වීමංසති පච්චාහරති, ආපත්ති දුක්කටස්ස) is not in the printed Sinhala.', 261: 'ලාසෙන්තියාපි ගායන්ති and ලාසෙන්තියාපි වාදෙන්ති are not in the printed Sinhala.', 148: 'තිරච්ඡානගතසඤ්ඤී is not in the printed Sinhala.', 185: 'ඉත්ථන්නාමං සපරිදණ්ඩං බ්රූහි is not rendered.'}
+T = {int(k): v for k, v in CFG.get('notes', {}).items()}
 edited = {e['n'] for e in load(prefix)}; al = {}; cards = {c['n']: c for c in json.load(open(f'{HERE}/{prefix}/cards.json'))}
 for n in sorted(dec):
     if n in edited or not (dec[n][1] == 'G' or n in T): continue

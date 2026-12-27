@@ -1,0 +1,55 @@
+# Proposals for the book gaps: n|from|to|why
+# `from` is the typed Sinhala as it stands (ZWJ may be left out), unique in the entry; `to` fills the gap.
+# Page numbers in `why` are pages of the printed Sinhala (Pāḷi page + 1).
+1|භික්ෂුසඞ්ඝයාගේ යෑම|භික්ෂුසඞ්ඝයාගේ පිඬු පිණිස යෑම|පිණ්ඩාය is "පිඬු පිණිස" everywhere in this volume (pp. 239, 245, 247).
+2|තෙරණුවෝ පොරෝණය|තෙරණුවෝ හුනස්නෙන් නැගී පොරෝණය|උට්ඨායාසනා is "හුනස්නෙන් නැගී" in this volume (pp. 425, 437, 451).
+4|2. කලන්ද සිටුපුත් තෙමේ|2. සුදින්න නම් වූ කලන්ද සිටුපුත් තෙමේ|The name is given in the next paragraphs of the same page: "සුදින්න නම් වූ කලන්දපුත් තෙමේ" (§4).
+6|ගෙණ කලන්දසිටුගමෙහි|ගෙණ කලන්දසිටුගමට පිඬු පිණිස පිවිසියේ ය. කලන්දසිටුගමෙහි|The Sinhala joins two Pāḷi clauses into one and drops "entered Kalandagāma for alms". The same pair of clauses is rendered in full on p. 609: "පිලින්දිගමට පිඬු පිණිස පිවිසියේ ය. පිලින්දිගමෙහි ගෙපිළිවෙළින් පිඬු පිණිස හැසිරෙණුයේ".
+7|කලන්දසිටුගමෙහි පිඬු පිණිස හැසිරෙන්නේ|කලන්දසිටුගමෙහි ගෙපිළිවෙළින් පිඬු පිණිස හැසිරෙන්නේ|සපදානං is "ගෙපිළිවෙළින්" in the same phrase on p. 609 (twice).
+10|විසින් මදාදිය|විසින් නොයෙක් ලෙසින් රාගවිරාගය පිණිස, මදාදිය|The same sentence is complete on p. 47 (§35): "මා විසින් නොයෙක් ලෙසින් රාගවිරාගය පිණිස ධර්‍මය දේශනා කරණ ලද්දේ නො වේ ද". Here ධර්‍මය දේශනා කරණ ලද්දේ already stands at the end of the sentence, so only these words are missing.
+11|විනයානුග්‍රහය පිණිස, භික්ෂූන්ට|විනයානුග්‍රහය පිණිස ය යන මේ දස හිතවිශේෂයන්ගේ නිෂ්පත්තිය පිණිස භික්ෂූන්ට|Taken word for word from the same formula at the first pārājika (p. 49), which is otherwise identical to this paragraph.
+42|මහණෙක් ‘මේ නම් ඇත්තේ මේ නම් බඩුව|මහණෙක් මහණකුට ‘මේ නම් ඇත්තේ මේ නම් බඩුව|භික්ඛු භික්ඛුං ආණාපෙති is "මහණෙක් මහණකුට …" in the parallel passage of the third pārājika (p. 165).
+44|ඛාදනීය නිසා එකෙකි. තවත්|ඛාදනීය නිසා එකෙකි. විස්සාස නිසා එකෙකි. තවත්|The summary verse counts the cases by their Pāḷi key words (ථවිකා, භිසි, ඛාදනීය, සසඤ්ඤා); the විස්සාස case (the one that ends "විශ්වාසග්‍රාහයෙ ඇවැත් නොවේ", p. 135) is left out of the count. No parallel to copy; the wording follows the neighbouring "ඛාදනීය නිසා එකෙකි".
+114|උකුස්සෝ ද තුඩින්|උකුස්සෝ ද ලුහුබැඳ ලුහුබැඳ තුඩින්|අනුපතිත්වා අනුපතිත්වා is "ලුහුබැඳ ලුහුබැඳ" in the first of these stories (p. 247).
+116|ගැවසුනු, අඟනක්|ගැවසුනු, අහස යන අඟනක්|වෙහාසං ගච්ඡන්තිං is "අහස යන" two paragraphs earlier on the same page ("අහස යන සිවිනැති අඟනක් දිටිමි", §45).
+118|ඕ තොමෝ බොහෝ ගණන්|ඕ තොමෝ ඒ කර්‍ම විපාකයෙන් බොහෝ ගණන්|තස්ස කම්මස්ස විපාකෙන is "ඒ කර්‍ම විපාකයෙන්" in the first of these stories (p. 247).
+120|ලදහයි ජය බෙරය|ලදහයි යුදබිමෙහි ද ජය බෙරය|සඞ්ගාමෙ ච ("and on the battlefield") has no rendering. There is no parallel passage; the wording is mine, after "යුද කරන්නේ" in the sentence before. Least certain of the proposals.
+123|නම් කිරීමකි. එයිනුදු|නම් කිරීමකි. අධිවචනයෙකි. එයිනුදු|The same definition has both words on p. 483: "නාමකර්‍ම යි අධිවචන යි".
+134|එසමයෙහි රහසඟ|එසමයෙහි මුදන රිසියැති රහසඟ|මොචනාධිප්පායස්ස is "මුදන රිසියැති" in the cases just before (p. 285, §6 and §7).
+138|උදායී කීය.|උදායී කීය. භාග්‍යවත් බුදුරජානන් වහන්සේ ගැරහූ සේක.|විගරහි බුද්ධො භගවා is "භාග්‍යවත් බුදුරජානන් වහන්සේ ගැරහූ සේක" in this volume (pp. 159, 197).
+148|විමති ඇත්තේ ... ස්ත්‍රියක|විමති ඇත්තේ ... තිරිසන්ගතයෙක යන හැඟීම් ඇත්තේ ... ස්ත්‍රියක|One of the four abbreviated cases is missing. තිරච්ඡානගතසඤ්ඤී is "තිරිසන්ගතයෙක යන හැඟීම් ඇත්තේ" on p. 335.
+160|පුළුවුස්නේත් වෙයි. අනුසස්නේත්|පුළුවුස්නේත් වෙයි. කියන්නේත් වෙයි. අනුසස්නේත්|ආචික්ඛති පි is "කියන්නේත් වෙයි" where the list is repeated on p. 323.
+162|යනු: ගරහයි|යනු: දෙමග ගරහයි|The definition just before it has the word: "ගුණ කියයි යනු: දෙමග ගුණ කියයි" (same page).
+163|මඩලින් යට ගුණ කියයි|මඩලින් යට ඇරැබ ගුණ කියයි|ආදිස්ස is "ඇරැබ" in the same construction on this page and the one before ("වසමග පසමග ඇරැබ ගුණ කියයි ද").
+167|සැවැත්නුවර බොහෝ කුලයන්|සැවැත්නුවර කුලුපග වෙයි. බොහෝ කුලයන්|The same opening sentence is complete at the next rule (p. 339): "සැවැත්නුවර කුලුපග වෙයි. බොහෝ කුලයන් කරා පැමිණෙයි".
+169|වහන්සේ, “හිස්පුරුෂය|වහන්සේ ගැරහූ සේක. “හිස්පුරුෂය|The subject භාග්‍යවත් බුදුරජානන් වහන්සේ is printed but its verb is not. Elsewhere: "භාග්‍යවත් බුදුරජානන් වහන්සේ ගැරහූ සේක" (pp. 159, 197).
+184|ඡන්දවාසිනී ද භාර්‍ය්‍යා|ඡන්දවාසිනී ද භෝගවාසිනී ද භාර්‍ය්‍යා|Each member of the series is a pair (ඡන්දවාසිනී ද මුහුත්තිකා ද …); the first pair lacks its second word. The ධනක්‍රීත series on the same page has it: "ධනක්‍රීත ද භෝගවාසිනී ද".
+185|යි කියනු මැනැවැ|යි මෙනම් සපරිදණ්ඩාවට කියනු මැනැවැ|The message has no addressee. §34 on the same page has it: "මෙනම් සපරිදණ්ඩාවට කියන්නැ යි".
+187|ඡන්දවාසිනීත් භාර්‍ය්‍යා|ඡන්දවාසිනීත් භෝගවාසිනීත් භාර්‍ය්‍යා|The first pair lacks its second word; the other pairs of the sentence are complete (ඡන්දවාසිනීත් මුහුත්තිකාත් …).
+189|පිළිගණී ද, සඟවෙසෙස්ඇවැත්|පිළිගණී ද, විමසයි ද, පිළිතුරු ගෙණ එයි ද, සඟවෙසෙස්ඇවැත්|A saṅghādisesa needs all three acts; the Sinhala has only the first. The usual wording is "පිළිගණී ද, විමසයි ද, පිළිතුරු ගෙණ එයි ද" (pp. 349, 365).
+190|ඡන්දවාසිනී ද භෝගවාසිනී ද ... ඡන්දවාසිනී ද මුහුත්තිකා ද ... ඡන්දවාසිනී ද ධනක්කීතා ද|ධනක්කීතා ද ඡන්දවාසිනී ද ... ධනක්කීතා ද භෝගවාසිනී ද ... ධනක්කීතා ද මුහුත්තිකා ද|The Sinhala repeats the ඡන්දවාසිනී series of the paragraph before; the Pāḷi here is the next series, which begins with ධනක්කීතා (ධනක්කීතා ච ඡන්දවාසිනී ච … ධනක්කීතා ච භොගවාසිනී ච … ධනක්කීතා ච මුහුත්තිකා ච). The pairs are rewritten in the paragraph's own words.
+193|දුකුළාඇවැත් වේ. නො පිළිගණියි ද, නො විමසයි ද, පිළිතුරු නොම ගෙණ එයි ද, ඇවැත් නොවේ|දුකුළාඇවැත් වේ. නො පිළිගණියි ද, නො විමසයි ද, පිළිතුරු ගෙණ එයි ද, දුකුළාඇවැත් වේ. නො පිළිගණියි ද, නො විමසයි ද, පිළිතුරු නොම ගෙණ එයි ද, ඇවැත් නොවේ|The Pāḷi has eight combinations, the Sinhala seven: the seventh (does not accept, does not inquire, brings back the answer: dukkaṭa) is missing. It is written in the words of the other seven.
+194|වහන්සේ කලන්දක|වහන්සේ රජගහනුවර කලන්දක|රාජගහෙ is "රජගහනුවර" in the same opening sentence on p. 245.
+195|පඬු පැහැති කණිටු|පඬු පැහැති නහර ඉල්පී ගිය සිරුර ඇති කණිටු|The sentence before this one, in the same paragraph, renders the same word: "නහර ඉල්පී ගිය සිරුර ඇත්තේ විය".
+198|කිළියක් කරණු කැමැත්තෙමි|කිළියක් තමා ම ඉල්ලාගත් උපකරණයෙන් කරණු කැමැත්තෙමි|The motion that follows on the same page repeats this request with the word: "කුටියක් තමා ම ඉල්ලාගත් උපකරණයෙන් කරණු කැමැති වෙයි".
+209|පමාණික ද සපරික්කමන ද|පමාණික ද අනාරම්භ ද සපරික්කමන ද|The other paragraphs of this series have all the members (pp. 393, 395: "… අනාරම්භ ද සපරික්කමන ද වේවා යි").
+213|මහණ තෙම තමා උදෙසා වූ මහල්ලකවිහාරයක්|මහණ තෙම කරවා දෙන හිමියන් ඇති තමා උදෙසා වූ මහල්ලකවිහාරයක්|සස්සාමිකං is "කරවා දෙන හිමියන් ඇති" in the request just before the motion, on the same page.
+220|අනාරම්භ වූ සපරික්කමන වූ (විහාරයක් කෙරෙත් නම්) සඟවෙසෙස්ඇවැත් වෙයි|අනාරම්භ වූ අපරික්කමන වූ (විහාරයක් කෙරෙත් නම්) සඟවෙසෙස් සමග දුකුළාඇවැත් වෙයි|The fourth case (අනාරම්භ, සපරික්කමන: saṅghādisesa only) is printed twice and the third (අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස) is missing. The first of the two is changed into the third case, in the words of the second case ("සඟවෙසෙස් සමග දුකුළාඇවැත් වෙයි").
+223|තෙම නිතිබත් කොට|තෙම සඞ්ඝයාට නිතිබත් කොට|සඞ්ඝස්ස as the receiver of a gift is "සඞ්ඝයාට" in this volume (p. 385).
+225|තෙම අප සමීපයට|තෙම අඹුදරුවන් සහිත වූයේ අප සමීපයට|සපුත්තදාරො is "අඹුදරුවන් සහිත වූයේ" two paragraphs earlier on the same page (§7).
+227|නැමූ කඳට ඇතිව|නැමූ කඳට ඇතිව යටිහුරු කළ මුව ඇතිව|අධොමුඛා is not rendered anywhere else in this volume. The same sentence in the Cūḷavagga translation has "යටිහුරු කළ මුව ඇත්තාහු" (Cv. p. 345); the ending is fitted to this sentence.
+231|ඔහු විසින් සැක නො කරණ|ඔහු විසින් පරිජිඇවැත් අවන්නේ යයි සැක නො කරණ|The parallel paragraph on p. 429 (§23) is complete: "ඔහු විසින් පරිජිඇවැත් අවන්නේ යයි සැක නො කරණ ලද්දේ වෙයි".
+245|ශීලස්කන්ධයෙන් ගළවන්නෙම් නම්|ශීලස්කන්ධයෙන් ගළවන්නෙම් නම් තපෝගුණයෙන් ගළවන්නෙම් නම්|The same definition has four members on p. 427, ending "තපෝගුණයෙන් නෙරනෙම් නම්"; the verb here is the one this paragraph uses.
+250|අපි මේ වස්තූන් කරණ|අපි මේ පඤ්චවස්තූන් කරණ|The next sentence renders the same phrase with the number: "මේ පඤ්චවස්තූන් කරණ කොටගෙන".
+253|එහෙයිනි. ඉදින්|එහෙයිනි. දෙවනවට ද කියයුත්තේ ය. තෙවනවට ද කියයුත්තේ ය. ඉදින්|The same passage is complete two pages earlier (p. 453): "… එහෙයිනි. දෙවනවට ද කියයුත්තේ ය. තෙවනවට ද කියයුත්තේ ය. ඉදින් හැරපියා නම් …".
+259|කියනු ලබන්නේ ‘ඇවැත්නි|කියනු ලබන්නේ තමා නො කියයුත්තකු කෙරෙයි. ‘ඇවැත්නි|අත්තානං අවචනීයං කරොති is "තමා නො කියයුත්තකු කෙරෙයි" in the motion on the same page.
+261|දු නටති. ලාස්‍ය කරණ කල්හි දු ලාස්‍ය|දු නටති. ලාස්‍ය කරණ කල්හි දු ගයති. ලාස්‍ය කරණ කල්හි දු වයති. ලාස්‍ය කරණ කල්හි දු ලාස්‍ය|The other three groups of the list have four members each (… දු නටති, … දු ගයති, … දු වයති, … දු ලාස්‍ය කෙරෙති); the last group has only the first and the fourth.
+264|ස්වාමීනි, යම් මනුෂ්‍ය|ස්වාමීනි, පෙර යම් මනුෂ්‍ය|පුබ්බෙ is "පෙර" in the next sentence ("පෙර සඟනට යම් දන්වැට …") and where this message is repeated on p. 471 ("වහන්ස, පෙර යම් මිනිස් කෙනෙකුත් …").
+288|එසමයෙහි භාග්‍යවතුන් වහන්සේ විසින් තුන්|එසමයෙහි භාග්‍යවතුන් වහන්සේ විසින් භික්ෂූන්ට තුන්|භික්ඛූනං as the receivers is "භික්ෂූන්ට" in this volume (p. 153). Only the first sentence has the word in the Pāḷi; the second is left as it is.
+290|උළුල්ලෙන් හිඳ මෙසේ|උළුල්ලෙන් හිඳ ඇඳිලි බැඳ මෙසේ|අඤ්ජලිං පග්ගහෙත්වා is "ඇඳිලි බැඳ" in the same formula (pp. 385, 387, 407).
+297|වෙත් නම් යම් ගැබෙක සිවුර තබන ලද ද ඒ ගැබෙහි විසිය|වෙත් නම් යම් ගැබෙක සිවුර තබන ලද ද ඒ ගැබෙහි දොර වෙත හෝ විසිය|The same sentence is complete on p. 509: "ඒ ගැබෙහි දොර වෙත හෝ විසිය යුතු ය. අත්පසින් හෝ නොහළ යුතු". Only the first sentence (the enclosed house) has the words in the Pāḷi.
+337|සැළ කළහ ... “සැබව|සැළ කළහ. “සැබෑ ද? මහණෙනි, තෙපි තිහිරිහූ නිපදවන්නවුන් කරා එළඹ ‘ඇවැත්නි, බොහෝ තිහිරි පණුවන් පිසවු. අපට ද දෙවු. අපිදු තිහිරිහූ මුසු ඇතිරියක් කරන්නට කැමැත්තම්හ’ යි කියවු දැ?” යි භාග්‍යවතුන් වහන්සේ අසා වදාළ සේක. “සැබව|The print marks the omission with dots, so the translator abbreviated the Buddha's question on purpose, while the BJT Pāḷi gives it in full. If it is to be filled: the frame of the question is the one on p. 559 ("සැබෑ ද? මහණෙනි, තෙපි … දැ? යි භාග්‍යවතුන්වහන්සේ අසා වදාළසේක"), and the quoted words are those of the rebuke that follows in this paragraph.
+341|තෙමේ නිමවා ද නිසඟිපචිති වේ. අනෙකකු|තෙමේ නිමවා ද නිසඟිපචිති වේ. අනුන් විසින් අඩාළ කරණ ලද්ද අනුන් ලවා නිමවා ද නිසඟිපචිති වේ. අනෙකකු|The fourth of the four cases is missing. It is put together from the words of the second and third cases of this paragraph; the parallel on p. 561 has "මෙරමා විසින් අඩාළ කරණ ලද්ද මෙරමා ලවා නිමවා නම් නිසඟිපචිති වෙයි".
+346|උළුල්ලෙන් හිඳ මෙසේ|උළුල්ලෙන් හිඳ ඇඳිලි බැඳ මෙසේ|අඤ්ජලිං පග්ගහෙත්වා is "ඇඳිලි බැඳ" in the same formula (pp. 385, 387, 407).
+348|කරවා නම්, අනෙකක්හු විසින්|කරවා නම්, අනෙකක්හු පිණිස කෙරේ නම් හෝ කරවා නම් හෝ, අනෙකක්හු විසින්|The same clause in the no-offence list on p. 561 is "අනෙකකු සඳහා කෙරේ නම් හෝ කරවා නම් හෝ"; the word forms follow this paragraph (අනෙකක්හු, … නම්).
+379|සිවුරු පිණිස හූ විනවා|සිවුරු පිණිස තමා ම හූ විනවා|සාමං is "තමා ම" in the forfeiture formula of this rule on the next page ("මවිසින් මේ සිවුරු පිළිය තමා ම හූ විනවා පෙහෙරුන් ලවා වියවන ලද්දේ").

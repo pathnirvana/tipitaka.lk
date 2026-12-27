@@ -80,3 +80,6 @@ __pycache__/
 
 # scan crops made for the correction review pages
 /dev/corrections/**/crops/
+
+# OCR of the printed BJT volumes (made locally, read by the correction scripts)
+/dev/ocr/

@@ -1,6 +1,7 @@
 """
 The edits of <prefix>/edits.txt against the text: a dry run by default (every 'from' must be found; reports how often),
-`apply` writes the text files.   usage: python3 apply.py <prefix> [auto|review|all] [apply]
+`apply` writes the text files. With <prefix>/decisions.json (the proofreader's choices, {"<item>": {"choice", "value", "note"}})
+a review edit is made only where the choice is `apply`, or `custom` with a value; an auto edit unless it is `skip`.   usage: python3 apply.py <prefix> [auto|review|all] [apply]
 """
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -23,21 +24,45 @@ def splice(text, m, frm, to, side):
     return text[:a] + mid + text[b:], a, a + len(mid) + (m.end() - b)
 
 def load(prefix):
-    fl = json.load(open(f'{HERE}/{prefix}/flags.json')); out = []
+    fl = json.load(open(f'{HERE}/{prefix}/flags.json')); out = []; docs = {}
     for l in open(f'{HERE}/{prefix}/edits.txt'):
         if l.startswith('#') or not l.strip(): continue
         n, lst, side, frm, to, ev = l.rstrip('\n').split('|')
-        it = fl[int(n)]; out.append(dict(n=int(n), list=lst, side=side, frm=frm, to=to, ev=ev, file=it['file'], para=it['para'], page=it['pageNum'], code=it['code']))
+        every = frm.startswith('*'); frm = frm.lstrip('*')
+        if '@' in n:   # a place without a flag of its own: file@page:entry
+            f, para = n.split('@'); d = docs.setdefault(f, json.load(open(os.path.join(TEXT, f + '.json'))))
+            out.append(dict(n=n, list=lst, side=side, frm=frm, to=to, ev=ev, file=f, para=para, page=d['pages'][int(para.split(':')[0])]['pageNum'], code='ty', every=every))
+        else:
+            it = fl[int(n)]; out.append(dict(n=int(n), list=lst, side=side, frm=frm, to=to, ev=ev, file=it['file'], para=it['para'], page=it['pageNum'], code=it['code'], every=every))
+    return out
+def tables(prefix):
+    f = f'{HERE}/{prefix}/book.json'; c = json.load(open(f)) if os.path.exists(f) else {}
+    return set(c.get('last', [])), set(c.get('all', []))
+def decided(prefix, edits):
+    f = f'{HERE}/{prefix}/decisions.json'
+    if not os.path.exists(f): return edits
+    D = json.load(open(f)); out = []; left = []
+    for e in edits:
+        d = D.get(str(e['n']), {}); c = d.get('choice')
+        if e['list'] == 'auto': ok = c != 'skip'
+        else:
+            ok = c == 'apply' or (c == 'custom' and bool(d.get('value')))
+            if ok and c == 'custom': e['to'] = d['value']
+        (out if ok else left).append(e)
+    if left: print('not applied by decision:', ' '.join(f"#{e['n']}" for e in left))
     return out
 def main():
     prefix = sys.argv[1]; which = sys.argv[2] if len(sys.argv) > 2 else 'all'; write = 'apply' in sys.argv
-    files = {}; bad = 0; res = []
-    for e in load(prefix):
-        if which != 'all' and e['list'] != which: continue
+    files = {}; bad = 0; res = []; LAST, ALL = tables(prefix)
+    for e in decided(prefix, [e for e in load(prefix) if which in ('all', e['list'])]):
         d = files.setdefault(e['file'], json.load(open(os.path.join(TEXT, e['file'] + '.json'))))
         pi, ei = map(int, e['para'].split(':')); ent = d['pages'][pi]['pali' if e['side'] == 'p' else 'sinh']['entries'][ei]
         ms = list(pat(e['frm']).finditer(ent['text']))
-        if len(ms) != 1 and not (len(ms) > 1 and e.get('first', True)):
+        if e['every'] and ms:
+            e['before'] = ent['text'][max(0, ms[0].start() - 40):ms[0].end() + 40]
+            for m in reversed(ms): ent['text'] = splice(ent['text'], m, e['frm'].replace(ZW, ''), e['to'].replace(ZW, ''), e['side'])[0]
+            e['after'] = ent['text'][max(0, ms[0].start() - 40):ms[0].end() + 40]; e['times'] = len(ms); res.append(e); continue
+        if not ms:
             bad += 1; print('NOT FOUND' if not ms else f'{len(ms)} TIMES', e['n'], e['file'], e['para'], e['frm'][:50]); continue
         m = ms[-1] if e['n'] in LAST else ms[0]
         if e['n'] in ALL and len(ms) > 1: ent['text'] = splice(ent['text'], ms[1], e['frm'].replace(ZW, ''), e['to'].replace(ZW, ''), e['side'])[0]
@@ -50,6 +75,4 @@ def main():
     if write and not bad:
         for f, d in files.items(): open(os.path.join(TEXT, f + '.json'), 'w').write(json.dumps(d, ensure_ascii=False, indent=4))
         print('written', list(files))
-LAST = {110, 147, 211, 376, 172}
-ALL = {3}   # both occurrences
 if __name__ == '__main__': main()

@@ -97,7 +97,7 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid 
     <div class="legend">
       <span><b>Review</b>: the printed book itself looks wrong, or the BJT print and CST read differently. Each shows a proposal; choose what to do.</span>
       <span><b>Auto</b>: the typed text departs from the print, and the print is sound. These have been checked and applied to the text.</span>
-      <span><b>Book gaps</b>: Pāḷi words that the printed Sinhala does not translate. No change is planned; they are listed for the record.</span>
+      <span><b>Book gaps</b>: Pāḷi words that the printed Sinhala does not translate. Each shows a proposal for filling the gap, worded as the same translator renders the same Pāḷi elsewhere. Nothing is filled unless you choose it.</span>
       <span>The picture on each slip is the printed lines for that place, from the side where the change is. For a change in the Pāḷi the CST passage is shown too, and where one word is replaced by another, how often each occurs elsewhere in the BJT Pāḷi, with the other places of the present word.</span>
     </div>
   </header>
@@ -117,7 +117,7 @@ const BOOK = 'vp-prj';
 const NOTES = {
   review: 'Choose what to do with each. Your choice is saved as you click; Claude applies them when you are done.',
   auto: 'Checked and applied to the text on 8 December 2026 (not yet published). Click “Do not apply” on any that should be undone.',
-  gap: 'The printed Sinhala leaves these Pāḷi words untranslated, or mistranslates the case. Nothing will be changed. Leave a note on any that you think should be handled.'
+  gap: 'The printed Sinhala leaves these Pāḷi words untranslated, or mistranslates the case. Each slip proposes words to fill the gap and says where the wording comes from. Choose “Apply the proposal” to fill it, “Leave as it is” to keep the printed text, or “Other” to give your own wording.'
 };
 let ITEMS = [];
 const decisions = new Map();
@@ -129,6 +129,9 @@ const clean = s => String(s ?? '').replace(/\*\*|__/g, '').replace(/\n/g, ' / ')
 const marks = s => esc(clean(s)).replace(/⟦/g, '<mark>').replace(/⟧/g, '</mark>').replace(/<\/mark> <mark>/g, ' ');
 const brackets = s => esc(clean(s)).replace(/\[/g, '<mark>').replace(/\]/g, '</mark>').replace(/<\/mark> <mark>/g, ' ');
 const docId = id => BOOK + '-' + id;
+// the place of each item in the BJT text (page-entry), so its link opens tipitaka.lk at the paragraph, Pāḷi and Sinhala side by side
+const PARA = {"vp-prj-4-20-12":"20-12","1":"7-5","2":"10-0","3":"10-2","4":"13-6","5":"15-0","6":"17-0","7":"17-0","10":"21-3","11":"26-0","12":"26-0","13":"30-0","14":"30-0","15":"31-0","16":"31-0","17":"33-2","21":"36-6","24":"41-7","32":"46-0","33":"46-1","35":"49-1","38":"52-12","40":"56-0","42":"59-4","44":"62-5","46":"64-4","53":"74-0","54":"0-5","55":"0-6","56":"1-3","59":"4-3","60":"5-1","61":"5-2","62":"5-6","63":"6-2","65":"7-6","66":"7-7","67":"8-0","68":"8-1","69":"8-1","70":"8-2","71":"8-3","77":"13-4","79":"17-0","80":"17-5","83":"20-8","84":"22-0","86":"25-10","87":"25-13","88":"26-4","98":"35-2","103":"39-0","104":"41-2","106":"42-7","107":"43-0","110":"44-3","111":"44-3","114":"48-5","115":"48-7","116":"49-2","118":"50-0","120":"50-2","122":"2-10","123":"2-11","125":"3-4","126":"3-8","127":"4-5","129":"8-0","130":"8-1","134":"16-1","135":"16-2","136":"18-6","138":"19-2","140":"20-4","142":"20-7","143":"20-7","144":"20-17","145":"20-19","146":"21-0","147":"21-2","148":"23-1","150":"27-0","153":"30-5","154":"30-5","160":"32-2","161":"33-3","162":"33-9","163":"34-7","165":"35-9","167":"0-2","168":"0-3","169":"1-0","170":"1-0","171":"2-4","172":"2-8","173":"2-11","177":"8-2","179":"9-14","180":"10-1","182":"12-9","184":"13-6","185":"14-4","187":"14-9","188":"15-4","189":"16-4","190":"17-5","191":"19-6","193":"20-7","194":"22-6","195":"25-0","198":"27-4","199":"29-4","204":"32-1","205":"32-4","206":"33-0","207":"35-1","208":"35-3","209":"35-4","210":"36-1","211":"36-3","212":"38-6","213":"38-8","215":"40-5","220":"41-1","221":"41-1","222":"42-3","223":"45-1","224":"45-1","225":"45-3","227":"46-1","229":"47-1","231":"48-13","232":"49-4","238":"52-0","241":"54-3","242":"54-3","243":"55-0","244":"56-1","245":"56-6","246":"56-11","247":"56-11","248":"59-2","250":"59-8","251":"61-0","252":"61-0","253":"62-0","257":"66-3","258":"67-1","259":"67-3","260":"68-8","261":"69-0","262":"69-0","263":"69-0","264":"70-2","268":"74-5","269":"76-1","270":"0-5","271":"0-6","272":"0-7","274":"1-9","275":"1-10","277":"2-7","278":"4-2","280":"4-4","281":"4-4","282":"4-4","283":"5-0","285":"6-1","286":"6-2","288":"7-6","289":"8-6","290":"8-11","291":"10-7","292":"10-7","293":"10-11","294":"11-1","297":"11-8","298":"13-5","299":"14-5","300":"15-0","301":"15-4","302":"15-6","303":"15-6","305":"16-2","308":"18-4","309":"19-3","310":"20-4","312":"21-1","313":"21-2","314":"22-0","315":"22-1","317":"25-0","319":"25-11","321":"27-8","322":"27-9","327":"29-2","328":"29-2","329":"29-2","331":"29-10","332":"30-1","333":"30-4","334":"30-4","335":"33-1","336":"33-5","337":"35-3","341":"37-1","344":"38-4","345":"38-8","346":"40-0","347":"40-10","348":"41-2","349":"41-6","350":"42-1","351":"43-0","352":"43-6","353":"45-0","354":"46-2","355":"46-3","358":"50-5","359":"51-2","360":"51-2","362":"53-1","363":"55-5","364":"55-6","365":"57-3","366":"58-3","368":"59-7","369":"61-3","370":"62-1","371":"62-1","372":"63-9","373":"63-9","374":"64-3","375":"65-4","376":"66-0","377":"67-0","378":"68-3","379":"68-4","380":"69-7","381":"69-7","382":"71-6","383":"71-8","385":"75-11","387":"77-4","388":"77-5","389":"78-0","392":"11-0"};
+const bjt = it => { const p = PARA[it.id] || PARA[it.id.replace(/b$/, '')]; return 'https://tipitaka.lk/' + it.key + (p ? '/' + p : '') };
 
 // only the letters that differ are struck out and inserted; the shared start and end stay as context
 function change(it) {
@@ -147,7 +150,8 @@ function counts() {
   document.getElementById('n-review').textContent = `${decided}/${rev.length}`
   const auto = ITEMS.filter(i => i.cat === 'auto'), undone = auto.filter(i => decisions.get(i.id)?.choice === 'skip').length
   document.getElementById('n-auto').textContent = undone ? `${auto.length - undone}/${auto.length}` : auto.length
-  document.getElementById('n-gap').textContent = ITEMS.filter(i => i.cat === 'gap').length
+  const gap = ITEMS.filter(i => i.cat === 'gap'), gd = gap.filter(i => decisions.get(i.id)?.choice).length
+  document.getElementById('n-gap').textContent = gd ? `${gd}/${gap.length}` : gap.length
 }
 
 function slip(it) {
@@ -155,10 +159,14 @@ function slip(it) {
   const off = it.cat === 'auto' && d.choice === 'skip'
   const sideName = it.cat === 'gap' ? 'Sinhala lacks' : it.side === 'p' ? 'Pāḷi' : 'Sinhala'
   let h = `<article class="slip${off ? ' off' : ''}" data-id="${esc(it.id)}">
-    <div class="meta"><span class="ref">BJT p. ${esc(it.page + (it.side === 's' ? 1 : 0))}</span><a href="https://pitaka.lk/main/${esc(it.key)}" target="_blank" rel="noopener">${esc(it.name || it.key)}</a><span class="pill${it.side === 'p' && it.cat !== 'gap' ? ' p' : ''}">${sideName}</span><span class="id">#${esc(it.id)}</span></div>`
+    <div class="meta"><span class="ref">BJT p. ${esc(it.page + (it.side === 's' ? 1 : 0))}</span><a href="${esc(bjt(it))}" target="_blank" rel="noopener">${esc(it.name || it.key)}</a><span class="pill${it.side === 'p' && it.cat !== 'gap' ? ' p' : ''}">${sideName}</span><span class="id">#${esc(it.id)}</span></div>`
   if (it.cat === 'gap') {
     h += `<div class="pair"><div class="sinh"><span class="k">Pāḷi</span>…${brackets(it.P)}…</div><div class="sinh"><span class="k">Sinhala</span>…${brackets(it.S)}…</div></div>`
     h += `<div class="reason"><span class="k">Finding</span>${esc(it.reason)}</div>`
+    if (it.to) {
+      h += `<div class="sinh"><span class="k">Proposal</span>${change({ frm: it.frm, to: it.to })}</div>`
+      h += `<div class="reason"><span class="k">Why</span>${esc(it.why)}</div>`
+    }
   } else {
     h += `<div class="sinh big">${esc(clean(it.frm).length > 60 ? '' : clean(it.frm) + ' → ' + clean(it.to))}</div>`
     h += `<div class="sinh"><span class="k">Text</span>${change(it)}</div>`
@@ -169,7 +177,7 @@ function slip(it) {
   if (it.freq) {
     const f = it.freq
     h += `<div class="freq"><div><span class="k">Elsewhere in the BJT Pāḷi</span><span class="forms"><span><span class="sinh w-bad">${esc(f.wrong)}</span> <span class="num">${f.nWrong}</span></span><span><span class="sinh w-ok">${esc(f.right)}</span> <span class="num">${f.nRight}</span></span></span></div>`
-    if (f.places.length) h += `<details${f.nWrong <= 5 ? ' open' : ''}><summary>Other places with ${esc(f.wrong)} (${f.nWrong})</summary><ol>${f.places.map(p => `<li><span class="sinh">…${marks(p.ctx)}…</span> <a href="https://pitaka.lk/main/${esc(p.key)}" target="_blank" rel="noopener">${esc(p.name || p.key)}</a> <span class="pg">p. ${esc(p.page)}</span></li>`).join('')}</ol>${f.nWrong > f.places.length ? `<div class="cstnote">and ${f.nWrong - f.places.length} more: a common word.</div>` : ''}</details>`
+    if (f.places.length) h += `<details${f.nWrong <= 5 ? ' open' : ''}><summary>Other places with ${esc(f.wrong)} (${f.nWrong})</summary><ol>${f.places.map(p => `<li><span class="sinh">…${marks(p.ctx)}…</span> <a href="https://tipitaka.lk/${esc(p.key)}" target="_blank" rel="noopener">${esc(p.name || p.key)}</a> <span class="pg">p. ${esc(p.page)}</span></li>`).join('')}</ol>${f.nWrong > f.places.length ? `<div class="cstnote">and ${f.nWrong - f.places.length} more: a common word.</div>` : ''}</details>`
     else h += `<div class="cstnote">${esc(f.wrong)} occurs nowhere else in the BJT Pāḷi.</div>`
     h += '</div>'
   }
@@ -177,7 +185,7 @@ function slip(it) {
     h += `<div class="controls"><button class="choice" data-act="choose" data-v="${off ? '' : 'skip'}" aria-pressed="${off}">${off ? 'Marked: do not apply' : 'Do not apply'}</button>
       <input type="text" id="nt-${esc(it.id)}" data-act="note" placeholder="note (optional)" value="${esc(d.note || '')}"><span class="saved"></span></div>`
   } else {
-    const opts = it.cat === 'gap' ? [['keep', 'Leave as it is'], ['custom', 'Other']] : [['apply', 'Apply the proposal'], ['keep', 'Keep the text'], ['custom', 'Other']]
+    const opts = it.cat === 'gap' ? [...(it.to ? [['apply', 'Apply the proposal']] : []), ['keep', 'Leave as it is'], ['custom', 'Other']] : [['apply', 'Apply the proposal'], ['keep', 'Keep the text'], ['custom', 'Other']]
     h += `<div class="controls">${opts.map(([v, l]) => `<button class="choice" data-act="choose" data-v="${v}" aria-pressed="${d.choice === v}">${l}</button>`).join('')}
       <input type="text" id="cv-${esc(it.id)}" data-act="value" placeholder="reading to apply (Sinhala letters)" value="${esc(d.value || '')}" ${d.choice === 'custom' ? '' : 'hidden'}>
       <input type="text" id="nt-${esc(it.id)}" data-act="note" placeholder="note (optional)" value="${esc(d.note || '')}">

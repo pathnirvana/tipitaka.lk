@@ -1,0 +1,25 @@
+{
+ "cst": [
+  "vin01m.mul.xml"
+ ],
+ "last": [
+  110,
+  147,
+  211,
+  376,
+  172
+ ],
+ "all": [
+  3
+ ],
+ "notes": {
+  "190": "The Sinhala repeats the ඡන්දවාසිනී cycle; the Pāḷi is the ධනක්කීතා cycle.",
+  "220": "Third case: the Sinhala has අනාරම්භ වූ සපරික්කමන වූ ... සඟවෙසෙස්ඇවැත්; the Pāḷi අනාරම්භං අපරික්කමනං, ආපත්ති සඞ්ඝාදිසෙසෙන දුක්කටස්ස.",
+  "184": "The Sinhala lacks භෝගවාසිනී ද in the first pair.",
+  "187": "The Sinhala lacks භෝගවාසිනී in the first pair.",
+  "193": "The seventh combination (න පතිගණ්හාති න වීමංසති පච්චාහරති, ආපත්ති දුක්කටස්ස) is not in the printed Sinhala.",
+  "261": "ලාසෙන්තියාපි ගායන්ති and ලාසෙන්තියාපි වාදෙන්ති are not in the printed Sinhala.",
+  "148": "තිරච්ඡානගතසඤ්ඤී is not in the printed Sinhala.",
+  "185": "ඉත්ථන්නාමං සපරිදණ්ඩං බ්රූහි is not rendered."
+ }
+}
